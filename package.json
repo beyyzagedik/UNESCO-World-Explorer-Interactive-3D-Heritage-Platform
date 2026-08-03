@@ -6,12 +6,23 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch:images": "node scripts/fetch-images.mjs",
+    "download:images": "node scripts/download-images.mjs",
+    "check:images": "node scripts/check-images.mjs",
+    "verify:ui": "node scripts/verify-ui.mjs"
   },
   "dependencies": {
+    "@types/leaflet": "^1.9.22",
+    "@types/three": "^0.185.3",
+    "framer-motion": "^12.43.0",
+    "leaflet": "^1.9.4",
     "next": "16.2.12",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-globe.gl": "^2.38.0",
+    "react-leaflet": "^5.0.0",
+    "three": "^0.185.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -20,6 +31,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.12",
+    "sharp": "^0.35.3",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

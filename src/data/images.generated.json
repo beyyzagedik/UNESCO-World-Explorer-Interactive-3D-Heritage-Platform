@@ -1,0 +1,1371 @@
+{
+  "eg-giza": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/1920px-Pyramids_of_the_Giza_Necropolis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/4/47/%22Pyramids_of_Ghizeh.%22_1893.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1920px-All_Gizah_Pyramids.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/6/61/Egypt%2C_Giza.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/9/9e/Egypt_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/9/94/Giza-pyramids.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Gizeh-Stele_du_reve.jpg/1920px-Gizeh-Stele_du_reve.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "eg-thebes": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Temple_de_Louxor_68.jpg/1920px-Temple_de_Louxor_68.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/9e/Egypt_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Hall_of_columns%2C_Karnac%2C_RP-F-F25403-AG.jpg/1920px-Hall_of_columns%2C_Karnac%2C_RP-F-F25403-AG.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Karnacs2.jpg/1920px-Karnacs2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/3/37/Karnak_Temple%2C_Luxor%2C_Egypt_%282504854811%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Karnak_Temple_pillar_up-close.jpg/1920px-Karnak_Temple_pillar_up-close.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Karnak_Temples.jpg/1920px-Karnak_Temples.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "eg-abu-simbel": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg/1920px-Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/2N9A6519-Pano.jpg/1920px-2N9A6519-Pano.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Abou_Simbel%2C_Nubia_MET_DP116347.jpg/1920px-Abou_Simbel%2C_Nubia_MET_DP116347.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Abou_Simbel_%28DOI_957%29.jpg/1920px-Abou_Simbel_%28DOI_957%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Abou_Simbel_2004.jpg/1920px-Abou_Simbel_2004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d0/Abu_-_Simbel_-_Inauguration_ceremony_to_mark_the_completion_of_removal_and_reconstruction_of_the_Abu_Simbel_Temples_on_their_new_site.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Abu_Simbel%2C_Great_Temple%2C_1964.jpg/1920px-Abu_Simbel%2C_Great_Temple%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "eg-historic-cairo": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Flickr_-_archer10_%28Dennis%29_-_Egypt-13A-061.jpg/1920px-Flickr_-_archer10_%28Dennis%29_-_Egypt-13A-061.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Aegypten1959-071_hg.jpg/1920px-Aegypten1959-071_hg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/c/ce/Al-Azhar_%28inside%29_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a5/Ayyubid_Wall_Al-Azhar_Park_Cairo_01-2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Bab_al-Nasr_DSCF9983_%28retouched%29.jpg/1920px-Bab_al-Nasr_DSCF9983_%28retouched%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bazaar_of_the_Silk_Mercers_in_Cairo_Wellcome_L0021542.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Beauty_Of_Egypt.JPG/1920px-Beauty_Of_Egypt.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "eg-saint-catherine": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Katharinenkloster_Sinai_BW_2.jpg/1920px-Katharinenkloster_Sinai_BW_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Adolf_Von_Meckel_-_The_Saint_Catherine_Monastery_in_Sinai.jpg/1920px-Adolf_Von_Meckel_-_The_Saint_Catherine_Monastery_in_Sinai.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Bischoy_Kloster_BW_10.jpg/1920px-Bischoy_Kloster_BW_10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Burning_Bush%2C_St_Catherine%27s_Monastery.jpg/1920px-Burning_Bush%2C_St_Catherine%27s_Monastery.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/David_Roberts_-_Convent_of_St._Catherine_with_Mount_Horeb_-_1927.90_-_Cleveland_Museum_of_Art.jpg/1920px-David_Roberts_-_Convent_of_St._Catherine_with_Mount_Horeb_-_1927.90_-_Cleveland_Museum_of_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/9/93/Die_Gartenlaube_%281861%29_b_060.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/El_Greco_043.jpg/1920px-El_Greco_043.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "ma-ait-ben-haddou": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Ksar_A%C3%AFt_Benhaddou%2C_Marocco_%28%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93%29.jpg/1920px-Ksar_A%C3%AFt_Benhaddou%2C_Marocco_%28%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Ait_Ben_Haddou_%2816112394620%29.jpg/1920px-Ait_Ben_Haddou_%2816112394620%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg/1920px-Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/8/83/A%C3%AFt_Benhaddou%2C_a_Kasbah.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/3f/Ksar_Ait_Benhaddou_DSC_0078_%2840858312145%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Ksar_A%C3%AFt_Benhaddou%2C_Marocco_%28%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93%29.jpg/1920px-Ksar_A%C3%AFt_Benhaddou%2C_Marocco_%28%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%2C_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "ma-volubilis": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Volubilis_Longshot_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/8/8c/Arch_of_Caracalla_%28Triumphal_Arch%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/1/10/Basilica_and_Capitoline_Temple.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/8/8d/Cato_Volubilis_bronze_bust.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Decumanus_Maximus.jpg/1920px-Decumanus_Maximus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/3/3d/Maroc_-_Volubilis_-01.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/4/43/Martiniere_Volubilis_arc_de_triomphe_1887.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "au-great-barrier-reef": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/4/4f/ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Acanthurus_lineatus_Flynn_Reef.jpg/1920px-Acanthurus_lineatus_Flynn_Reef.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Amazing_Great_Barrier_Reef_1.jpg/1920px-Amazing_Great_Barrier_Reef_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Arlington-Reef-2018-aerial-view-Luka-Peternel.jpg/1920px-Arlington-Reef-2018-aerial-view-Luka-Peternel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/76/Blue_Linckia_Starfish.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Coral_Outcrop_Flynn_Reef.jpg/1920px-Coral_Outcrop_Flynn_Reef.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/8/8f/CrownofThornsStarfish_Fiji_2005-10-12.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "au-uluru": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/ULURU.jpg/1920px-ULURU.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/5/53/Australia_Northern_Territory_relief_location_map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d8/Australia_relief_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d1/Charles_and_Di%2C_March_83._Uluru_visit.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d5/Panaorama_from_on_top_of_Uluru.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_Matterhorn_as_seen_from_Zermatt.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/TreesUpUluru.JPG/1920px-TreesUpUluru.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "au-sydney-opera-house": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Sydney_Australia._%2821339175489%29.jpg/1920px-Sydney_Australia._%2821339175489%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/0/01/2024_Royal_Visit_Sydney_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0e/ANZ_Stadium_Sydney_July_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0f/AUS_NSW_Opera_House_DSC05118.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d1/AUS_NSW_Opera_House_DSC05119.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Australia_New_South_Wales_relief_location_map.png/1920px-Australia_New_South_Wales_relief_location_map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d8/Australia_relief_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "us-everglades": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg/1920px-Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/3/3d/Alligator_19_11_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Anhinga_crop.jpg/1920px-Anhinga_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e9/Anhingatrail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0b/Calusa_chickee_and_terrace.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Cape_Sable_by_Sentinel-2.jpg/1920px-Cape_Sable_by_Sentinel-2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Cypres_dome_with_Alligator%2C_NPSphoto%2C_G.Gardner_%289101883836%29.jpg/1920px-Cypres_dome_with_Alligator%2C_NPSphoto%2C_G.Gardner_%289101883836%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "mx-chichen-itza": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/1920px-Chichen_Itza_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1%2C_M%C3%A9xico._MPLC.jpg/1920px-001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1%2C_M%C3%A9xico._MPLC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/2009_excavation_ChichenItza.JPG/1920px-2009_excavation_ChichenItza.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-01-03_Tzompantli_in_Chich%C3%A9n_Itz%C3%A1_anagoria.jpg/1920px-2014-01-03_Tzompantli_in_Chich%C3%A9n_Itz%C3%A1_anagoria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c0/Adela_Breton_-_Ruins_at_Chichen_Itza_Yucatan_Mexico_Depicts_east_facade_of_Monjas_-_%28MeisterDrucke-1020179%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/a/ac/Balakanche1_cyark.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Castillo_Maler.jpg/1920px-Castillo_Maler.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "mx-teotihuacan": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg/1920px-ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2013-12-23_Procesi%C3%B3n_de_aves_verdes%2C_Templo_de_los_Caracoles_Emplumados%2C_Teotihuacan_01_anagoria.JPG/1920px-2013-12-23_Procesi%C3%B3n_de_aves_verdes%2C_Templo_de_los_Caracoles_Emplumados%2C_Teotihuacan_01_anagoria.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/AvenueoftheDeadTeotihuacan.jpg/1920px-AvenueoftheDeadTeotihuacan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/db/British_Museum_Teotihuacan_jaguar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Cabeza_de_felino%2C_Teotihuac%C3%A1n%2C_M%C3%A9xico%2C_2013-10-13%2C_DD_03.JPG/1920px-Cabeza_de_felino%2C_Teotihuac%C3%A1n%2C_M%C3%A9xico%2C_2013-10-13%2C_DD_03.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/9/96/CiudadelaTeotihuacan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Facade_of_the_Temple_of_the_Feathered_Serpent_%28Teotihuac%C3%A1n%29.jpg/1920px-Facade_of_the_Temple_of_the_Feathered_Serpent_%28Teotihuac%C3%A1n%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "mx-mexico-city": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Z%C3%B3calo_cdmx.jpg/1920px-Z%C3%B3calo_cdmx.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/f/f9/Banderazo_de_10_Nuevas_Unidades_de_Turibus_-i---i-_%2830926751022%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0c/Banderazo_de_Taxis_H%C3%ADbridos_CDMX_-i---i-_%2832572940126%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/51/ChapelSanDomingoDF.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/ChurchSantoDomingoDF.JPG/1920px-ChurchSantoDomingoDF.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/9/99/CourtyardJLCMuseumDF.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/2/26/FacadeIturbideDF.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "mx-palenque": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/9/90/Palenque_Collage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1%2C_M%C3%A9xico._MPLC.jpg/1920px-001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1%2C_M%C3%A9xico._MPLC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Bas-relief_Maya_Classique_-_Palenque%2C_Mexique.jpg/1920px-Bas-relief_Maya_Classique_-_Palenque%2C_Mexique.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/PalenqueAc.jpg/1920px-PalenqueAc.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e8/Palenque_-_Grabschmuck_des_Pakal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/51/Palenque_-_Rote_K%C3%B6nigin_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/2/20/Palenque_Kreuztempel_Sonne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "pe-huascaran": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Nevado_Huascar%C3%A1n3.jpg/1920px-Nevado_Huascar%C3%A1n3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Laguna_Llanganuco.jpg/1920px-Laguna_Llanganuco.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Nevado_Huascar%C3%A1n3.jpg/1920px-Nevado_Huascar%C3%A1n3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/6/66/Northern_vizcacha2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Peru_2010.jpg/1920px-Peru_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f1/Riesenbromelie_carpa-Tal_2016_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Three_summits_of_Huandoy_%5E_Peru_-_panoramio.jpg/1920px-Three_summits_of_Huandoy_%5E_Peru_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "br-ouro-preto": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Conjunto_arquitet%C3%B4nico_e_urban%C3%ADstico_de_Ouro_Preto.JPG/1920px-Conjunto_arquitet%C3%B4nico_e_urban%C3%ADstico_de_Ouro_Preto.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/c0/BRAZIL_-_Villa_Rica_de_Ouro_Preto.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a0/Casadoscontos.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Conjunto_arquitet%C3%B4nico_e_urban%C3%ADstico_de_Ouro_Preto.JPG/1920px-Conjunto_arquitet%C3%B4nico_e_urban%C3%ADstico_de_Ouro_Preto.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Deniseramalho.jpg/1920px-Deniseramalho.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Igreja_de_Nossa_Senhora_do_Ros%C3%A1rio_%28Ouro_Preto%29_por_Rodrigo_Tetsuo_Argenton_%2802%29.jpg/1920px-Igreja_de_Nossa_Senhora_do_Ros%C3%A1rio_%28Ouro_Preto%29_por_Rodrigo_Tetsuo_Argenton_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Igreja_de_S%C3%A3o_Francisco_de_Assis_%28Ouro_Preto%2C_MG%29_cropped.jpg/1920px-Igreja_de_S%C3%A3o_Francisco_de_Assis_%28Ouro_Preto%2C_MG%29_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "br-brasilia": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Planalto_Central_%28cropped%29.jpg/1920px-Planalto_Central_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/3/30/0741_NOV_B_05_Esplanada_dos_Ministerios_Brasilia_DF_03_09_1959.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/6%C2%B0_BPM_%286253997564%29.jpg/1920px-6%C2%B0_BPM_%286253997564%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/4/4a/A_Justi%C3%A7a_escultura_BSB_08_2005_25.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Aut%C3%B3dromo_de_Bras%C3%ADlia.jpg/1920px-Aut%C3%B3dromo_de_Bras%C3%ADlia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BSB_02_2013_Eixo_Monumental_5884.JPG/1920px-BSB_02_2013_Eixo_Monumental_5884.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/5/55/BrasiliaBanNacional.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "br-iguacu": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/9/91/Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/91/Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/CATARATAS_DEL_IGUAZU._GARGANTA_DEL_DIABLO.jpg/1920px-CATARATAS_DEL_IGUAZU._GARGANTA_DEL_DIABLO.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Cataratas_Iguazu_vista_general.JPG/1920px-Cataratas_Iguazu_vista_general.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Iguazu_D%C3%A9cembre_2007_-_Panorama_1.jpg/1920px-Iguazu_D%C3%A9cembre_2007_-_Panorama_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Iguazu_D%C3%A9cembre_2007_-_Panorama_7.jpg/1920px-Iguazu_D%C3%A9cembre_2007_-_Panorama_7.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Iguazu_Falls_Brazilian_Side_2019.jpg/1920px-Iguazu_Falls_Brazilian_Side_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "br-salvador": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Centro_Hist%C3%B3rico_Salvador_Vista_A%C3%A9rea_2021-0933.jpg/1920px-Centro_Hist%C3%B3rico_Salvador_Vista_A%C3%A9rea_2021-0933.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/2/24/Anchieta_Pelourinho_Cyark.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Catedral_Bas%C3%ADlica_Salvador_2019-6527.jpg/1920px-Catedral_Bas%C3%ADlica_Salvador_2019-6527.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Centro_Hist%C3%B3rico_Salvador_Vista_A%C3%A9rea_2021-0933.jpg/1920px-Centro_Hist%C3%B3rico_Salvador_Vista_A%C3%A9rea_2021-0933.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/8/81/Cyark_salvador_cross.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Ru%C3%ADnas_1.jpg/1920px-Ru%C3%ADnas_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bf/Salvador-CamaraVereadores.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "cn-jiuzhaigou": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg/1920px-1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/1_jiuzhaigou_valley_five_colour_pond_2011.JPG/1920px-1_jiuzhaigou_valley_five_colour_pond_2011.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/1_jiuzhaigou_valley_long_lake_chang_hai_2011.jpg/1920px-1_jiuzhaigou_valley_long_lake_chang_hai_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/1_jiuzhaigou_valley_nuorilang_falls_2011.jpg/1920px-1_jiuzhaigou_valley_nuorilang_falls_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/1_jiuzhaigou_valley_pearl_shoals_waterfall_2011.jpg/1920px-1_jiuzhaigou_valley_pearl_shoals_waterfall_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/1_jiuzhaigou_valley_rhino_lake_2011.jpg/1920px-1_jiuzhaigou_valley_rhino_lake_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/1_jiuzhaigou_valley_shuzheng_village_panorama_2011.jpg/1920px-1_jiuzhaigou_valley_shuzheng_village_panorama_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "cn-suzhou": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/c/ce/20240203_Lingering_Garden_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/20090905_Suzhou_Couple%27s_Retreat_Garden_4442.jpg/1920px-20090905_Suzhou_Couple%27s_Retreat_Garden_4442.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/20090905_Suzhou_Lion_Grove_Garden_4520.jpg/1920px-20090905_Suzhou_Lion_Grove_Garden_4520.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/c/ce/20240203_Lingering_Garden_09.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Canglangting_entry_hall.jpg/1920px-Canglangting_entry_hall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/France_Loiret_La_Bussiere_Potager_05.jpg/1920px-France_Loiret_La_Bussiere_Potager_05.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/6/6f/Fry_pavilion.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "cn-south-china-karst": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/1_pano_cuiping_yangshuo_2016.jpg/1920px-1_pano_cuiping_yangshuo_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/9b/1996_-255-35A_Kunming_Stone_Forest_of_Lunan_%285069088484%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/1_pano_cuiping_yangshuo_2016.jpg/1920px-1_pano_cuiping_yangshuo_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Dongxing_Village.jpg/1920px-Dongxing_Village.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e3/Furongdongfufashisun.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/8/81/Wulongtianlongqiao.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/%E5%A4%A9%E7%94%9F%E4%B8%89%E6%A1%A5%E6%99%AF%E5%8C%BA_-_Three_Nature_Bridges_Scenic_Area_-_2015.04_-_panoramio.jpg/1920px-%E5%A4%A9%E7%94%9F%E4%B8%89%E6%A1%A5%E6%99%AF%E5%8C%BA_-_Three_Nature_Bridges_Scenic_Area_-_2015.04_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "in-taj-mahal": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1920px-Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Agra-Taj_Mahal-38-Inkrustation-2018-gje.jpg/1920px-Agra-Taj_Mahal-38-Inkrustation-2018-gje.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Detail_of_plant_motifs_on_Taj_Mahal_wall.jpg/1920px-Detail_of_plant_motifs_on_Taj_Mahal_wall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Dome_Chhatris_Spires_-_Taj_Mahal_-_Agra_2014-05-14_3805.JPG/1920px-Dome_Chhatris_Spires_-_Taj_Mahal_-_Agra_2014-05-14_3805.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7e/Interior_of_Taj%2C_Agra_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/8/89/Jean-Baptiste_Tavernier.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Persian_prince_tomb_taj_mahal.jpg/1920px-Persian_prince_tomb_taj_mahal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "in-ajanta": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ajanta_%2863%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/9f/%2APlate_3%2A_%3D%3D_Ajunta--_Interior_of_Chaitya_Cave%2C_No._10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/003_Cave_16%2C_Main_Shrine_%2834298723855%29.jpg/1920px-003_Cave_16%2C_Main_Shrine_%2834298723855%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/008_Cave_1%2C_In_the_Forest_%2834239644366%29.jpg/1920px-008_Cave_1%2C_In_the_Forest_%2834239644366%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/013_Cave_19%2C_Buddha_Meditating_%2833535639164%29.jpg/1920px-013_Cave_19%2C_Buddha_Meditating_%2833535639164%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/015_Cave_1%2C_Main_Shrine_and_Paintings_%2833470082003%29.jpg/1920px-015_Cave_1%2C_Main_Shrine_and_Paintings_%2833470082003%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/017_Cave_16%2C_Colonnaned_Hall_%2834141160892%29.jpg/1920px-017_Cave_16%2C_Colonnaned_Hall_%2834141160892%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "jp-kyoto": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Kinkakuji_2004-09-21.jpg/1920px-Kinkakuji_2004-09-21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/170216_Nishi_Honganji_Kyoto_Japan03s4.jpg/1920px-170216_Nishi_Honganji_Kyoto_Japan03s4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Byodoin_Phoenix_Hall_Uji_2009.jpg/1920px-Byodoin_Phoenix_Hall_Uji_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Daigoji_Kyoto01s5s4110.jpg/1920px-Daigoji_Kyoto01s5s4110.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Enryakuji_Konponchudo04n4272.jpg/1920px-Enryakuji_Konponchudo04n4272.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/8/85/Ginkakuji_Temple_mars_2009_053.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Japan_2006_-_Kyoto_-_Toji_Pagoda.JPG/1920px-Japan_2006_-_Kyoto_-_Toji_Pagoda.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "jp-itsukushima": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg/1920px-Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/20131012_07_Miyajima_-_Torii_%2810491662566%29.jpg/1920px-20131012_07_Miyajima_-_Torii_%2810491662566%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Bridge_in_Miyajima.jpg/1920px-Bridge_in_Miyajima.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/e/ee/Brooklyn_Museum_-_Itsukushima_in_Aki_Province_-_Utagawa_Hiroshige_%28Ando%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Deer_near_the_Tori_gate.jpg/1920px-Deer_near_the_Tori_gate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Five-Tiered_Pagoda_%28Miyajima%29.jpg/1920px-Five-Tiered_Pagoda_%28Miyajima%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0b/HEIKE_Lotus_Sutra_Prologue.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "jp-hiroshima": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Genbaku_Dome04-r.JPG/1920px-Genbaku_Dome04-r.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/A-Bomb_Dome_at_Night.JPG/1920px-A-Bomb_Dome_at_Night.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b5/A-Bomb_Dome_close-up.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/A-bomb_dome.jpg/1920px-A-bomb_dome.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/A-bomb_dome_at_night.jpg/1920px-A-bomb_dome_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/0/0a/A-bomb_dome_closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Emperor_Showa_visit_to_Hiroshima_in_1947.JPG/1920px-Emperor_Showa_visit_to_Hiroshima_in_1947.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "jp-shirakawa-go": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg/1920px-Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg/1920px-Ogi_Shirakawa-g%C5%8D%2C_Gifu%2C_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ogi_Shirakawa06n3200.jpg/1920px-Ogi_Shirakawa06n3200.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ogimachi_Village-01.jpg/1920px-Ogimachi_Village-01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7c/SHIRAKAWA_GOU.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Shirakawa-go_-_Shirakawa156.jpg/1920px-Shirakawa-go_-_Shirakawa156.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Shirakawa-go_from_above.jpg/1920px-Shirakawa-go_from_above.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "jp-fuji": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1920px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Aerial_panorama_of_Mount_Fuji_from_Lake_Saiko._June_2023.jpg/1920px-Aerial_panorama_of_Mount_Fuji_from_Lake_Saiko._June_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Aerial_panorama_of_Mount_Fuji_with_Saiko_Iyashi-no-Sato_Nenba_in_the_foreground._June_2023.jpg/1920px-Aerial_panorama_of_Mount_Fuji_with_Saiko_Iyashi-no-Sato_Nenba_in_the_foreground._June_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d1/Amaterasu_cave_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/2/28/Fuji_illustration.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/51/Fuji_in_the_Mountains_of_Taisekiji_LACMA_M.2006.136.141a-b.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Geologycal_cross-section_of_Fuji.png/1920px-Geologycal_cross-section_of_Fuji.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "gr-acropolis": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/1920px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/1920px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/49._Ath%C3%A8nes._Acropole._C%C3%B4t%C3%A9_O._MET_DP-13897-003.jpg/1920px-49._Ath%C3%A8nes._Acropole._C%C3%B4t%C3%A9_O._MET_DP-13897-003.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Acropolis_of_Athens_at_dusk.jpg/1920px-Acropolis_of_Athens_at_dusk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c4/Akropolis_by_Leo_von_Klenze.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Athen_Akropolis_%2818512008726%29.jpg/1920px-Athen_Akropolis_%2818512008726%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Aufri%C3%9F_des_alten_Athena-Tempels.jpg/1920px-Aufri%C3%9F_des_alten_Athena-Tempels.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "gr-delphi": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Delphi%2C_Greece_-_panoramio.jpg/1920px-Delphi%2C_Greece_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/c7/%27Delphi%27_by_Edward_Lear%2C_watercolor%2C_12_by_19_cm..jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/%27Delphic_Sibyl_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU37.jpg/1920px-%27Delphic_Sibyl_Sistine_Chapel_ceiling%27_by_Michelangelo_JBU37.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/07Delphi_Fries01_%28cropped%29.jpg/1920px-07Delphi_Fries01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/15.%CE%94%CE%B5%CE%BB%CF%86%CE%BF%CE%AF_GR-H07-0007.jpg/1920px-15.%CE%94%CE%B5%CE%BB%CF%86%CE%BF%CE%AF_GR-H07-0007.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Archaeological_Site_of_Delphi-111178.jpg/1920px-Archaeological_Site_of_Delphi-111178.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Archaeological_Site_of_Delphi-111180.jpg/1920px-Archaeological_Site_of_Delphi-111180.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "gr-meteora": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Meteora%27s_monastery_2.jpg/1920px-Meteora%27s_monastery_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/07Meteora12.jpg/1920px-07Meteora12.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/20140414_meteora134.JPG/1920px-20140414_meteora134.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/20140414_meteora192.JPG/1920px-20140414_meteora192.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/C1.26_Agios_Io%C3%A1nnis_Pr%C3%B3domos.jpg/1920px-C1.26_Agios_Io%C3%A1nnis_Pr%C3%B3domos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/C1.28_Pandokr%C3%A1tor-Ruinen.jpg/1920px-C1.28_Pandokr%C3%A1tor-Ruinen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/C2.01_Filaka%C3%A9_Monak%C3%B3n.jpg/1920px-C2.01_Filaka%C3%A9_Monak%C3%B3n.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "gr-rhodes": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Marientor_Rhodos.jpg/1920px-Marientor_Rhodos.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Church_of_the_Virgin_of_the_Burgh_2010.jpg/1920px-Church_of_the_Virgin_of_the_Burgh_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Entrance_to_the_Palace_of_the_Grand_Master_of_the_Knights_of_Rhodes%2C_Greece.jpg/1920px-Entrance_to_the_Palace_of_the_Grand_Master_of_the_Knights_of_Rhodes%2C_Greece.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Facade_of_Philip_II_tomb_Vergina_Greece.jpg/1920px-Facade_of_Philip_II_tomb_Vergina_Greece.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Fort_Saint_Nicolas_Rhodes.jpg/1920px-Fort_Saint_Nicolas_Rhodes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg/1920px-Fortifications_of_the_Medieval_City_of_Rhodes_Viewed_from_the_East.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Marientor_Rhodos.jpg/1920px-Marientor_Rhodos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "gr-athos": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/1/14/Mt._Athos_%283939757657%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/A_cross%2C_walking_up_Athos_peak.jpg/1920px-A_cross%2C_walking_up_Athos_peak.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d7/Athos_-_from_NW.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Facade_of_Philip_II_tomb_Vergina_Greece.jpg/1920px-Facade_of_Philip_II_tomb_Vergina_Greece.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d1/Greece_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/1/14/Mt._Athos_%283939757657%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Mystras_palace.JPG/1920px-Mystras_palace.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "de-wurzburg": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/d/da/2004-06-27-Germany-Wuerzburg-Lutz_Marten-Residenz_side_view_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/d/da/2004-06-27-Germany-Wuerzburg-Lutz_Marten-Residenz_side_view_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Aerial_image_of_W%C3%BCrzburg_Residence_%28view_from_the_east%29.jpg/1920px-Aerial_image_of_W%C3%BCrzburg_Residence_%28view_from_the_east%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/dd/Bundesarchiv_B_145_Bild-F079088-0003%2C_W%C3%BCrzburg%2C_Residenz.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/2/2b/Bundesarchiv_B_145_Bild-F079090-0032%2C_W%C3%BCrzburg%2C_Residenz.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d0/Hochzeit_friedrich_I._tiepolo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Hofgarten_Wuerzburg1.jpg/1920px-Hofgarten_Wuerzburg1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "gb-stonehenge": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/1920px-Stonehenge2007_07_30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Constable_-_Stonehenge%2C_1629-1888%2C_2006AK8142.jpg/1920px-Constable_-_Stonehenge%2C_1629-1888%2C_2006AK8142.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Expansion_of_farming_in_western_Eurasia%2C_9600%E2%80%934000_BCE.png/1920px-Expansion_of_farming_in_western_Eurasia%2C_9600%E2%80%934000_BCE.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Stone_Henge_1920_restoration_-_newspaperphoto.jpg/1920px-Stone_Henge_1920_restoration_-_newspaperphoto.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Stone_Plan.jpg/1920px-Stone_Plan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/1920px-Stonehenge2007_07_30.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/4/47/Stonehenge84.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "gb-tower": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tower_of_London_from_the_Shard_%288515883950%29.jpg/1920px-Tower_of_London_from_the_Shard_%288515883950%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Elephant_sculpture_by_Kendra_Haste%2C_Tower_of_London.jpg/1920px-Elephant_sculpture_by_Kendra_Haste%2C_Tower_of_London.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/5/50/James_Basire_-_The_Procession_of_King_Edward_VI_from_the_Tower_-_B1977.14.11652_-_Yale_Center_for_British_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Jubilee_and_Munin%2C_Ravens%2C_Tower_of_London_2016-04-30.jpg/1920px-Jubilee_and_Munin%2C_Ravens%2C_Tower_of_London_2016-04-30.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/King%27s_House_and_Tower_Green%2C_Tower_of_London.jpg/1920px-King%27s_House_and_Tower_Green%2C_Tower_of_London.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/London-10-2_%2848189346536%29.jpg/1920px-London-10-2_%2848189346536%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/1/18/Panorama_of_the_outer_curtain_wall_of_the_Tower_of_London%2C_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "gb-bath": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg/1920px-Roman_Baths_in_Bath_Spa%2C_England_-_July_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/2008_at_Bath_Spa_station_-_view_from_Widecombe.jpg/1920px-2008_at_Bath_Spa_station_-_view_from_Widecombe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Aguada_o_gr%C3%BAa_de_agua%2C_a%C3%B1o_1875._Museo_Ferroviario_de_Santiago_de_Chile.jpg/1920px-Aguada_o_gr%C3%BAa_de_agua%2C_a%C3%B1o_1875._Museo_Ferroviario_de_Santiago_de_Chile.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/BathSallyLunn%27s.jpg/1920px-BathSallyLunn%27s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Bath_-_Parade_Gardens_-_July_2006.jpg/1920px-Bath_-_Parade_Gardens_-_July_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Bath_Abbey_2024_01.jpg/1920px-Bath_Abbey_2024_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Bath_Abbey_Exterior%2C_Somerset%2C_UK_-_Diliff.jpg/1920px-Bath_Abbey_Exterior%2C_Somerset%2C_UK_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "gb-hadrians-wall": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Hadrians_Wall_map.svg/1920px-Hadrians_Wall_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/4/42/Beacons_lit_along_Hadrians_Wall_%28geograph_4917923%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Britain_1.png/1920px-Britain_1.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bronze_head_of_Hadrian_found_in_the_River_Thames_in_London.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c5/Hadrian%27s_Wall%2C_junction_of_the_Broad_Wall_and_Narrow_Wall_bases.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Hadrian%27s_Wall_Vallum_-_2007-05-19.jpg/1920px-Hadrian%27s_Wall_Vallum_-_2007-05-19.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/c/cf/Hadrian%27s_Wall_at_Sycamore_Gap_-_geograph.org.uk_-_4593047.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "ru-kizhi": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Kizhi_06-2017_img08_Pogost_view.jpg/1920px-Kizhi_06-2017_img08_Pogost_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Church_Of_The_Intercession_Of_The_Blessed_Virgin._Island_Of_Kizhi._4.jpg/1920px-Church_Of_The_Intercession_Of_The_Blessed_Virgin._Island_Of_Kizhi._4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/DSC06593_2021_%D0%9A%D0%B8%D0%B6%D0%B8%2C_%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F_%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%BD%D1%8F.jpg/1920px-DSC06593_2021_%D0%9A%D0%B8%D0%B6%D0%B8%2C_%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F_%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%BD%D1%8F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Kishi_church_0.jpg/1920px-Kishi_church_0.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Kishi_church_detail_roof_02.jpg/1920px-Kishi_church_detail_roof_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Kizhi_06-2017_img08_Pogost_view.jpg/1920px-Kizhi_06-2017_img08_Pogost_view.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Kizhi_Pogost._%D0%9A%D0%B8%D0%B6%D1%81%D0%BA%D0%B8%D0%B9_%D0%9F%D0%BE%D0%B3%D0%BE%D1%81%D1%82_%2814408695455%29.jpg/1920px-Kizhi_Pogost._%D0%9A%D0%B8%D0%B6%D1%81%D0%BA%D0%B8%D0%B9_%D0%9F%D0%BE%D0%B3%D0%BE%D1%81%D1%82_%2814408695455%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "it-rome": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/20140803_Rome_View_from_Janiculum_0286.jpg/1920px-20140803_Rome_View_from_Janiculum_0286.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/20140803_Rome_View_from_Janiculum_0286.jpg/1920px-20140803_Rome_View_from_Janiculum_0286.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/79/Italy_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/f/fa/Location_map_Italy_Rome.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "it-venice": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/1920px-Venezia_aerial_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/%28Venice%29_Ca%27_Foscari.jpg/1920px-%28Venice%29_Ca%27_Foscari.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/2017_06_Venezia_Terminal_Passeggeri_Terminal_Passeggeri_2860.jpg/1920px-2017_06_Venezia_Terminal_Passeggeri_Terminal_Passeggeri_2860.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/AcquaAlta1_12_2008_3.JPG/1920px-AcquaAlta1_12_2008_3.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Actv_tram_Venezia_leaving_Piazzale_Roma_2017.jpg/1920px-Actv_tram_Venezia_leaving_Piazzale_Roma_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/74/Aeroporto_di_Venezia_-_vue_aerienne.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Arsenal_-_panoramio_-_nikola_pu.jpg/1920px-Arsenal_-_panoramio_-_nikola_pu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "it-florence": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Piazza_Signoria_-_Firenze.jpg/1920px-Piazza_Signoria_-_Firenze.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/1835_S.D.U.K._City_Map_or_Plan_of_Florence_or_Firenze%2C_Italy_-_Geographicus_-_Florence-SDUK-1835.jpg/1920px-1835_S.D.U.K._City_Map_or_Plan_of_Florence_or_Firenze%2C_Italy_-_Geographicus_-_Florence-SDUK-1835.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Piazza_Signoria_-_Firenze.jpg/1920px-Piazza_Signoria_-_Firenze.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "fr-mont-saint-michel": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/1920px-Mont-Saint-Michel_vu_du_ciel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/b/b6/200506_-_Mont_Saint-Michel_50_-_Maquette.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/7/70/200506_-_Mont_Saint-Michel_51_-_Maquette.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5c/200506_-_Mont_Saint-Michel_52_-_Maquette.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d2/200506_-_Mont_Saint-Michel_53_-_Maquette.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/e/ef/BayeuxTapestryScene16_17.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Cannons_abandonded_by_Thomas_Scalles_at_Mont_Saint-Michel.jpg/1920px-Cannons_abandonded_by_Thomas_Scalles_at_Mont_Saint-Michel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "fr-versailles": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_081_%28cropped%29.jpg/1920px-Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_081_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/7/72/A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_%283._Fassung_1885%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Antechamber_of_the_Emperor_at_Grand_Trianon_001.jpg/1920px-Antechamber_of_the_Emperor_at_Grand_Trianon_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/f/f6/Appartement_du_Roi_%28Versailles%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cabinet_dore_Marie-Antoinette_Versailles.jpg/1920px-Cabinet_dore_Marie-Antoinette_Versailles.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Chateau_Versailles_Galerie_des_Glaces.jpg/1920px-Chateau_Versailles_Galerie_des_Glaces.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Chateau_Versailles_cabinets_interieurs_de_la_Reine_cabinet_du_Billard.jpg/1920px-Chateau_Versailles_cabinets_interieurs_de_la_Reine_cabinet_du_Billard.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "fr-chartres": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Notre_Dame_de_Chartres.jpg/1920px-Notre_Dame_de_Chartres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/5/5a/046CupolaSPietro.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Cathedrale_nd_chartres_eglise_basse037.jpg/1920px-Cathedrale_nd_chartres_eglise_basse037.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Cathedrale_nd_chartres_nord040.jpg/1920px-Cathedrale_nd_chartres_nord040.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Cathedrale_nd_chartres_nord049.jpg/1920px-Cathedrale_nd_chartres_nord049.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Cathedrale_nd_chartres_tour057.jpg/1920px-Cathedrale_nd_chartres_tour057.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Cath%C3%A9drale_Notre-Dame_-_labyrinthe.jpg/1920px-Cath%C3%A9drale_Notre-Dame_-_labyrinthe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "fr-vezere": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/a/a0/Dordogne_department_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/France_relief_location_map.jpg/1920px-France_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/1/1d/Lascaux%2C_Megaloceros.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Lascaux-IV_01.jpg/1920px-Lascaux-IV_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Lascaux_II.jpg/1920px-Lascaux_II.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bc/Lascaux_entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "fr-paris-seine": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bercy%2C_Paris_01.jpg/1920px-Bercy%2C_Paris_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/2007_Paris_Seine.jpg/1920px-2007_Paris_Seine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.png/1920px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Alfred_Sisley_-_The_Terrace_at_Saint-Germain%2C_Spring_-_Google_Art_Project.jpg/1920px-Alfred_Sisley_-_The_Terrace_at_Saint-Germain%2C_Spring_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Bassin_Seine.png/1920px-Bassin_Seine.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bercy%2C_Paris_01.jpg/1920px-Bercy%2C_Paris_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a9/Chatillon-sur-Seine_-_Mus%C3%A9e_du_Pays_chatillonnais_-_Crat%C3%A8re_de_Vix_-_012_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "es-toledo": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Toledo_%2837737041515%29.jpg/1920px-Toledo_%2837737041515%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/6/69/1858-06-30%2C_El_Museo_Universal%2C_Inauguraci%C3%B3n_del_ferro-carril_de_Toledo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/AVE_class_112_Toledo.jpg/1920px-AVE_class_112_Toledo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Alc%C3%A1zar_de_Toledo_%2852142644675%29.jpg/1920px-Alc%C3%A1zar_de_Toledo_%2852142644675%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Alc%C3%A1zar_of_Toledo%2C_Spain._May%2C_morning.jpg/1920px-Alc%C3%A1zar_of_Toledo%2C_Spain._May%2C_morning.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Braun_Toledo_UBHD.jpg/1920px-Braun_Toledo_UBHD.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c0/CARCAMUSAS.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "es-segovia": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Aqueduct_of_Segovia_08.jpg/1920px-Aqueduct_of_Segovia_08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/4/4e/AcueductoSegovia_edit1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Acueducto_Segovia_noche.JPG/1920px-Acueducto_Segovia_noche.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/e/eb/Acueducto_de_Segovia_%28detalle_de_zonas_restauradas%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Aqueduct_of_Segovia_01.jpg/1920px-Aqueduct_of_Segovia_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Aqueduct_of_Segovia_08.jpg/1920px-Aqueduct_of_Segovia_08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Panorama_view_of_Aqueduct_of_Segovia_in_2014.jpg/1920px-Panorama_view_of_Aqueduct_of_Segovia_in_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "es-altamira": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/8/8b/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/8/8b/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/2/2b/Altamira%2C_bison.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7e/Altamira-1880.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Altamira-3.png/1920px-Altamira-3.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/3/30/Cave_of_Altamira_and_Paleolithic_Cave_Art_of_Northern_Spain-110113.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Reproduction_cave_of_Altamira_01.jpg/1920px-Reproduction_cave_of_Altamira_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-istanbul": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Istanbul2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Blue_Mosque_2.jpg/1920px-Blue_Mosque_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Blue_Mosque_Interior_2_Wikimedia_Commons.JPG/1920px-Blue_Mosque_Interior_2_Wikimedia_Commons.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Exterior_of_Sultan_Ahmed_I_Mosque%2C_%28old_name_P1020390.jpg%29.jpg/1920px-Exterior_of_Sultan_Ahmed_I_Mosque%2C_%28old_name_P1020390.jpg%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg/1920px-Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Favourites_courtyard_Topkapi_March_2008.JPG/1920px-Favourites_courtyard_Topkapi_March_2008.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e1/Fountain_Hagia_Sophia_2007_002.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "tr-xanthos": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Xanthus%2C_tomb_of_the_Nereids%2C_podium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mosaic_of_Xanthos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Harpy_Tomb_reliefs%2C_about_480_BC%2C_Xanthos%2C_British_Museum%2C_London_%288825525382%29.jpg/1920px-The_Harpy_Tomb_reliefs%2C_about_480_BC%2C_Xanthos%2C_British_Museum%2C_London_%288825525382%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/3/32/Xanthos_Fluss.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Xanthos_Harpy_tomb_and_the_pillared_sarcophagus_7320.jpg/1920px-Xanthos_Harpy_tomb_and_the_pillared_sarcophagus_7320.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Xanthos_Roman_Theatre_2019.jpg/1920px-Xanthos_Roman_Theatre_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-safranbolu": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/20180107_Safranbolu_1945_%2839101010504%29.jpg/1920px-20180107_Safranbolu_1945_%2839101010504%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/20180107_Safranbolu_1940_%2839810654251%29.jpg/1920px-20180107_Safranbolu_1940_%2839810654251%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/20180107_Safranbolu_1941_%2824940479487%29.jpg/1920px-20180107_Safranbolu_1941_%2824940479487%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/20180107_Safranbolu_1942_%2839810646531%29.jpg/1920px-20180107_Safranbolu_1942_%2839810646531%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/20180107_Safranbolu_1943_%2839779017602%29.jpg/1920px-20180107_Safranbolu_1943_%2839779017602%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/20180107_Safranbolu_1945_%2839101010504%29.jpg/1920px-20180107_Safranbolu_1945_%2839101010504%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/20180107_Safranbolu_1946_%2839779008132%29.jpg/1920px-20180107_Safranbolu_1946_%2839779008132%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-troy": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Walls_of_Troy_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/0/0a/Alexandria_Troas_Thermen.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/3e/Die_Gartenlaube_%281878%29_b_713.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Golden_bottle_and_goblets.jpg/1920px-Golden_bottle_and_goblets.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d1/Greece_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Hadrianic_Odeon_in_Troy_IX_%28Ilion%29%2C_Turkey.jpg/1920px-Hadrianic_Odeon_in_Troy_IX_%28Ilion%29%2C_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Ilios_-_the_city_and_country_of_the_Trojans_-_the_results_of_researches_and_discoveries_on_the_site_of_Troy_and_throughout_the_Troad_in_the_years_1871-72-73-78-79%2C_including_an_autobiography_of_the_%2814597820599%29.jpg/1920px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-catalhoyuk": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_08.jpg/1920px-%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/7/7d/AnkaraMuseumCatal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Catal_H%C3%BCy%C3%BCk_EL.JPG/1920px-Catal_H%C3%BCy%C3%BCk_EL.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/3/3a/Detail_of_the_mural_showing_the_hind_part_of_the_aurochs%2C_a_deer_and_hunters..jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/MUFT_-_Catal_H%C3%B6y%C3%BCk_Modell.jpg/1920px-MUFT_-_Catal_H%C3%B6y%C3%BCk_Modell.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/4/42/Mural_from_%C3%87atalh%C3%B6y%C3%BCk_excavated_by_James_Mellaart_showing_neolithic_hunters_attacking_an_aurochs_%28Bos_primigenius%29..jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d1/Near_East_non_political.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "tr-gobeklitepe": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1920px-G%C3%B6bekli_Tepe%2C_Urfa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Dolmen_in_Johfiyeh_Irbid_north_of_Jordan_Dec2009.jpg/1920px-Dolmen_in_Johfiyeh_Irbid_north_of_Jordan_Dec2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/0/00/Gobekli_Tepe%2C_enclosure_D_stela._%C5%9Eanl%C4%B1urfa_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Gobekli_Tepe_ithyphallic_statuette._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025_%28frontal%29.jpg/1920px-Gobekli_Tepe_ithyphallic_statuette._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025_%28frontal%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/G%C3%B6bekli2012-27.jpg/1920px-G%C3%B6bekli2012-27.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/1920px-G%C3%B6bekli_Tepe%2C_Urfa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/G%C3%B6bekli_Tepe_Pillar.JPG/1920px-G%C3%B6bekli_Tepe_Pillar.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-arslantepe": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Hittite_lions%2C_Arslantepe_01.jpg/1920px-Hittite_lions%2C_Arslantepe_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/d/d6/Arslantepe_L%C3%B6wentor_Delaporte.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Arslantepe_Ruins%2C_Malatya_05.jpg/1920px-Arslantepe_Ruins%2C_Malatya_05.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Arslantepe_Ruins%2C_Malatya_2018-09-28_02.jpg/1920px-Arslantepe_Ruins%2C_Malatya_2018-09-28_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Arslantepe_Ruins%2C_Malatya_2018-09-28_03.jpg/1920px-Arslantepe_Ruins%2C_Malatya_2018-09-28_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Copper_Axes%2C_Kefar_Monash_Copper_Hoard%2C_2950-2650_BC_%2829344209028%29.jpg/1920px-Copper_Axes%2C_Kefar_Monash_Copper_Hoard%2C_2950-2650_BC_%2829344209028%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/HittiteBasRelief_AnkaraMuseumAnatolianCivilizations.JPG/1920px-HittiteBasRelief_AnkaraMuseumAnatolianCivilizations.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-gordion": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Gordion_Early_Phrygian_East_Gate.jpg/1920px-Gordion_Early_Phrygian_East_Gate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Gordion87.JPG/1920px-Gordion87.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Gordion97.JPG/1920px-Gordion97.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bd/Gordion_Citadel_Mound_aerial_overview_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Gordion_Citadel_Mound_overview.jpg/1920px-Gordion_Citadel_Mound_overview.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Gordion_Early_Phrygian_East_Citadel_Gate_Tumulus_W_2019.jpg/1920px-Gordion_Early_Phrygian_East_Citadel_Gate_Tumulus_W_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Gordion_Early_Phrygian_East_Gate.jpg/1920px-Gordion_Early_Phrygian_East_Gate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-wooden-mosques": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Afyonkarahisar_Ulu_Cami.jpg/1920px-Afyonkarahisar_Ulu_Cami.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Afyonkarahisar_Ulu_Cami.jpg/1920px-Afyonkarahisar_Ulu_Cami.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Afyonkarahisar_Ulu_Camii_Exterior_1881.jpg/1920px-Afyonkarahisar_Ulu_Camii_Exterior_1881.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Beysehir_Eshrefoglu_Camii_4369.jpg/1920px-Beysehir_Eshrefoglu_Camii_4369.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/1/1c/Mahmut_Bey_Mosque_1642.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Outside_view_of_Arslanhane_Camii%2C_Ankara.jpg/1920px-Outside_view_of_Arslanhane_Camii%2C_Ankara.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Sivrihisar_Ulu_Camii_2041.jpg/1920px-Sivrihisar_Ulu_Camii_2041.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "eg-wadi-al-hitan": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/The_whales_fossils_at_Wadi_El-Hitan%2C_Egypt_2017.jpg/1920px-The_whales_fossils_at_Wadi_El-Hitan%2C_Egypt_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Dorudon_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_2014.jpg/1920px-Dorudon_fossil_at_Wadi_El-Hitan%2C_Egypt%2C_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Fennec_FOX_-_Valley_of_the_Whales_-_Wadi_al_Hitan_3.jpg/1920px-Fennec_FOX_-_Valley_of_the_Whales_-_Wadi_al_Hitan_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Hidden_Lights.jpg/1920px-Hidden_Lights.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Plaque_in_Wadi_El_Hitan%2C_Egypt.jpg/1920px-Plaque_in_Wadi_El_Hitan%2C_Egypt.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/The_whales_fossils_at_Wadi_El-Hitan%2C_Egypt_2017.jpg/1920px-The_whales_fossils_at_Wadi_El-Hitan%2C_Egypt_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Wadi_Al-Hitan_%28Whale_Valley%29-113618.jpg/1920px-Wadi_Al-Hitan_%28Whale_Valley%29-113618.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "ma-fez": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Fes_Bab_Bou_Jeloud_2011.jpg/1920px-Fes_Bab_Bou_Jeloud_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Al-Attarine_Madrasa_YAC_2017.jpg/1920px-Al-Attarine_Madrasa_YAC_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Fes%2C_Old_Medina.jpg/1920px-Fes%2C_Old_Medina.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Fes_%285364824554%29.jpg/1920px-Fes_%285364824554%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Fes_-_Medina5.jpg/1920px-Fes_-_Medina5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Fes_Bab_Bou_Jeloud_2011.jpg/1920px-Fes_Bab_Bou_Jeloud_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/4/48/Fes_el_Bali_gates_and_neighbourhood_names.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "ma-marrakesh": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Pavillon_Menarag%C3%A4rten.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._04.jpg/1920px-%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._04.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg/1920px-%22Ein_lebendiger_Ort%2C_der_von_Touristen_und_Einheimischen_gleicherma%C3%9Fen_gesch%C3%A4tzt_wird%22._08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/0/07/Africa_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Al_Azama_synagogue_of_Marrakech.jpg/1920px-Al_Azama_synagogue_of_Marrakech.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/f/fa/BHNSMarrakech.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bab_Agnaou%2C_Marrakesh%2C_Morocco%2C_20250125_1255_7243.jpg/1920px-Bab_Agnaou%2C_Marrakesh%2C_Morocco%2C_20250125_1255_7243.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "au-kakadu": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kakadu_2431.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/f/fe/A157%2C_Kakadu_National_Park%2C_Australia%2C_red_and_pink_looped_wildflower%2C_2007.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/31/Aboriginal_Art_Australia%286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/4/46/Aboriginal_Art_Australia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/1/1d/Anbangbang_gallery_Mimi_rock_art_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/6/6e/Antilopine_Kangaroo_Kakadu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/53/Australia_Northern_Territory_relief_location_map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "us-grand-canyon": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Canyon_River_Tree_%28165872763%29.jpeg/1920px-Canyon_River_Tree_%28165872763%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/%27Noon_Day_Rest_in_Marble_Canyon%27_from_the_second_Powell_Expedition_1872.jpg/1920px-%27Noon_Day_Rest_in_Marble_Canyon%27_from_the_second_Powell_Expedition_1872.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7c/2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Bighorn%2C_Grand_Canyon.jpg/1920px-Bighorn%2C_Grand_Canyon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Bighorn_sheep_grand_canyon.jpg/1920px-Bighorn_sheep_grand_canyon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c6/Buteo_jamaicensis_in_flight%2C_Grand_Canyon_NP%2C_Arizona%2C_USA.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Californian_Condor_50_MC.jpg/1920px-Californian_Condor_50_MC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "us-yellowstone": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Grand_Canyon_of_the_Yellowstone_Lower_Falls_%2895819p%29.jpg/1920px-Grand_Canyon_of_the_Yellowstone_Lower_Falls_%2895819p%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Abronia_ammophila.jpg/1920px-Abronia_ammophila.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg/1920px-Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Albert_Bierstadt_-_Geysers_in_Yellowstone_%28c.1881%29.jpg/1920px-Albert_Bierstadt_-_Geysers_in_Yellowstone_%28c.1881%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/American_Bison_%28Yellowstone%29.jpg/1920px-American_Bison_%28Yellowstone%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Beautiful_Meadow_in_Yellowstone_National_Park.JPG/1920px-Beautiful_Meadow_in_Yellowstone_National_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Black_bear_sow_with_cub%2C_Tower_Fall_%2818393659291%29.jpg/1920px-Black_bear_sow_with_cub%2C_Tower_Fall_%2818393659291%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "us-yosemite": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg/1920px-Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/c6/30._The_dead_giant.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/6/6b/8._The_vernal_fall%2C_Yosemite_valley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bridalveil_Fall_and_valley.JPG/1920px-Bridalveil_Fall_and_valley.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Eadweard_Muybridge_-_Pi-Wi-Ack_%28Shower_of_Stars%29%2C_Vernal_Fall%2C_400_Feet%2C_Valley_of_Yosemite_-_Google_Art_Project.jpg/1920px-Eadweard_Muybridge_-_Pi-Wi-Ack_%28Shower_of_Stars%29%2C_Vernal_Fall%2C_400_Feet%2C_Valley_of_Yosemite_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/0/01/El_Capitan_at_fall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/7/71/Glacially_polished_granite.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "us-mesa-verde": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Cliff_Palace-Colorado-Mesa_Verde_NP.jpg/1920px-Cliff_Palace-Colorado-Mesa_Verde_NP.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Ancestral_Puebloan_bone_awls_by_RO.JPG/1920px-Ancestral_Puebloan_bone_awls_by_RO.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/2/2a/Ancestral_Puebloan_sites.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Balcony_House_tour_at_Mesa_Verde_NP.jpg/1920px-Balcony_House_tour_at_Mesa_Verde_NP.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Barrier_Canyon_style%2C_Sego_Canyon.jpg/1920px-Barrier_Canyon_style%2C_Sego_Canyon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Cliff_Palace%2C_Mesa_Verde_Park%2C_Colorado%2C_US_%2829%29.jpg/1920px-Cliff_Palace%2C_Mesa_Verde_Park%2C_Colorado%2C_US_%2829%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Cliff_Palace-Colorado-Mesa_Verde_NP.jpg/1920px-Cliff_Palace-Colorado-Mesa_Verde_NP.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "mx-oaxaca": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Monte_Alban_West_Side_Platform.jpg/1920px-Monte_Alban_West_Side_Platform.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Borrala.JPG/1920px-Borrala.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BuildingX1MonteAlban.jpg/1920px-BuildingX1MonteAlban.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/3/33/Cyark_monte_alban_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Monte-Alban-Map-2k-V2-WIKI.jpg/1920px-Monte-Alban-Map-2k-V2-WIKI.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Monte-Alban-South-Platform.jpg/1920px-Monte-Alban-South-Platform.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Monte_Alban_-_The_Dancers.jpg/1920px-Monte_Alban_-_The_Dancers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "mx-sian-kaan": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Bi%C3%B3sfera_de_Sian_Kaan_Quintana_Roo.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/c/c5/Bi%C3%B3sfera_de_Sian_Kaan_Quintana_Roo.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "pe-machu-picchu": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/1920px-Machu_Picchu%2C_2023_%28012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/143_Intiwatana_Machu_Picchu_Peru_2406_%2814977268637%29.jpg/1920px-143_Intiwatana_Machu_Picchu_Peru_2406_%2814977268637%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_%2814977553069%29.jpg/1920px-218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_%2814977553069%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/90_-_Machu_Picchu_-_Juin_2009_%28cropped%29.jpg/1920px-90_-_Machu_Picchu_-_Juin_2009_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/99_-_Machu_Picchu_-_Juin_2009.edit3.jpg/1920px-99_-_Machu_Picchu_-_Juin_2009.edit3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Aguas_Calientes%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-30%2C_DD_68.JPG/1920px-Aguas_Calientes%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-30%2C_DD_68.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu_enhanced.jpg/1920px-Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu_enhanced.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "pe-nasca": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG/1920px-L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/04-Nazca_Lines-nX-36.jpg/1920px-04-Nazca_Lines-nX-36.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/04-Nazca_Lines-nX-54.jpg/1920px-04-Nazca_Lines-nX-54.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/04-Nazca_Lines-nX-58.jpg/1920px-04-Nazca_Lines-nX-58.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_39.JPG/1920px-L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_39.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_46.JPG/1920px-L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_46.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG/1920px-L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_49.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "pe-chan-chan": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Chan_chan_view1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/2026_07_19_Fish_and_Pelican_carvings.jpg/1920px-2026_07_19_Fish_and_Pelican_carvings.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/2026_07_19_Otter_wall_carving.jpg/1920px-2026_07_19_Otter_wall_carving.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Adobe_detail_at_Chan_Chan.JPG/1920px-Adobe_detail_at_Chan_Chan.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Chan_Chan_18.jpg/1920px-Chan_Chan_18.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Chan_Chan_Ao%C3%BBt_2007_-_Place_Principale.jpg/1920px-Chan_Chan_Ao%C3%BBt_2007_-_Place_Principale.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Chan_Chan_Archaeological_Zone-10.jpg/1920px-Chan_Chan_Archaeological_Zone-10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "cn-great-wall": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/1920px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/a/a8/%22The_First_Mound%22--the_west_end_of_the_Great_Wall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/20090529_Great_Wall_8185.jpg/1920px-20090529_Great_Wall_8185.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c8/Environmental_protection_sign_near_Great_Wall._2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a5/GreatWall_2004_Summer_1A.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Great_Wall_at_Simatai_overlooking_gorge.jpg/1920px-Great_Wall_at_Simatai_overlooking_gorge.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/3/35/Great_Wall_of_China%2C_Satellite_image_red_composite.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "cn-forbidden-city": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/1920px-The_Forbidden_City_-_View_from_Coal_Hill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/2020%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8.jpg/1920px-2020%E5%8C%97%E4%BA%AC%E5%A4%A9%E5%AE%89%E9%97%A8.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Beijing_2006_2-48.jpg/1920px-Beijing_2006_2-48.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/China_edcp_relief_location_map.jpg/1920px-China_edcp_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/China_ming_blue_dragons.JPG/1920px-China_ming_blue_dragons.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/China_qing_two_blue_ceramics.JPG/1920px-China_qing_two_blue_ceramics.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Cit%C3%A9_interdite_Porte_du_midi_vue_de_la_Cour_int%C3%A9rieure.jpg/1920px-Cit%C3%A9_interdite_Porte_du_midi_vue_de_la_Cour_int%C3%A9rieure.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "cn-terracotta": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/51714-Terracota-Army.jpg/1920px-51714-Terracota-Army.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/b/b7/01_terracottawarriorsgroup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/2015-09-22-081415_-_Terrakotta-Armee%2C_Grosse_Halle.jpg/1920px-2015-09-22-081415_-_Terrakotta-Armee%2C_Grosse_Halle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2015-09-22-091227_-_Museum_der_Grabanlage_des_Qin_Shi_Huangdi.jpg/1920px-2015-09-22-091227_-_Museum_der_Grabanlage_des_Qin_Shi_Huangdi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/51714-Terracota-Army.jpg/1920px-51714-Terracota-Army.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/51900-Terracota-Army.jpg/1920px-51900-Terracota-Army.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Bronze_jian_of_the_Terracotta_Army.jpg/1920px-Bronze_jian_of_the_Terracotta_Army.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "cn-potala": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Potala_Palace_HQ.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/048_Potala_%283%29.JPG/1920px-048_Potala_%283%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/IMG_1206_Lhasa_Potala.jpg/1920px-IMG_1206_Lhasa_Potala.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b0/Lhasa%2C_Potala_1999_04.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/54/Lhasa%2C_Potala_1999_05.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Lhasa-Potala-66-Ostseite-2014-gje.jpg/1920px-Lhasa-Potala-66-Ostseite-2014-gje.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/9/9d/Lhasa_Potala.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "in-ellora": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/1_Dancing_Shiva%2C_Cave_21_at_Ellora.jpg/1920px-1_Dancing_Shiva%2C_Cave_21_at_Ellora.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/1_Dancing_Shiva%2C_Cave_21_at_Ellora.jpg/1920px-1_Dancing_Shiva%2C_Cave_21_at_Ellora.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/4_Painting_Jain_Ellora_Caves.jpg/1920px-4_Painting_Jain_Ellora_Caves.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Amriteshwar_temple.jpg/1920px-Amriteshwar_temple.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Brahma_at_Kailasha_temple_of_Ellora.jpg/1920px-Brahma_at_Kailasha_temple_of_Ellora.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Digitally_restored_Ellora_mural.png/1920px-Digitally_restored_Ellora_mural.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/ELLORA_CAVE_NO._16_%286%29.jpg/1920px-ELLORA_CAVE_NO._16_%286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "in-qutb-minar": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Qutb_Minar_2022.jpg/1920px-Qutb_Minar_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/2018_Qutub_Minar_New_Delhi.jpg/1920px-2018_Qutub_Minar_New_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/0/05/Details_of_the_balcony%2C_Qutub_Minar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b6/Lord_ganesha_idol_in_qutub_minar_complex.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bf/Plaque_at_Qutub_Minar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/0/01/QutbMinarNewDelhiFromSouth.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/QutbMinar_AlaiDarzawa.JPG/1920px-QutbMinar_AlaiDarzawa.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "in-khajuraho": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/1_Khajuraho.jpg/1920px-1_Khajuraho.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/1_Khajuraho.jpg/1920px-1_Khajuraho.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/71/2_Erotic_Kama_statues_of_Khajuraho_Hindu_Temple_de_Lakshmana_Khajur%C3%A2ho_India_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/2/26/A_Khajuraho_Temple_ceiling_design.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/A_ruin%2C_pillars_at_Khajuraho%2C_India.jpg/1920px-A_ruin%2C_pillars_at_Khajuraho%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/6/60/Architecture_of_the_Khajuraho_temples.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Brown_bodies.JPG/1920px-Brown_bodies.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "in-hampi": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg/1920px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/15th-16th_century_ruins_of_market_and_Vaishnavism_Achyutaraya_Tiruvengalanatha_temple%2C_Hampi_Hindu_monuments_Karnataka_3.jpg/1920px-15th-16th_century_ruins_of_market_and_Vaishnavism_Achyutaraya_Tiruvengalanatha_temple%2C_Hampi_Hindu_monuments_Karnataka_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/15th-16th_century_ruins_of_market_and_Vaishnavism_Vitthala_temple%2C_Hampi_Hindu_monuments_Karnataka.jpg/1920px-15th-16th_century_ruins_of_market_and_Vaishnavism_Vitthala_temple%2C_Hampi_Hindu_monuments_Karnataka.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/15th_century_aqua_duct_to_Mahanavami_platform_Pushkarani_step_well%2C_Hampi_Hindu_monuments_Karnataka_3.jpg/1920px-15th_century_aqua_duct_to_Mahanavami_platform_Pushkarani_step_well%2C_Hampi_Hindu_monuments_Karnataka_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/1_Frescoe_at_Virupaksha_temple%2C_Hampi%2C_Karnataka%2C.jpg/1920px-1_Frescoe_at_Virupaksha_temple%2C_Hampi%2C_Karnataka%2C.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/2_Frescoe_at_Virupaksha_temple%2C_Hampi%2C_Karnataka%2C.jpg/1920px-2_Frescoe_at_Virupaksha_temple%2C_Hampi%2C_Karnataka%2C.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d7/4_Erotic_statues_of_Hindu_Virupaksha_Shiva_Temple_Hampi%2C_Vijayanagar_Karnataka_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "in-kaziranga": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Beauty_of_Kaziranga_National_Park.jpg/1920px-Beauty_of_Kaziranga_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/A_hog_deer_%28Axis_porcinus%29_at_Kaziranga_National_Park%2C_Assam%2C_India_1.jpg/1920px-A_hog_deer_%28Axis_porcinus%29_at_Kaziranga_National_Park%2C_Assam%2C_India_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/A_wild_water_buffalo_%28Bubalus_arnee%29_at_Kaziranga_National_Park%2C_Assam%2C_India.jpg/1920px-A_wild_water_buffalo_%28Bubalus_arnee%29_at_Kaziranga_National_Park%2C_Assam%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/An_Indian_rhinoceros_%28Rhinoceros_unicornis%29%2C_also_known_as_the_greater_one-horned_rhinoceros%2C_at_Kaziranga_National_Park%2C_Assam%2C_India_2.jpg/1920px-An_Indian_rhinoceros_%28Rhinoceros_unicornis%29%2C_also_known_as_the_greater_one-horned_rhinoceros%2C_at_Kaziranga_National_Park%2C_Assam%2C_India_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Asiatic_buffalo.jpg/1920px-Asiatic_buffalo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/2/2f/Assam_028_yfb_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Assam_042.jpg/1920px-Assam_042.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "jp-himeji": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1920px-Himeji_castle_in_may_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/090411_Himeji_Castle_Hyogo_pref_Japan01s10.jpg/1920px-090411_Himeji_Castle_Hyogo_pref_Japan01s10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Blue_Himeji_Castle_at_night_09.jpg/1920px-Blue_Himeji_Castle_at_night_09.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Ch%C3%A2teau_de_Himeji01.jpg/1920px-Ch%C3%A2teau_de_Himeji01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Flickr_-_yeowatzup_-_Himeji_Castle%2C_Himeji%2C_Hyogo%2C_Japan.jpg/1920px-Flickr_-_yeowatzup_-_Himeji_Castle%2C_Himeji%2C_Hyogo%2C_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Himeji-Castle-Painting-Early-Meiji-Period.png/1920px-Himeji-Castle-Painting-Early-Meiji-Period.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Himeji-Castle-below-2017-Luka-Peternel.jpg/1920px-Himeji-Castle-below-2017-Luka-Peternel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "kh-angkor": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/1920px-Angkor_Wat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/2016_Angkor%2C_Angkor_Wat%2C_G%C5%82%C3%B3wna_%C5%9Bwi%C4%85tynia_%2827%29.jpg/1920px-2016_Angkor%2C_Angkor_Wat%2C_G%C5%82%C3%B3wna_%C5%9Bwi%C4%85tynia_%2827%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/ba/Angkor-4%2B.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Angkor-Wat-from-the-air.JPG/1920px-Angkor-Wat-from-the-air.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/9/93/Angkor1866.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Angkor_%28IV%29.jpg/1920px-Angkor_%28IV%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/8/82/Angkor_Vat_%286931599619%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "kh-preah-vihear": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/03_Prasat_Preah_Vihear-nX-06478.jpg/1920px-03_Prasat_Preah_Vihear-nX-06478.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/03_Prasat_Preah_Vihear-nX-06478.jpg/1920px-03_Prasat_Preah_Vihear-nX-06478.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bf/Khao_phra_viharn_001.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/e/ea/Phoukrisharjuna.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5c/Prasat_Preah_Vihear1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e7/Preah_Vihear_Temple_Cambodia_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/4/47/Preah_Vihear_Temple_in_Annex_I_map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "jo-petra": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/1920px-Al_Deir_Petra.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/20100926_petra150.JPG/1920px-20100926_petra150.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/31_Petra_Monastery_Trail_-_Magnificent_Views_in_Petra_-_panoramio.jpg/1920px-31_Petra_Monastery_Trail_-_Magnificent_Views_in_Petra_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Al-Siq_2.jpg/1920px-Al-Siq_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/1920px-Al_Deir_Petra.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Al_khazneh.jpg/1920px-Al_khazneh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Amphitheatre%2C_Petra%2C_Jordan1.jpg/1920px-Amphitheatre%2C_Petra%2C_Jordan1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "jo-quseir-amra": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Qusayr_Amra.jpg/1920px-Qusayr_Amra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Ajlun_castle.jpg/1920px-Ajlun_castle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Jordan_Qusair_Amra_2013_0506.jpg/1920px-Jordan_Qusair_Amra_2013_0506.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Qasr_Amra_-_interior_-02.JPG/1920px-Qasr_Amra_-_interior_-02.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Qasr_Kharana_in_Jordan.jpg/1920px-Qasr_Kharana_in_Jordan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Qusayr_Amra.jpg/1920px-Qusayr_Amra.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b4/Quseir_Amra_-_world_heritage.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "gr-olympia": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ancient_Olympia%2C_Greece2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/0/03/2011_Dimos_Archeas_Olymbias.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/c/cf/Ancient_Olympia%2C_Greece2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Facade_of_Philip_II_tomb_Vergina_Greece.jpg/1920px-Facade_of_Philip_II_tomb_Vergina_Greece.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Greece-0585_%282215943566%29.jpg/1920px-Greece-0585_%282215943566%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Kronios_baths_at_olympia.jpg/1920px-Kronios_baths_at_olympia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Mystras_palace.JPG/1920px-Mystras_palace.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "de-cologne": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg/1920px-K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/2010-09_Ausschnitt_K%C3%B6lner_Dom2_%28MF%29.JPG/1920px-2010-09_Ausschnitt_K%C3%B6lner_Dom2_%28MF%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Cathedral_main_entrance_b.jpg/1920px-Cathedral_main_entrance_b.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/3/37/CologneCathedralBell02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/9/9d/Cologne_Cathedral_in_the_early_1960s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/55/Cologne_Cathedral_interior_b.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Cologne_Cathedral_stands_intact_amidst_the_destruction_caused_by_Allied_air_raids%2C_9_March_1945._CL2169.jpg/1920px-Cologne_Cathedral_stands_intact_amidst_the_destruction_caused_by_Allied_air_raids%2C_9_March_1945._CL2169.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "de-aachen": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Aachen_Germany_Imperial-Cathedral-01.jpg/1920px-Aachen_Germany_Imperial-Cathedral-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/5/5a/046CupolaSPietro.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/8/83/AC_Dom_Seismometer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/AC_SO_Marienschrein_2026b.jpg/1920px-AC_SO_Marienschrein_2026b.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/db/Aachen_-_Pine_cone_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/33/Aachen_Cathedral%2C_Germany.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Aachen_Cathedral_Barbarossaleuchter_03.jpg/1920px-Aachen_Cathedral_Barbarossaleuchter_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "de-rhine": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/St.Goarshausen_Loreley_Burg_Katz_2016-03-27-17-13-57.jpg/1920px-St.Goarshausen_Loreley_Burg_Katz_2016-03-27-17-13-57.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2011.08.13_509a.jpg/1920px-2011.08.13_509a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Aerial_image_of_the_Upper_Middle_Rhine_Valley.jpg/1920px-Aerial_image_of_the_Upper_Middle_Rhine_Valley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Bacharach3.jpg/1920px-Bacharach3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Buga_2011_Koblenz_-_Rheinseilbahn_07-2010.jpg/1920px-Buga_2011_Koblenz_-_Rheinseilbahn_07-2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/0/07/Burg_Pfalzgrafenstein_-_Kaub.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b9/Burg_Stahleck.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "de-museumsinsel": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Berlin_Museumsinsel_Fernsehturm.jpg/1920px-Berlin_Museumsinsel_Fernsehturm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/AlteNationalgalerie_1a.jpg/1920px-AlteNationalgalerie_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Berlin-BerlinerSchloss-2-Asio_%28cropped%29.JPG/1920px-Berlin-BerlinerSchloss-2-Asio_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Berlin_James-Simon-Galerie_asv2019-07_img1.jpg/1920px-Berlin_James-Simon-Galerie_asv2019-07_img1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Berlin_Museumsinsel_Fernsehturm.jpg/1920px-Berlin_Museumsinsel_Fernsehturm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Berliner_Dom_Museum_Island.jpg/1920px-Berliner_Dom_Museum_Island.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Bodemuseum_-_Front.jpeg/1920px-Bodemuseum_-_Front.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "gb-westminster": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Houses_of_Parliament_in_2022_%28cropped%29.jpg/1920px-Houses_of_Parliament_in_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/9/99/Assassination-of-spencer-perceval.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/36/Barack_Obama_in_the_Members%27_Lobby_of_the_Palace_of_Westminster%2C_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Big_Ben_from_the_Westminster_Bridge.jpg/1920px-Big_Ben_from_the_Westminster_Bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Central_Tower%2C_Palace_of_Westminster.jpg/1920px-Central_Tower%2C_Palace_of_Westminster.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Claude_Monet_-_The_Houses_of_Parliament%2C_Sunset.jpg/1920px-Claude_Monet_-_The_Houses_of_Parliament%2C_Sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Elizabeth_Tower%2C_June_2022.jpg/1920px-Elizabeth_Tower%2C_June_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "gb-giants-causeway": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Causeway-code_poet-4.jpg/1920px-Causeway-code_poet-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Causeway-code_poet-4.jpg/1920px-Causeway-code_poet-4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chaussee_geants_prismes_rouges.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Giant%27s_Causeway_%2814%29.JPG/1920px-Giant%27s_Causeway_%2814%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Giant_Causrway_Jan_2018.jpg/1920px-Giant_Causrway_Jan_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/8/8e/Giants_boot_Dec2004_SeanMcClean.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/The_Chimney_Stacks%2C_Giants_Causeway%2C_County_Antrim.jpg/1920px-The_Chimney_Stacks%2C_Giants_Causeway%2C_County_Antrim.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "ru-kremlin": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Moscow_Kremlin_%288281675670%29.jpg/1920px-Moscow_Kremlin_%288281675670%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Helipad_in_Moscow_Kremlin_2014.JPG/1920px-Helipad_in_Moscow_Kremlin_2014.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/1/11/MoscowKremlinMap.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/MoscowKremlin_AssumptionCathedral_S21.jpg/1920px-MoscowKremlin_AssumptionCathedral_S21.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Moscow_%288352322062%29.jpg/1920px-Moscow_%288352322062%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Moscow_Grand_Kremlin_Palace3.jpg/1920px-Moscow_Grand_Kremlin_Palace3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Moscow_July_2011-10a.jpg/1920px-Moscow_July_2011-10a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "ru-saint-petersburg": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Spb_06-2017_img20_StMichael_Castle_%28cropped%29.jpg/1920px-Spb_06-2017_img20_StMichael_Castle_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/2022-05-18_-_Panorama_of_Stalls_and_Boxes_at_the_Main_Mariinsky_Theatre.jpg/1920px-2022-05-18_-_Panorama_of_Stalls_and_Boxes_at_the_Main_Mariinsky_Theatre.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/4A7A3069_Moika%2C_Saint_Petersburg_%2835468573803%29.jpg/1920px-4A7A3069_Moika%2C_Saint_Petersburg_%2835468573803%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/AKSM-32100D_in_SPB_%28img2%29.jpg/1920px-AKSM-32100D_in_SPB_%28img2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Admiralteystvo_on_water%2C_St.Petersburg_RUS.jpg/1920px-Admiralteystvo_on_water%2C_St.Petersburg_RUS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Admiralty_Chart_No_2239_Bay_and_City_of_Petrograd%2C_Published_1854%2C_Large_Corrections_1908.jpg/1920px-Admiralty_Chart_No_2239_Bay_and_City_of_Petrograd%2C_Published_1854%2C_Large_Corrections_1908.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Admiralty_Embankment_of_Neva_River_in_Saint_Petersburg_during_the_White_nightsIMG_4236.JPG/1920px-Admiralty_Embankment_of_Neva_River_in_Saint_Petersburg_during_the_White_nightsIMG_4236.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "it-pompeii": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg/1920px-Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/80045_Pompeii%2C_Metropolitan_City_of_Naples%2C_Italy_-_panoramio_%2818%29.jpg/1920px-80045_Pompeii%2C_Metropolitan_City_of_Naples%2C_Italy_-_panoramio_%2818%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg/1920px-Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Ancient_Roman_Pompeii_-_Pompeji_-_Campania_-_Italy_-_July_10th_2013_-_26.jpg/1920px-Ancient_Roman_Pompeii_-_Pompeji_-_Campania_-_Italy_-_July_10th_2013_-_26.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Ancient_Roman_Pompeii_-_Pompeji_-_Campania_-_Italy_-_July_10th_2013_-_31.jpg/1920px-Ancient_Roman_Pompeii_-_Pompeji_-_Campania_-_Italy_-_July_10th_2013_-_31.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Ancient_Roman_Pompeii_-_Pompeji_-_Campania_-_Italy_-_July_10th_2013_-_46.jpg/1920px-Ancient_Roman_Pompeii_-_Pompeji_-_Campania_-_Italy_-_July_10th_2013_-_46.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/4/4c/Another_view_of_a_bakery_in_Region_VIII_Pompeii_Walk_%2851813493084%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "it-pisa": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Pisa-Piazza_dei_Miracoli-10-Totale_von_Baptisterium-1983-gje.jpg/1920px-Pisa-Piazza_dei_Miracoli-10-Totale_von_Baptisterium-1983-gje.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/3/36/480PisaPzaMiracoli.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/33/A_Classical_View_of_Leaning_Tower_in_Pisa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/3a/Aerial-perspective-of-the-piazza-del-duomo-created-from-laser-scan-data.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Baptist%C3%A8re_San_Giovanni_-_Pise_%28IT52%29_-_2022-08-31_-_19_%28cropped%29.jpg/1920px-Baptist%C3%A8re_San_Giovanni_-_Pise_%28IT52%29_-_2022-08-31_-_19_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Campo_dei_Mircacoli.jpg/1920px-Campo_dei_Mircacoli.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Camposanto_monumentale_Pisa_%28interno%29.JPG/1920px-Camposanto_monumentale_Pisa_%28interno%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "it-amalfi": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg/1920px-Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Amalfi_Coast%2C_Italy_from_a_tour_boat.jpg/1920px-Amalfi_Coast%2C_Italy_from_a_tour_boat.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg/1920px-Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/0/05/Amalfi_Coast_from_boat.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Amalfi_panorama_I.jpg/1920px-Amalfi_panorama_I.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Atrani_%28Costiera_Amalfitana%2C_23-8-2011%29.jpg/1920px-Atrani_%28Costiera_Amalfitana%2C_23-8-2011%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/9/90/Positano_2005a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "it-matera": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Matera_boenisch_nov_2005.jpg/1920px-Matera_boenisch_nov_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/4/49/Basilicata_Matera1_tango7174.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a6/Basilicata_Matera6_tango7174.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Ita11141_01.jpg/1920px-Ita11141_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Ita11141_04.jpg/1920px-Ita11141_04.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Matera_boenisch_nov_2005.jpg/1920px-Matera_boenisch_nov_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Matera_casamuseo.jpg/1920px-Matera_casamuseo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "it-dolomites": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Faloria_Cortina_d%27Ampezzo_10.jpg/1920px-Faloria_Cortina_d%27Ampezzo_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Alps_location_map.png/1920px-Alps_location_map.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Faloria_Cortina_d%27Ampezzo_10.jpg/1920px-Faloria_Cortina_d%27Ampezzo_10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Frea_pass_Sella_group_Dolomites.jpg/1920px-Frea_pass_Sella_group_Dolomites.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Marmolada_%2B_Sellaronda_tour_45a.jpg/1920px-Marmolada_%2B_Sellaronda_tour_45a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Parco_Naturale_Tre_Cime_horses_3.jpg/1920px-Parco_Naturale_Tre_Cime_horses_3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/f/fd/Tofana_-_Dolomiti_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "fr-pont-du-gard": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/1920px-Pont_du_Gard_BLS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/4/4e/AcueductoSegovia_edit1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/e/e1/Aqueduc_pont_du_gard.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Pont-de-gard-clerisseau-1804.jpg/1920px-Pont-de-gard-clerisseau-1804.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/c/c4/Pont-du-gard-hubert-robert-1786.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/59/Pont_Du_Gard2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/3c/Pont_Du_Gard_-_entrada.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "fr-strasbourg": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Strasbourg_Cathedral.jpg/1920px-Strasbourg_Cathedral.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Absolute_Bibliotheque_nationale_01.jpg/1920px-Absolute_Bibliotheque_nationale_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Absolute_Chateau_de_Pourtales_01.JPG/1920px-Absolute_Chateau_de_Pourtales_01.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Absolute_Maison_des_tanneurs_01.JPG/1920px-Absolute_Maison_des_tanneurs_01.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Absolute_Pavillon_Jos%C3%A9phine_01.jpg/1920px-Absolute_Pavillon_Jos%C3%A9phine_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Absolute_Petite_France_02.jpg/1920px-Absolute_Petite_France_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Absolute_place_Kleber_02.jpg/1920px-Absolute_place_Kleber_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "es-alhambra": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1920px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/-Courtyard_of_the_Lions%2C_Alhambra%2C_Granada-_MET_DP366396.jpg/1920px--Courtyard_of_the_Lions%2C_Alhambra%2C_Granada-_MET_DP366396.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a4/12._Museo_Alhambra_%2841538755801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Aa_old_gateway_across_rio_darro_in_albaicin_in_granada.jpg/1920px-Aa_old_gateway_across_rio_darro_in_albaicin_in_granada.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Alhambra%2C_Alcazaba%2C_Torre_Quebrada_01_%284392663424%29.jpg/1920px-Alhambra%2C_Alcazaba%2C_Torre_Quebrada_01_%284392663424%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Alhambra_%285987161547%29.jpg/1920px-Alhambra_%285987161547%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Alhambra_2015_004.jpg/1920px-Alhambra_2015_004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "es-cordoba": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1920px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/0/0d/2002-10-26_11-15_Andalusien%2C_Lissabon_157_C%C3%B3rdoba%2C_Mezquita.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/B%C3%B3veda_de_la_Capilla_de_Villaviciosa_%28Mezquita-Catedral_de_C%C3%B3rdoba%29.jpg/1920px-B%C3%B3veda_de_la_Capilla_de_Villaviciosa_%28Mezquita-Catedral_de_C%C3%B3rdoba%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/B%C3%B3veda_del_crucero_-_Mezquita-Catedral_de_C%C3%B3rdoba.jpg/1920px-B%C3%B3veda_del_crucero_-_Mezquita-Catedral_de_C%C3%B3rdoba.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Capilla_de_Villaviciosa%2C_Mosque_of_Cordoba%2C_Spain_-_DSC07112.JPG/1920px-Capilla_de_Villaviciosa%2C_Mosque_of_Cordoba%2C_Spain_-_DSC07112.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Capilla_de_Villaviciosa%2C_Mosque_of_Cordoba%2C_Spain_-_DSC07117.JPG/1920px-Capilla_de_Villaviciosa%2C_Mosque_of_Cordoba%2C_Spain_-_DSC07117.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Capilla_de_la_Concepci%C3%B3n_-_Mezquita_de_C%C3%B3rdoba_002.jpg/1920px-Capilla_de_la_Concepci%C3%B3n_-_Mezquita_de_C%C3%B3rdoba_002.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "es-gaudi": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/%28Barcelona%29_The_Beggars_Cathedral_by_Joaquim_Mir_-_Museu_Nacional_d%27Art_de_Catalunya.jpg/1920px-%28Barcelona%29_The_Beggars_Cathedral_by_Joaquim_Mir_-_Museu_Nacional_d%27Art_de_Catalunya.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/1/1d/019_Sagrada_Fam%C3%ADlia%2C_interior%2C_fa%C3%A7ana_de_la_Gl%C3%B2ria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5a/046CupolaSPietro.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/0/06/AlphaOmega.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Apse_Ceiling%2C_Sagrada_Fam%C3%ADlia%2C_Barcelona%2C_2023.jpg/1920px-Apse_Ceiling%2C_Sagrada_Fam%C3%ADlia%2C_Barcelona%2C_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Apse_of_the_Sagrada_Fam%C3%ADlia%2C_Barcelona%2C_2023.jpg/1920px-Apse_of_the_Sagrada_Fam%C3%ADlia%2C_Barcelona%2C_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-goreme": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Autumn_in_G%C3%B6reme_Valley.jpg/1920px-Autumn_in_G%C3%B6reme_Valley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Autumn_in_G%C3%B6reme_Valley.jpg/1920px-Autumn_in_G%C3%B6reme_Valley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Cappadocia_Chimneys_-_DWiW.jpg/1920px-Cappadocia_Chimneys_-_DWiW.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Tent_rocks_between_Cavusin_and_Avanos.jpg/1920px-Tent_rocks_between_Cavusin_and_Avanos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/e/ea/Turkey_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "tr-divrigi": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Divrigi_Darussifa.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Ankara_Displays_in_Ankara_Vak%C4%B1f_Eserleri_M%C3%BCzesi_Woodwork_From_the_Ulu_Camii_in_Divri%C4%9Fi_in_2014_07.jpg/1920px-Ankara_Displays_in_Ankara_Vak%C4%B1f_Eserleri_M%C3%BCzesi_Woodwork_From_the_Ulu_Camii_in_Divri%C4%9Fi_in_2014_07.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/9/99/Atat%C3%BCrk_Congress_and_Ethnographic_Museum_in_Sivas_-_Divrigi_woodwork_8178.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Atat%C3%BCrk_Congress_and_Ethnographic_Museum_in_Sivas_-_Divrigi_woodwork_8179.jpg/1920px-Atat%C3%BCrk_Congress_and_Ethnographic_Museum_in_Sivas_-_Divrigi_woodwork_8179.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/a/ac/Divrigi%2CMoschee-P1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/9/93/Divrigi%2CN-P1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/5/50/Divrigi%2CN-P2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "tr-hattusha": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Lion_Gate%2C_Hattusa_13_%28cropped%29.jpg/1920px-Lion_Gate%2C_Hattusa_13_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Hattusa%2C_capital_of_the_Hittite_Empire_04.jpg/1920px-Hattusa%2C_capital_of_the_Hittite_Empire_04.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Hattusa_Green_Stone_2019-12-08.jpg/1920px-Hattusa_Green_Stone_2019-12-08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Hattusa_Yerkapi_rampant.JPG/1920px-Hattusa_Yerkapi_rampant.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/2/20/Hattusa_magazzini_per_cereali.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Hattusa_reconstructed_wall.JPG/1920px-Hattusa_reconstructed_wall.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Hattusa_reliefs1.jpg/1920px-Hattusa_reliefs1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-nemrut": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mount_Nemrut_-_East_Terrace_%284961323529%29.jpg/1920px-Mount_Nemrut_-_East_Terrace_%284961323529%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/APOLLON_NEMRUT_MOUNTAIN.jpg/1920px-APOLLON_NEMRUT_MOUNTAIN.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Eagle_and_Lion_%284962096376%29.jpg/1920px-Eagle_and_Lion_%284962096376%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Goddess_of_Kommagene_%28Tyche%29_%284961562037%29.jpg/1920px-Goddess_of_Kommagene_%28Tyche%29_%284961562037%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Heads_on_Mount_Nemrut.JPG/1920px-Heads_on_Mount_Nemrut.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Heracles_Artagnes_Ares_%284961567803%29.jpg/1920px-Heracles_Artagnes_Ares_%284961567803%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Mount_Nemrut_%281%29.JPG/1920px-Mount_Nemrut_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-bursa": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Bursa_image.jpg/1920px-Bursa_image.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Archaeological_Museum_6978.jpg/1920px-Archaeological_Museum_6978.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Botanik_park_-Bursa_.09_march_09_-_panoramio.jpg/1920px-Botanik_park_-Bursa_.09_march_09_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/78/Bursa%2C_Governorate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Bursa%2C_Turkey%2C_ca._1895.jpg/1920px-Bursa%2C_Turkey%2C_ca._1895.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bursa%2C_Turkey_%284505709750%29.jpg/1920px-Bursa%2C_Turkey_%284505709750%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bursa001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "tr-pergamon": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Acropolis_-_Bergama_%28Pergamon%29_-_Turkey_-_10_%285747249729%29.jpg/1920px-Acropolis_-_Bergama_%28Pergamon%29_-_Turkey_-_10_%285747249729%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Acropolis_-_Bergama_%28Pergamon%29_-_Turkey_-_10_%285747249729%29.jpg/1920px-Acropolis_-_Bergama_%28Pergamon%29_-_Turkey_-_10_%285747249729%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/78/Acropolis_of_Pergamon_-_Friedrich_Thierch_-_1882.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Bergama_-_AKRAPOL_-_panoramio_%284%29.jpg/1920px-Bergama_-_AKRAPOL_-_panoramio_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Kleinasien_II.jpg/1920px-Kleinasien_II.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d9/MYSIA%2C_Pergamon._Mid_5th_century_BCE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Mithridates_VI_Louvre.jpg/1920px-Mithridates_VI_Louvre.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-diyarbakir": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Diyarbakir_walls.JPG/1920px-Diyarbakir_walls.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Dag_Kapi_Diyarbakir_DSCF7976.jpg/1920px-Dag_Kapi_Diyarbakir_DSCF7976.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Diyarbakir_city_walls_DSCF9385.jpg/1920px-Diyarbakir_city_walls_DSCF9385.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Diyarbakir_walls.JPG/1920px-Diyarbakir_walls.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/SilifkeKale4.jpg/1920px-SilifkeKale4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TurkeyBodrumCastle.jpg/1920px-TurkeyBodrumCastle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-ephesus": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ephesus_Celsus_Library_Fa%C3%A7ade.jpg/1920px-Ephesus_Celsus_Library_Fa%C3%A7ade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/4/42/Aqueduct_near_Ephesus_-_Mayer_Luigi_-_1810.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b6/Asia_laea_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Coin_found_at_Ephesus_depicting_the_Temple_of_Artemis.jpg/1920px-Coin_found_at_Ephesus_depicting_the_Temple_of_Artemis.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Efes_M%C3%BCzesi%2C_2019_10.jpg/1920px-Efes_M%C3%BCzesi%2C_2019_10.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Ephesos_amphitheatre.jpg/1920px-Ephesos_amphitheatre.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/76/Ephesos_historical_topography.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "tr-aphrodisias": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/The_Temple_of_Aphrodite%2C_built_in_the_Ionic_order_in_stages_during_the_Roman_period_%28from_1st_century_BC_to_2nd_century_AD%29_and_later_converted_into_a_Christian_basilica%2C_Aphrodisias%2C_Caria%2C_Turkey_%2820300922019%29.jpg/1920px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/a/ab/4542_-_Istanbul_-_Museo_archeol._-_Donna_-_sec._II_d.C._-_da_Afrodisia_-_Foto_G._Dall%27Orto_28-5-2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Afrodisias_-_Sebasti%C3%B3n_-_Sebasteion.jpg/1920px-Afrodisias_-_Sebasti%C3%B3n_-_Sebasteion.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Afrodisias_408.jpg/1920px-Afrodisias_408.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Afrodite_of_Aphrodisias_-_Cult_Image.jpg/1920px-Afrodite_of_Aphrodisias_-_Cult_Image.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Aphrodisias%2C_sarcophagi.jpg/1920px-Aphrodisias%2C_sarcophagi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Aphrodisias%2C_stone_heads.jpg/1920px-Aphrodisias%2C_stone_heads.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "us-statue-of-liberty": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Front_view_of_Statue_of_Liberty_%28cropped%29.jpg/1920px-Front_view_of_Statue_of_Liberty_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/2014-09-15_16-14-55_lion-belfort.jpg/1920px-2014-09-15_16-14-55_lion-belfort.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Black_Tom_Island_from_Liberty_Island_June_2024.jpg/1920px-Black_Tom_Island_from_Liberty_Island_June_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/CIRCLE_LINE_FERRY_CARRIES_TOURISTS_TO_STATUE_OF_LIBERTY_IN_UPPER_NEW_YORK_BAY_-_NARA_-_547838.jpg/1920px-CIRCLE_LINE_FERRY_CARRIES_TOURISTS_TO_STATUE_OF_LIBERTY_IN_UPPER_NEW_YORK_BAY_-_NARA_-_547838.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Collossal_hand_and_torch._Bartholdi%27s_statue_of_%22Liberty.%22%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Collossal_hand_and_torch._Bartholdi%27s_statue_of_%22Liberty.%22%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/e/ef/Disc_Sol_BM_GR1899.12-1.2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/6/6e/EdwardMoran-UnveilingTheStatueofLiberty1886Large.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "pe-cusco": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Vista_Calle_Suecia.jpg/1920px-Vista_Calle_Suecia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/17th_century_painting_of_the_city_of_Cusco_before_the_1650_Earthquake.jpg/1920px-17th_century_painting_of_the_city_of_Cusco_before_the_1650_Earthquake.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Aeropuerto_Internacional_Alejandro_Velasco_Astete_-_Cusco.jpg/1920px-Aeropuerto_Internacional_Alejandro_Velasco_Astete_-_Cusco.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Arco_de_Santa_Clara%2C_Cuzco.jpg/1920px-Arco_de_Santa_Clara%2C_Cuzco.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/9/9a/Braun_Cusco_UBHD.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Calle_Mantas_-_Cuzco.jpg/1920px-Calle_Mantas_-_Cuzco.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Catedral%2C_Plaza_de_Armas%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_78.JPG/1920px-Catedral%2C_Plaza_de_Armas%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_78.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "cn-mogao": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Mogao_Caves_%2854376969262%29.jpg/1920px-Mogao_Caves_%2854376969262%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Anonymous-Bodhisattva_Leading_the_Way.jpg/1920px-Anonymous-Bodhisattva_Leading_the_Way.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/3/3d/BeijingNationalArtMuseumofChina7.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/9/90/Buddhist_donors_from_Cave_98_at_Mo-kao.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/China_edcp_relief_location_map.jpg/1920px-China_edcp_relief_location_map.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/e/ed/Dinastia_tang%2C_bodhisattva_avalokitesvara_a_8_braccia%2C_dalle_grotte_di_mogao%2C_890-910_ca..JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/9/9e/Dinastia_tang%2C_re_celeste_%28lokapala%29%2C_grotte_di_mogao%2C_VII-VIII_sec..JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "jo-wadi-rum": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Mountain_in_Wadi_Rum%2C_Jordan.jpg/1920px-Mountain_in_Wadi_Rum%2C_Jordan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Camp_in_jordan.jpg/1920px-Camp_in_jordan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/b/b3/Eghabsl%C3%A4ger.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/2/26/Flight_of_Fancy%2C_Jebel_Rum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/GabelRum01_ST_07.JPG/1920px-GabelRum01_ST_07.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Jordan%2C_Wadi_Rum_Desert%2C_Jebel_Khazali.jpg/1920px-Jordan%2C_Wadi_Rum_Desert%2C_Jebel_Khazali.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Jordan%2C_Wadi_Rum_Desert%2C_Khor_al_Ajram.jpg/1920px-Jordan%2C_Wadi_Rum_Desert%2C_Khor_al_Ajram.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "de-bauhaus": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/6265_Dessau.JPG/1920px-6265_Dessau.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/6265_Dessau.JPG/1920px-6265_Dessau.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/a/aa/Bauhaus-Dessau_Festsaal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/1/19/Bauhaus-Dessau_Festsaal_B%C3%BChnenbeleuchtung.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/36/Bauhaus-Dessau_Wohnheim_Balkone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/7/74/BauhausType.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/33/Bauhaus_Chemnitz_hb.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "ru-baikal": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Baikal.A2001296.0420.250m-NASA.jpg/1920px-Baikal.A2001296.0420.250m-NASA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/4/46/26_swiatoinos.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d0/Baikal-Flohkrebs.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/c/ce/Baikal-S1999276045323.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a7/Baikal-seal_4747-pho.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Baikal.A2001296.0420.250m-NASA.jpg/1920px-Baikal.A2001296.0420.250m-NASA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/f/fe/Baikal_1739.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    ]
+  },
+  "es-santiago": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Santiago_cathedral_2021.jpg/1920px-Santiago_cathedral_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/036_Santiago_%28da_Compostela%29_Portico_de_la_G_loria_in_der_Kathedrale.jpg/1920px-036_Santiago_%28da_Compostela%29_Portico_de_la_G_loria_in_der_Kathedrale.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/5/5a/046CupolaSPietro.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/110_Santiago_%28da_Compostela%29_Westfassade_der_Kathedrale.jpg/1920px-110_Santiago_%28da_Compostela%29_Westfassade_der_Kathedrale.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ap%C3%B3stoles_del_P%C3%B3rtico_de_la_Gloria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/a/a9/El_P%C3%B3rtico_de_la_Gloria_de_la_Catedral_de_Santiago_de_Compostela%2C_1849%2C_Jenaro_P%C3%A9rez_Villaamil%2C_Palacio_de_la_Moncloa%2C_Madrid.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/FP_Toledo_Cathedral_2025_-_West_fa%C3%A7ade.jpg/1920px-FP_Toledo_Cathedral_2025_-_West_fa%C3%A7ade.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-pamukkale": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Pamukkale%2C_Denizli_2026_68.jpg/1920px-Pamukkale%2C_Denizli_2026_68.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Pamukkale%2C_Denizli_2026_55.jpg/1920px-Pamukkale%2C_Denizli_2026_55.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Pamukkale%2C_Denizli_2026_68.jpg/1920px-Pamukkale%2C_Denizli_2026_68.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/PamukkaleView.jpg/1920px-PamukkaleView.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Pamukkale_2_4_Commons.jpg/1920px-Pamukkale_2_4_Commons.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Pamukkale_30.jpg/1920px-Pamukkale_30.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Pamukkale_32.jpg/1920px-Pamukkale_32.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-selimiye": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Selimiye_Mosque_%2815051985908%29_%28cropped%29.jpg/1920px-Selimiye_Mosque_%2815051985908%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/2013-Turquia-Edirne-0006_%2837184674376%29.jpg/1920px-2013-Turquia-Edirne-0006_%2837184674376%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/2013-Turquia-Edirne-0019_%2836521986654%29.jpg/1920px-2013-Turquia-Edirne-0019_%2836521986654%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Courtyard_of_the_Selimiye_Mosque_3154.jpg/1920px-Courtyard_of_the_Selimiye_Mosque_3154.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtyard_of_the_Selimiye_Mosque_3172.jpg/1920px-Courtyard_of_the_Selimiye_Mosque_3172.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Courtyard_of_the_Selimiye_Mosque_3175.jpg/1920px-Courtyard_of_the_Selimiye_Mosque_3175.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Edirne_%2815465898222%29.jpg/1920px-Edirne_%2815465898222%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  },
+  "tr-ani": {
+    "hero": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Ani_Harabeleri_2.jpg/1920px-Ani_Harabeleri_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/3/3b/12_2024_Baykal_-_Church_of_St._Gregory_of_the_Abughamrents.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/3/35/12_2024_Baykal_Eastern_Turkey-300.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/6/6f/12_2024_Baykal_Eastern_Turkey-314.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/20110419_Ani_North_Walls_Turkey_Panorama.jpg/1920px-20110419_Ani_North_Walls_Turkey_Panorama.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/20110419_Church_of_Redeemer_Collage_Ani_Turkey.jpg/1920px-20110419_Church_of_Redeemer_Collage_Ani_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/20110419_Georgian_Church_Ani_Turkey.jpg/1920px-20110419_Georgian_Church_Ani_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ]
+  }
+}

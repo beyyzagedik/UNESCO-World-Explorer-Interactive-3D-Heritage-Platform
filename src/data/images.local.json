@@ -1,0 +1,1130 @@
+{
+  "eg-giza": {
+    "hero": "/heritage/eg-giza/hero.webp",
+    "gallery": [
+      "/heritage/eg-giza/g1.webp",
+      "/heritage/eg-giza/g2.webp",
+      "/heritage/eg-giza/g3.webp",
+      "/heritage/eg-giza/g4.webp"
+    ]
+  },
+  "eg-thebes": {
+    "hero": "/heritage/eg-thebes/hero.webp",
+    "gallery": [
+      "/heritage/eg-thebes/g1.webp",
+      "/heritage/eg-thebes/g2.webp",
+      "/heritage/eg-thebes/g3.webp",
+      "/heritage/eg-thebes/g4.webp"
+    ]
+  },
+  "eg-abu-simbel": {
+    "hero": "/heritage/eg-abu-simbel/hero.webp",
+    "gallery": [
+      "/heritage/eg-abu-simbel/g1.webp",
+      "/heritage/eg-abu-simbel/g2.webp",
+      "/heritage/eg-abu-simbel/g3.webp",
+      "/heritage/eg-abu-simbel/g4.webp"
+    ]
+  },
+  "eg-historic-cairo": {
+    "hero": "/heritage/eg-historic-cairo/hero.webp",
+    "gallery": [
+      "/heritage/eg-historic-cairo/g1.webp",
+      "/heritage/eg-historic-cairo/g2.webp",
+      "/heritage/eg-historic-cairo/g3.webp",
+      "/heritage/eg-historic-cairo/g4.webp"
+    ]
+  },
+  "eg-saint-catherine": {
+    "hero": "/heritage/eg-saint-catherine/hero.webp",
+    "gallery": [
+      "/heritage/eg-saint-catherine/g1.webp",
+      "/heritage/eg-saint-catherine/g2.webp",
+      "/heritage/eg-saint-catherine/g3.webp",
+      "/heritage/eg-saint-catherine/g4.webp"
+    ]
+  },
+  "ma-ait-ben-haddou": {
+    "hero": "/heritage/ma-ait-ben-haddou/hero.webp",
+    "gallery": [
+      "/heritage/ma-ait-ben-haddou/g1.webp",
+      "/heritage/ma-ait-ben-haddou/g2.webp",
+      "/heritage/ma-ait-ben-haddou/g3.webp",
+      "/heritage/ma-ait-ben-haddou/g4.webp"
+    ]
+  },
+  "ma-volubilis": {
+    "hero": "/heritage/ma-volubilis/hero.webp",
+    "gallery": [
+      "/heritage/ma-volubilis/g1.webp",
+      "/heritage/ma-volubilis/g2.webp",
+      "/heritage/ma-volubilis/g3.webp",
+      "/heritage/ma-volubilis/g4.webp"
+    ]
+  },
+  "au-great-barrier-reef": {
+    "hero": "/heritage/au-great-barrier-reef/hero.webp",
+    "gallery": [
+      "/heritage/au-great-barrier-reef/g1.webp",
+      "/heritage/au-great-barrier-reef/g2.webp",
+      "/heritage/au-great-barrier-reef/g3.webp",
+      "/heritage/au-great-barrier-reef/g4.webp"
+    ]
+  },
+  "au-uluru": {
+    "hero": "/heritage/au-uluru/hero.webp",
+    "gallery": [
+      "/heritage/au-uluru/g1.webp",
+      "/heritage/au-uluru/g2.webp",
+      "/heritage/au-uluru/g3.webp",
+      "/heritage/au-uluru/g4.webp"
+    ]
+  },
+  "au-sydney-opera-house": {
+    "hero": "/heritage/au-sydney-opera-house/hero.webp",
+    "gallery": [
+      "/heritage/au-sydney-opera-house/g1.webp",
+      "/heritage/au-sydney-opera-house/g2.webp",
+      "/heritage/au-sydney-opera-house/g3.webp",
+      "/heritage/au-sydney-opera-house/g4.webp"
+    ]
+  },
+  "us-everglades": {
+    "hero": "/heritage/us-everglades/hero.webp",
+    "gallery": [
+      "/heritage/us-everglades/g1.webp",
+      "/heritage/us-everglades/g2.webp",
+      "/heritage/us-everglades/g3.webp",
+      "/heritage/us-everglades/g4.webp"
+    ]
+  },
+  "mx-chichen-itza": {
+    "hero": "/heritage/mx-chichen-itza/hero.webp",
+    "gallery": [
+      "/heritage/mx-chichen-itza/g1.webp",
+      "/heritage/mx-chichen-itza/g2.webp",
+      "/heritage/mx-chichen-itza/g3.webp",
+      "/heritage/mx-chichen-itza/g4.webp"
+    ]
+  },
+  "mx-teotihuacan": {
+    "hero": "/heritage/mx-teotihuacan/hero.webp",
+    "gallery": [
+      "/heritage/mx-teotihuacan/g1.webp",
+      "/heritage/mx-teotihuacan/g2.webp",
+      "/heritage/mx-teotihuacan/g3.webp",
+      "/heritage/mx-teotihuacan/g4.webp"
+    ]
+  },
+  "mx-mexico-city": {
+    "hero": "/heritage/mx-mexico-city/hero.webp",
+    "gallery": [
+      "/heritage/mx-mexico-city/g1.webp",
+      "/heritage/mx-mexico-city/g2.webp",
+      "/heritage/mx-mexico-city/g3.webp",
+      "/heritage/mx-mexico-city/g4.webp"
+    ]
+  },
+  "mx-palenque": {
+    "hero": "/heritage/mx-palenque/hero.webp",
+    "gallery": [
+      "/heritage/mx-palenque/g1.webp",
+      "/heritage/mx-palenque/g2.webp",
+      "/heritage/mx-palenque/g3.webp",
+      "/heritage/mx-palenque/g4.webp"
+    ]
+  },
+  "pe-huascaran": {
+    "hero": "/heritage/pe-huascaran/hero.webp",
+    "gallery": [
+      "/heritage/pe-huascaran/g1.webp",
+      "/heritage/pe-huascaran/g2.webp",
+      "/heritage/pe-huascaran/g3.webp",
+      "/heritage/pe-huascaran/g4.webp"
+    ]
+  },
+  "br-ouro-preto": {
+    "hero": "/heritage/br-ouro-preto/hero.webp",
+    "gallery": [
+      "/heritage/br-ouro-preto/g1.webp",
+      "/heritage/br-ouro-preto/g2.webp",
+      "/heritage/br-ouro-preto/g3.webp",
+      "/heritage/br-ouro-preto/g4.webp"
+    ]
+  },
+  "br-brasilia": {
+    "hero": "/heritage/br-brasilia/hero.webp",
+    "gallery": [
+      "/heritage/br-brasilia/g1.webp",
+      "/heritage/br-brasilia/g2.webp",
+      "/heritage/br-brasilia/g3.webp",
+      "/heritage/br-brasilia/g4.webp"
+    ]
+  },
+  "br-iguacu": {
+    "hero": "/heritage/br-iguacu/hero.webp",
+    "gallery": [
+      "/heritage/br-iguacu/g1.webp",
+      "/heritage/br-iguacu/g2.webp",
+      "/heritage/br-iguacu/g3.webp",
+      "/heritage/br-iguacu/g4.webp"
+    ]
+  },
+  "br-salvador": {
+    "hero": "/heritage/br-salvador/hero.webp",
+    "gallery": [
+      "/heritage/br-salvador/g1.webp",
+      "/heritage/br-salvador/g2.webp",
+      "/heritage/br-salvador/g3.webp",
+      "/heritage/br-salvador/g4.webp"
+    ]
+  },
+  "cn-jiuzhaigou": {
+    "hero": "/heritage/cn-jiuzhaigou/hero.webp",
+    "gallery": [
+      "/heritage/cn-jiuzhaigou/g1.webp",
+      "/heritage/cn-jiuzhaigou/g2.webp",
+      "/heritage/cn-jiuzhaigou/g3.webp",
+      "/heritage/cn-jiuzhaigou/g4.webp"
+    ]
+  },
+  "cn-suzhou": {
+    "hero": "/heritage/cn-suzhou/hero.webp",
+    "gallery": [
+      "/heritage/cn-suzhou/g1.webp",
+      "/heritage/cn-suzhou/g2.webp",
+      "/heritage/cn-suzhou/g3.webp",
+      "/heritage/cn-suzhou/g4.webp"
+    ]
+  },
+  "cn-south-china-karst": {
+    "hero": "/heritage/cn-south-china-karst/hero.webp",
+    "gallery": [
+      "/heritage/cn-south-china-karst/g1.webp",
+      "/heritage/cn-south-china-karst/g2.webp",
+      "/heritage/cn-south-china-karst/g3.webp",
+      "/heritage/cn-south-china-karst/g4.webp"
+    ]
+  },
+  "in-taj-mahal": {
+    "hero": "/heritage/in-taj-mahal/hero.webp",
+    "gallery": [
+      "/heritage/in-taj-mahal/g1.webp",
+      "/heritage/in-taj-mahal/g2.webp",
+      "/heritage/in-taj-mahal/g3.webp",
+      "/heritage/in-taj-mahal/g4.webp"
+    ]
+  },
+  "in-ajanta": {
+    "hero": "/heritage/in-ajanta/hero.webp",
+    "gallery": [
+      "/heritage/in-ajanta/g1.webp",
+      "/heritage/in-ajanta/g2.webp",
+      "/heritage/in-ajanta/g3.webp",
+      "/heritage/in-ajanta/g4.webp"
+    ]
+  },
+  "jp-kyoto": {
+    "hero": "/heritage/jp-kyoto/hero.webp",
+    "gallery": [
+      "/heritage/jp-kyoto/g1.webp",
+      "/heritage/jp-kyoto/g2.webp",
+      "/heritage/jp-kyoto/g3.webp",
+      "/heritage/jp-kyoto/g4.webp"
+    ]
+  },
+  "jp-itsukushima": {
+    "hero": "/heritage/jp-itsukushima/hero.webp",
+    "gallery": [
+      "/heritage/jp-itsukushima/g1.webp",
+      "/heritage/jp-itsukushima/g2.webp",
+      "/heritage/jp-itsukushima/g3.webp",
+      "/heritage/jp-itsukushima/g4.webp"
+    ]
+  },
+  "jp-hiroshima": {
+    "hero": "/heritage/jp-hiroshima/hero.webp",
+    "gallery": [
+      "/heritage/jp-hiroshima/g1.webp",
+      "/heritage/jp-hiroshima/g2.webp",
+      "/heritage/jp-hiroshima/g3.webp",
+      "/heritage/jp-hiroshima/g4.webp"
+    ]
+  },
+  "jp-shirakawa-go": {
+    "hero": "/heritage/jp-shirakawa-go/hero.webp",
+    "gallery": [
+      "/heritage/jp-shirakawa-go/g1.webp",
+      "/heritage/jp-shirakawa-go/g2.webp",
+      "/heritage/jp-shirakawa-go/g3.webp",
+      "/heritage/jp-shirakawa-go/g4.webp"
+    ]
+  },
+  "jp-fuji": {
+    "hero": "/heritage/jp-fuji/hero.webp",
+    "gallery": [
+      "/heritage/jp-fuji/g1.webp",
+      "/heritage/jp-fuji/g2.webp",
+      "/heritage/jp-fuji/g3.webp",
+      "/heritage/jp-fuji/g4.webp"
+    ]
+  },
+  "gr-acropolis": {
+    "hero": "/heritage/gr-acropolis/hero.webp",
+    "gallery": [
+      "/heritage/gr-acropolis/g1.webp",
+      "/heritage/gr-acropolis/g2.webp",
+      "/heritage/gr-acropolis/g3.webp",
+      "/heritage/gr-acropolis/g4.webp"
+    ]
+  },
+  "gr-delphi": {
+    "hero": "/heritage/gr-delphi/hero.webp",
+    "gallery": [
+      "/heritage/gr-delphi/g1.webp",
+      "/heritage/gr-delphi/g2.webp",
+      "/heritage/gr-delphi/g3.webp",
+      "/heritage/gr-delphi/g4.webp"
+    ]
+  },
+  "gr-meteora": {
+    "hero": "/heritage/gr-meteora/hero.webp",
+    "gallery": [
+      "/heritage/gr-meteora/g1.webp",
+      "/heritage/gr-meteora/g2.webp",
+      "/heritage/gr-meteora/g3.webp",
+      "/heritage/gr-meteora/g4.webp"
+    ]
+  },
+  "gr-rhodes": {
+    "hero": "/heritage/gr-rhodes/hero.webp",
+    "gallery": [
+      "/heritage/gr-rhodes/g1.webp",
+      "/heritage/gr-rhodes/g2.webp",
+      "/heritage/gr-rhodes/g3.webp",
+      "/heritage/gr-rhodes/g4.webp"
+    ]
+  },
+  "gr-athos": {
+    "hero": "/heritage/gr-athos/hero.webp",
+    "gallery": [
+      "/heritage/gr-athos/g1.webp",
+      "/heritage/gr-athos/g2.webp",
+      "/heritage/gr-athos/g3.webp",
+      "/heritage/gr-athos/g4.webp"
+    ]
+  },
+  "de-wurzburg": {
+    "hero": "/heritage/de-wurzburg/hero.webp",
+    "gallery": [
+      "/heritage/de-wurzburg/g1.webp",
+      "/heritage/de-wurzburg/g2.webp",
+      "/heritage/de-wurzburg/g3.webp",
+      "/heritage/de-wurzburg/g4.webp"
+    ]
+  },
+  "gb-stonehenge": {
+    "hero": "/heritage/gb-stonehenge/hero.webp",
+    "gallery": [
+      "/heritage/gb-stonehenge/g1.webp",
+      "/heritage/gb-stonehenge/g2.webp",
+      "/heritage/gb-stonehenge/g3.webp",
+      "/heritage/gb-stonehenge/g4.webp"
+    ]
+  },
+  "gb-tower": {
+    "hero": "/heritage/gb-tower/hero.webp",
+    "gallery": [
+      "/heritage/gb-tower/g1.webp",
+      "/heritage/gb-tower/g2.webp",
+      "/heritage/gb-tower/g3.webp",
+      "/heritage/gb-tower/g4.webp"
+    ]
+  },
+  "gb-bath": {
+    "hero": "/heritage/gb-bath/hero.webp",
+    "gallery": [
+      "/heritage/gb-bath/g1.webp",
+      "/heritage/gb-bath/g2.webp",
+      "/heritage/gb-bath/g3.webp",
+      "/heritage/gb-bath/g4.webp"
+    ]
+  },
+  "gb-hadrians-wall": {
+    "hero": "/heritage/gb-hadrians-wall/hero.webp",
+    "gallery": [
+      "/heritage/gb-hadrians-wall/g1.webp",
+      "/heritage/gb-hadrians-wall/g2.webp",
+      "/heritage/gb-hadrians-wall/g3.webp",
+      "/heritage/gb-hadrians-wall/g4.webp"
+    ]
+  },
+  "ru-kizhi": {
+    "hero": "/heritage/ru-kizhi/hero.webp",
+    "gallery": [
+      "/heritage/ru-kizhi/g1.webp",
+      "/heritage/ru-kizhi/g2.webp",
+      "/heritage/ru-kizhi/g3.webp",
+      "/heritage/ru-kizhi/g4.webp"
+    ]
+  },
+  "it-rome": {
+    "hero": "/heritage/it-rome/hero.webp",
+    "gallery": [
+      "/heritage/it-rome/g1.webp",
+      "/heritage/it-rome/g2.webp",
+      "/heritage/it-rome/g3.webp"
+    ]
+  },
+  "it-venice": {
+    "hero": "/heritage/it-venice/hero.webp",
+    "gallery": [
+      "/heritage/it-venice/g1.webp",
+      "/heritage/it-venice/g2.webp",
+      "/heritage/it-venice/g3.webp",
+      "/heritage/it-venice/g4.webp"
+    ]
+  },
+  "it-florence": {
+    "hero": "/heritage/it-florence/hero.webp",
+    "gallery": [
+      "/heritage/it-florence/g1.webp",
+      "/heritage/it-florence/g2.webp"
+    ]
+  },
+  "fr-mont-saint-michel": {
+    "hero": "/heritage/fr-mont-saint-michel/hero.webp",
+    "gallery": [
+      "/heritage/fr-mont-saint-michel/g1.webp",
+      "/heritage/fr-mont-saint-michel/g2.webp",
+      "/heritage/fr-mont-saint-michel/g3.webp",
+      "/heritage/fr-mont-saint-michel/g4.webp"
+    ]
+  },
+  "fr-versailles": {
+    "hero": "/heritage/fr-versailles/hero.webp",
+    "gallery": [
+      "/heritage/fr-versailles/g1.webp",
+      "/heritage/fr-versailles/g2.webp",
+      "/heritage/fr-versailles/g3.webp",
+      "/heritage/fr-versailles/g4.webp"
+    ]
+  },
+  "fr-chartres": {
+    "hero": "/heritage/fr-chartres/hero.webp",
+    "gallery": [
+      "/heritage/fr-chartres/g1.webp",
+      "/heritage/fr-chartres/g2.webp",
+      "/heritage/fr-chartres/g3.webp",
+      "/heritage/fr-chartres/g4.webp"
+    ]
+  },
+  "fr-vezere": {
+    "hero": "/heritage/fr-vezere/hero.webp",
+    "gallery": [
+      "/heritage/fr-vezere/g1.webp",
+      "/heritage/fr-vezere/g2.webp",
+      "/heritage/fr-vezere/g3.webp",
+      "/heritage/fr-vezere/g4.webp"
+    ]
+  },
+  "fr-paris-seine": {
+    "hero": "/heritage/fr-paris-seine/hero.webp",
+    "gallery": [
+      "/heritage/fr-paris-seine/g1.webp",
+      "/heritage/fr-paris-seine/g2.webp",
+      "/heritage/fr-paris-seine/g3.webp",
+      "/heritage/fr-paris-seine/g4.webp"
+    ]
+  },
+  "es-toledo": {
+    "hero": "/heritage/es-toledo/hero.webp",
+    "gallery": [
+      "/heritage/es-toledo/g1.webp",
+      "/heritage/es-toledo/g2.webp",
+      "/heritage/es-toledo/g3.webp",
+      "/heritage/es-toledo/g4.webp"
+    ]
+  },
+  "es-segovia": {
+    "hero": "/heritage/es-segovia/hero.webp",
+    "gallery": [
+      "/heritage/es-segovia/g1.webp",
+      "/heritage/es-segovia/g2.webp",
+      "/heritage/es-segovia/g3.webp",
+      "/heritage/es-segovia/g4.webp"
+    ]
+  },
+  "es-altamira": {
+    "hero": "/heritage/es-altamira/hero.webp",
+    "gallery": [
+      "/heritage/es-altamira/g1.webp",
+      "/heritage/es-altamira/g2.webp",
+      "/heritage/es-altamira/g3.webp",
+      "/heritage/es-altamira/g4.webp"
+    ]
+  },
+  "tr-istanbul": {
+    "hero": "/heritage/tr-istanbul/hero.webp",
+    "gallery": [
+      "/heritage/tr-istanbul/g1.webp",
+      "/heritage/tr-istanbul/g2.webp",
+      "/heritage/tr-istanbul/g3.webp",
+      "/heritage/tr-istanbul/g4.webp"
+    ]
+  },
+  "tr-xanthos": {
+    "hero": "/heritage/tr-xanthos/hero.webp",
+    "gallery": [
+      "/heritage/tr-xanthos/g1.webp",
+      "/heritage/tr-xanthos/g2.webp",
+      "/heritage/tr-xanthos/g3.webp",
+      "/heritage/tr-xanthos/g4.webp"
+    ]
+  },
+  "tr-safranbolu": {
+    "hero": "/heritage/tr-safranbolu/hero.webp",
+    "gallery": [
+      "/heritage/tr-safranbolu/g1.webp",
+      "/heritage/tr-safranbolu/g2.webp",
+      "/heritage/tr-safranbolu/g3.webp",
+      "/heritage/tr-safranbolu/g4.webp"
+    ]
+  },
+  "tr-troy": {
+    "hero": "/heritage/tr-troy/hero.webp",
+    "gallery": [
+      "/heritage/tr-troy/g1.webp",
+      "/heritage/tr-troy/g2.webp",
+      "/heritage/tr-troy/g3.webp",
+      "/heritage/tr-troy/g4.webp"
+    ]
+  },
+  "tr-catalhoyuk": {
+    "hero": "/heritage/tr-catalhoyuk/hero.webp",
+    "gallery": [
+      "/heritage/tr-catalhoyuk/g1.webp",
+      "/heritage/tr-catalhoyuk/g2.webp",
+      "/heritage/tr-catalhoyuk/g3.webp",
+      "/heritage/tr-catalhoyuk/g4.webp"
+    ]
+  },
+  "tr-gobeklitepe": {
+    "hero": "/heritage/tr-gobeklitepe/hero.webp",
+    "gallery": [
+      "/heritage/tr-gobeklitepe/g1.webp",
+      "/heritage/tr-gobeklitepe/g2.webp",
+      "/heritage/tr-gobeklitepe/g3.webp",
+      "/heritage/tr-gobeklitepe/g4.webp"
+    ]
+  },
+  "tr-arslantepe": {
+    "hero": "/heritage/tr-arslantepe/hero.webp",
+    "gallery": [
+      "/heritage/tr-arslantepe/g1.webp",
+      "/heritage/tr-arslantepe/g2.webp",
+      "/heritage/tr-arslantepe/g3.webp",
+      "/heritage/tr-arslantepe/g4.webp"
+    ]
+  },
+  "tr-gordion": {
+    "hero": "/heritage/tr-gordion/hero.webp",
+    "gallery": [
+      "/heritage/tr-gordion/g1.webp",
+      "/heritage/tr-gordion/g2.webp",
+      "/heritage/tr-gordion/g3.webp",
+      "/heritage/tr-gordion/g4.webp"
+    ]
+  },
+  "tr-wooden-mosques": {
+    "hero": "/heritage/tr-wooden-mosques/hero.webp",
+    "gallery": [
+      "/heritage/tr-wooden-mosques/g1.webp",
+      "/heritage/tr-wooden-mosques/g2.webp",
+      "/heritage/tr-wooden-mosques/g3.webp",
+      "/heritage/tr-wooden-mosques/g4.webp"
+    ]
+  },
+  "eg-wadi-al-hitan": {
+    "hero": "/heritage/eg-wadi-al-hitan/hero.webp",
+    "gallery": [
+      "/heritage/eg-wadi-al-hitan/g1.webp",
+      "/heritage/eg-wadi-al-hitan/g2.webp",
+      "/heritage/eg-wadi-al-hitan/g3.webp",
+      "/heritage/eg-wadi-al-hitan/g4.webp"
+    ]
+  },
+  "ma-fez": {
+    "hero": "/heritage/ma-fez/hero.webp",
+    "gallery": [
+      "/heritage/ma-fez/g1.webp",
+      "/heritage/ma-fez/g2.webp",
+      "/heritage/ma-fez/g3.webp",
+      "/heritage/ma-fez/g4.webp"
+    ]
+  },
+  "ma-marrakesh": {
+    "hero": "/heritage/ma-marrakesh/hero.webp",
+    "gallery": [
+      "/heritage/ma-marrakesh/g1.webp",
+      "/heritage/ma-marrakesh/g2.webp",
+      "/heritage/ma-marrakesh/g3.webp",
+      "/heritage/ma-marrakesh/g4.webp"
+    ]
+  },
+  "au-kakadu": {
+    "hero": "/heritage/au-kakadu/hero.webp",
+    "gallery": [
+      "/heritage/au-kakadu/g1.webp",
+      "/heritage/au-kakadu/g2.webp",
+      "/heritage/au-kakadu/g3.webp",
+      "/heritage/au-kakadu/g4.webp"
+    ]
+  },
+  "us-grand-canyon": {
+    "hero": "/heritage/us-grand-canyon/hero.webp",
+    "gallery": [
+      "/heritage/us-grand-canyon/g1.webp",
+      "/heritage/us-grand-canyon/g2.webp",
+      "/heritage/us-grand-canyon/g3.webp",
+      "/heritage/us-grand-canyon/g4.webp"
+    ]
+  },
+  "us-yellowstone": {
+    "hero": "/heritage/us-yellowstone/hero.webp",
+    "gallery": [
+      "/heritage/us-yellowstone/g1.webp",
+      "/heritage/us-yellowstone/g2.webp",
+      "/heritage/us-yellowstone/g3.webp",
+      "/heritage/us-yellowstone/g4.webp"
+    ]
+  },
+  "us-yosemite": {
+    "hero": "/heritage/us-yosemite/hero.webp",
+    "gallery": [
+      "/heritage/us-yosemite/g1.webp",
+      "/heritage/us-yosemite/g2.webp",
+      "/heritage/us-yosemite/g3.webp",
+      "/heritage/us-yosemite/g4.webp"
+    ]
+  },
+  "us-mesa-verde": {
+    "hero": "/heritage/us-mesa-verde/hero.webp",
+    "gallery": [
+      "/heritage/us-mesa-verde/g1.webp",
+      "/heritage/us-mesa-verde/g2.webp",
+      "/heritage/us-mesa-verde/g3.webp",
+      "/heritage/us-mesa-verde/g4.webp"
+    ]
+  },
+  "mx-oaxaca": {
+    "hero": "/heritage/mx-oaxaca/hero.webp",
+    "gallery": [
+      "/heritage/mx-oaxaca/g1.webp",
+      "/heritage/mx-oaxaca/g2.webp",
+      "/heritage/mx-oaxaca/g3.webp",
+      "/heritage/mx-oaxaca/g4.webp"
+    ]
+  },
+  "mx-sian-kaan": {
+    "hero": "/heritage/mx-sian-kaan/hero.webp",
+    "gallery": [
+      "/heritage/mx-sian-kaan/g1.webp"
+    ]
+  },
+  "pe-machu-picchu": {
+    "hero": "/heritage/pe-machu-picchu/hero.webp",
+    "gallery": [
+      "/heritage/pe-machu-picchu/g1.webp",
+      "/heritage/pe-machu-picchu/g2.webp",
+      "/heritage/pe-machu-picchu/g3.webp",
+      "/heritage/pe-machu-picchu/g4.webp"
+    ]
+  },
+  "pe-nasca": {
+    "hero": "/heritage/pe-nasca/hero.webp",
+    "gallery": [
+      "/heritage/pe-nasca/g1.webp",
+      "/heritage/pe-nasca/g2.webp",
+      "/heritage/pe-nasca/g3.webp",
+      "/heritage/pe-nasca/g4.webp"
+    ]
+  },
+  "pe-chan-chan": {
+    "hero": "/heritage/pe-chan-chan/hero.webp",
+    "gallery": [
+      "/heritage/pe-chan-chan/g1.webp",
+      "/heritage/pe-chan-chan/g2.webp",
+      "/heritage/pe-chan-chan/g3.webp",
+      "/heritage/pe-chan-chan/g4.webp"
+    ]
+  },
+  "cn-great-wall": {
+    "hero": "/heritage/cn-great-wall/hero.webp",
+    "gallery": [
+      "/heritage/cn-great-wall/g1.webp",
+      "/heritage/cn-great-wall/g2.webp",
+      "/heritage/cn-great-wall/g3.webp",
+      "/heritage/cn-great-wall/g4.webp"
+    ]
+  },
+  "cn-forbidden-city": {
+    "hero": "/heritage/cn-forbidden-city/hero.webp",
+    "gallery": [
+      "/heritage/cn-forbidden-city/g1.webp",
+      "/heritage/cn-forbidden-city/g2.webp",
+      "/heritage/cn-forbidden-city/g3.webp",
+      "/heritage/cn-forbidden-city/g4.webp"
+    ]
+  },
+  "cn-terracotta": {
+    "hero": "/heritage/cn-terracotta/hero.webp",
+    "gallery": [
+      "/heritage/cn-terracotta/g1.webp",
+      "/heritage/cn-terracotta/g2.webp",
+      "/heritage/cn-terracotta/g3.webp",
+      "/heritage/cn-terracotta/g4.webp"
+    ]
+  },
+  "cn-potala": {
+    "hero": "/heritage/cn-potala/hero.webp",
+    "gallery": [
+      "/heritage/cn-potala/g1.webp",
+      "/heritage/cn-potala/g2.webp",
+      "/heritage/cn-potala/g3.webp",
+      "/heritage/cn-potala/g4.webp"
+    ]
+  },
+  "in-ellora": {
+    "hero": "/heritage/in-ellora/hero.webp",
+    "gallery": [
+      "/heritage/in-ellora/g1.webp",
+      "/heritage/in-ellora/g2.webp",
+      "/heritage/in-ellora/g3.webp",
+      "/heritage/in-ellora/g4.webp"
+    ]
+  },
+  "in-qutb-minar": {
+    "hero": "/heritage/in-qutb-minar/hero.webp",
+    "gallery": [
+      "/heritage/in-qutb-minar/g1.webp",
+      "/heritage/in-qutb-minar/g2.webp",
+      "/heritage/in-qutb-minar/g3.webp",
+      "/heritage/in-qutb-minar/g4.webp"
+    ]
+  },
+  "in-khajuraho": {
+    "hero": "/heritage/in-khajuraho/hero.webp",
+    "gallery": [
+      "/heritage/in-khajuraho/g1.webp",
+      "/heritage/in-khajuraho/g2.webp",
+      "/heritage/in-khajuraho/g3.webp",
+      "/heritage/in-khajuraho/g4.webp"
+    ]
+  },
+  "in-hampi": {
+    "hero": "/heritage/in-hampi/hero.webp",
+    "gallery": [
+      "/heritage/in-hampi/g1.webp",
+      "/heritage/in-hampi/g2.webp",
+      "/heritage/in-hampi/g3.webp",
+      "/heritage/in-hampi/g4.webp"
+    ]
+  },
+  "in-kaziranga": {
+    "hero": "/heritage/in-kaziranga/hero.webp",
+    "gallery": [
+      "/heritage/in-kaziranga/g1.webp",
+      "/heritage/in-kaziranga/g2.webp",
+      "/heritage/in-kaziranga/g3.webp",
+      "/heritage/in-kaziranga/g4.webp"
+    ]
+  },
+  "jp-himeji": {
+    "hero": "/heritage/jp-himeji/hero.webp",
+    "gallery": [
+      "/heritage/jp-himeji/g1.webp",
+      "/heritage/jp-himeji/g2.webp",
+      "/heritage/jp-himeji/g3.webp",
+      "/heritage/jp-himeji/g4.webp"
+    ]
+  },
+  "kh-angkor": {
+    "hero": "/heritage/kh-angkor/hero.webp",
+    "gallery": [
+      "/heritage/kh-angkor/g1.webp",
+      "/heritage/kh-angkor/g2.webp",
+      "/heritage/kh-angkor/g3.webp",
+      "/heritage/kh-angkor/g4.webp"
+    ]
+  },
+  "kh-preah-vihear": {
+    "hero": "/heritage/kh-preah-vihear/hero.webp",
+    "gallery": [
+      "/heritage/kh-preah-vihear/g1.webp",
+      "/heritage/kh-preah-vihear/g2.webp",
+      "/heritage/kh-preah-vihear/g3.webp",
+      "/heritage/kh-preah-vihear/g4.webp"
+    ]
+  },
+  "jo-petra": {
+    "hero": "/heritage/jo-petra/hero.webp",
+    "gallery": [
+      "/heritage/jo-petra/g1.webp",
+      "/heritage/jo-petra/g2.webp",
+      "/heritage/jo-petra/g3.webp",
+      "/heritage/jo-petra/g4.webp"
+    ]
+  },
+  "jo-quseir-amra": {
+    "hero": "/heritage/jo-quseir-amra/hero.webp",
+    "gallery": [
+      "/heritage/jo-quseir-amra/g1.webp",
+      "/heritage/jo-quseir-amra/g2.webp",
+      "/heritage/jo-quseir-amra/g3.webp",
+      "/heritage/jo-quseir-amra/g4.webp"
+    ]
+  },
+  "gr-olympia": {
+    "hero": "/heritage/gr-olympia/hero.webp",
+    "gallery": [
+      "/heritage/gr-olympia/g1.webp",
+      "/heritage/gr-olympia/g2.webp",
+      "/heritage/gr-olympia/g3.webp",
+      "/heritage/gr-olympia/g4.webp"
+    ]
+  },
+  "de-cologne": {
+    "hero": "/heritage/de-cologne/hero.webp",
+    "gallery": [
+      "/heritage/de-cologne/g1.webp",
+      "/heritage/de-cologne/g2.webp",
+      "/heritage/de-cologne/g3.webp",
+      "/heritage/de-cologne/g4.webp"
+    ]
+  },
+  "de-aachen": {
+    "hero": "/heritage/de-aachen/hero.webp",
+    "gallery": [
+      "/heritage/de-aachen/g1.webp",
+      "/heritage/de-aachen/g2.webp",
+      "/heritage/de-aachen/g3.webp",
+      "/heritage/de-aachen/g4.webp"
+    ]
+  },
+  "de-rhine": {
+    "hero": "/heritage/de-rhine/hero.webp",
+    "gallery": [
+      "/heritage/de-rhine/g1.webp",
+      "/heritage/de-rhine/g2.webp",
+      "/heritage/de-rhine/g3.webp",
+      "/heritage/de-rhine/g4.webp"
+    ]
+  },
+  "de-museumsinsel": {
+    "hero": "/heritage/de-museumsinsel/hero.webp",
+    "gallery": [
+      "/heritage/de-museumsinsel/g1.webp",
+      "/heritage/de-museumsinsel/g2.webp",
+      "/heritage/de-museumsinsel/g3.webp",
+      "/heritage/de-museumsinsel/g4.webp"
+    ]
+  },
+  "gb-westminster": {
+    "hero": "/heritage/gb-westminster/hero.webp",
+    "gallery": [
+      "/heritage/gb-westminster/g1.webp",
+      "/heritage/gb-westminster/g2.webp",
+      "/heritage/gb-westminster/g3.webp",
+      "/heritage/gb-westminster/g4.webp"
+    ]
+  },
+  "gb-giants-causeway": {
+    "hero": "/heritage/gb-giants-causeway/hero.webp",
+    "gallery": [
+      "/heritage/gb-giants-causeway/g1.webp",
+      "/heritage/gb-giants-causeway/g2.webp",
+      "/heritage/gb-giants-causeway/g3.webp",
+      "/heritage/gb-giants-causeway/g4.webp"
+    ]
+  },
+  "ru-kremlin": {
+    "hero": "/heritage/ru-kremlin/hero.webp",
+    "gallery": [
+      "/heritage/ru-kremlin/g1.webp",
+      "/heritage/ru-kremlin/g2.webp",
+      "/heritage/ru-kremlin/g3.webp",
+      "/heritage/ru-kremlin/g4.webp"
+    ]
+  },
+  "ru-saint-petersburg": {
+    "hero": "/heritage/ru-saint-petersburg/hero.webp",
+    "gallery": [
+      "/heritage/ru-saint-petersburg/g1.webp",
+      "/heritage/ru-saint-petersburg/g2.webp",
+      "/heritage/ru-saint-petersburg/g3.webp",
+      "/heritage/ru-saint-petersburg/g4.webp"
+    ]
+  },
+  "it-pompeii": {
+    "hero": "/heritage/it-pompeii/hero.webp",
+    "gallery": [
+      "/heritage/it-pompeii/g1.webp",
+      "/heritage/it-pompeii/g2.webp",
+      "/heritage/it-pompeii/g3.webp",
+      "/heritage/it-pompeii/g4.webp"
+    ]
+  },
+  "it-pisa": {
+    "hero": "/heritage/it-pisa/hero.webp",
+    "gallery": [
+      "/heritage/it-pisa/g1.webp",
+      "/heritage/it-pisa/g2.webp",
+      "/heritage/it-pisa/g3.webp",
+      "/heritage/it-pisa/g4.webp"
+    ]
+  },
+  "it-amalfi": {
+    "hero": "/heritage/it-amalfi/hero.webp",
+    "gallery": [
+      "/heritage/it-amalfi/g1.webp",
+      "/heritage/it-amalfi/g2.webp",
+      "/heritage/it-amalfi/g3.webp",
+      "/heritage/it-amalfi/g4.webp"
+    ]
+  },
+  "it-matera": {
+    "hero": "/heritage/it-matera/hero.webp",
+    "gallery": [
+      "/heritage/it-matera/g1.webp",
+      "/heritage/it-matera/g2.webp",
+      "/heritage/it-matera/g3.webp",
+      "/heritage/it-matera/g4.webp"
+    ]
+  },
+  "it-dolomites": {
+    "hero": "/heritage/it-dolomites/hero.webp",
+    "gallery": [
+      "/heritage/it-dolomites/g1.webp",
+      "/heritage/it-dolomites/g2.webp",
+      "/heritage/it-dolomites/g3.webp",
+      "/heritage/it-dolomites/g4.webp"
+    ]
+  },
+  "fr-pont-du-gard": {
+    "hero": "/heritage/fr-pont-du-gard/hero.webp",
+    "gallery": [
+      "/heritage/fr-pont-du-gard/g1.webp",
+      "/heritage/fr-pont-du-gard/g2.webp",
+      "/heritage/fr-pont-du-gard/g3.webp",
+      "/heritage/fr-pont-du-gard/g4.webp"
+    ]
+  },
+  "fr-strasbourg": {
+    "hero": "/heritage/fr-strasbourg/hero.webp",
+    "gallery": [
+      "/heritage/fr-strasbourg/g1.webp",
+      "/heritage/fr-strasbourg/g2.webp",
+      "/heritage/fr-strasbourg/g3.webp",
+      "/heritage/fr-strasbourg/g4.webp"
+    ]
+  },
+  "es-alhambra": {
+    "hero": "/heritage/es-alhambra/hero.webp",
+    "gallery": [
+      "/heritage/es-alhambra/g1.webp",
+      "/heritage/es-alhambra/g2.webp",
+      "/heritage/es-alhambra/g3.webp",
+      "/heritage/es-alhambra/g4.webp"
+    ]
+  },
+  "es-cordoba": {
+    "hero": "/heritage/es-cordoba/hero.webp",
+    "gallery": [
+      "/heritage/es-cordoba/g1.webp",
+      "/heritage/es-cordoba/g2.webp",
+      "/heritage/es-cordoba/g3.webp",
+      "/heritage/es-cordoba/g4.webp"
+    ]
+  },
+  "es-gaudi": {
+    "hero": "/heritage/es-gaudi/hero.webp",
+    "gallery": [
+      "/heritage/es-gaudi/g1.webp",
+      "/heritage/es-gaudi/g2.webp",
+      "/heritage/es-gaudi/g3.webp",
+      "/heritage/es-gaudi/g4.webp"
+    ]
+  },
+  "tr-goreme": {
+    "hero": "/heritage/tr-goreme/hero.webp",
+    "gallery": [
+      "/heritage/tr-goreme/g1.webp",
+      "/heritage/tr-goreme/g2.webp",
+      "/heritage/tr-goreme/g3.webp",
+      "/heritage/tr-goreme/g4.webp"
+    ]
+  },
+  "tr-divrigi": {
+    "hero": "/heritage/tr-divrigi/hero.webp",
+    "gallery": [
+      "/heritage/tr-divrigi/g1.webp",
+      "/heritage/tr-divrigi/g2.webp",
+      "/heritage/tr-divrigi/g3.webp",
+      "/heritage/tr-divrigi/g4.webp"
+    ]
+  },
+  "tr-hattusha": {
+    "hero": "/heritage/tr-hattusha/hero.webp",
+    "gallery": [
+      "/heritage/tr-hattusha/g1.webp",
+      "/heritage/tr-hattusha/g2.webp",
+      "/heritage/tr-hattusha/g3.webp",
+      "/heritage/tr-hattusha/g4.webp"
+    ]
+  },
+  "tr-nemrut": {
+    "hero": "/heritage/tr-nemrut/hero.webp",
+    "gallery": [
+      "/heritage/tr-nemrut/g1.webp",
+      "/heritage/tr-nemrut/g2.webp",
+      "/heritage/tr-nemrut/g3.webp",
+      "/heritage/tr-nemrut/g4.webp"
+    ]
+  },
+  "tr-bursa": {
+    "hero": "/heritage/tr-bursa/hero.webp",
+    "gallery": [
+      "/heritage/tr-bursa/g1.webp",
+      "/heritage/tr-bursa/g2.webp",
+      "/heritage/tr-bursa/g3.webp",
+      "/heritage/tr-bursa/g4.webp"
+    ]
+  },
+  "tr-pergamon": {
+    "hero": "/heritage/tr-pergamon/hero.webp",
+    "gallery": [
+      "/heritage/tr-pergamon/g1.webp",
+      "/heritage/tr-pergamon/g2.webp",
+      "/heritage/tr-pergamon/g3.webp",
+      "/heritage/tr-pergamon/g4.webp"
+    ]
+  },
+  "tr-diyarbakir": {
+    "hero": "/heritage/tr-diyarbakir/hero.webp",
+    "gallery": [
+      "/heritage/tr-diyarbakir/g1.webp",
+      "/heritage/tr-diyarbakir/g2.webp",
+      "/heritage/tr-diyarbakir/g3.webp",
+      "/heritage/tr-diyarbakir/g4.webp"
+    ]
+  },
+  "tr-ephesus": {
+    "hero": "/heritage/tr-ephesus/hero.webp",
+    "gallery": [
+      "/heritage/tr-ephesus/g1.webp",
+      "/heritage/tr-ephesus/g2.webp",
+      "/heritage/tr-ephesus/g3.webp",
+      "/heritage/tr-ephesus/g4.webp"
+    ]
+  },
+  "tr-aphrodisias": {
+    "hero": "/heritage/tr-aphrodisias/hero.webp",
+    "gallery": [
+      "/heritage/tr-aphrodisias/g1.webp",
+      "/heritage/tr-aphrodisias/g2.webp",
+      "/heritage/tr-aphrodisias/g3.webp",
+      "/heritage/tr-aphrodisias/g4.webp"
+    ]
+  },
+  "us-statue-of-liberty": {
+    "hero": "/heritage/us-statue-of-liberty/hero.webp",
+    "gallery": [
+      "/heritage/us-statue-of-liberty/g1.webp",
+      "/heritage/us-statue-of-liberty/g2.webp",
+      "/heritage/us-statue-of-liberty/g3.webp",
+      "/heritage/us-statue-of-liberty/g4.webp"
+    ]
+  },
+  "pe-cusco": {
+    "hero": "/heritage/pe-cusco/hero.webp",
+    "gallery": [
+      "/heritage/pe-cusco/g1.webp",
+      "/heritage/pe-cusco/g2.webp",
+      "/heritage/pe-cusco/g3.webp",
+      "/heritage/pe-cusco/g4.webp"
+    ]
+  },
+  "cn-mogao": {
+    "hero": "/heritage/cn-mogao/hero.webp",
+    "gallery": [
+      "/heritage/cn-mogao/g1.webp",
+      "/heritage/cn-mogao/g2.webp",
+      "/heritage/cn-mogao/g3.webp",
+      "/heritage/cn-mogao/g4.webp"
+    ]
+  },
+  "jo-wadi-rum": {
+    "hero": "/heritage/jo-wadi-rum/hero.webp",
+    "gallery": [
+      "/heritage/jo-wadi-rum/g1.webp",
+      "/heritage/jo-wadi-rum/g2.webp",
+      "/heritage/jo-wadi-rum/g3.webp",
+      "/heritage/jo-wadi-rum/g4.webp"
+    ]
+  },
+  "de-bauhaus": {
+    "hero": "/heritage/de-bauhaus/hero.webp",
+    "gallery": [
+      "/heritage/de-bauhaus/g1.webp",
+      "/heritage/de-bauhaus/g2.webp",
+      "/heritage/de-bauhaus/g3.webp",
+      "/heritage/de-bauhaus/g4.webp"
+    ]
+  },
+  "ru-baikal": {
+    "hero": "/heritage/ru-baikal/hero.webp",
+    "gallery": [
+      "/heritage/ru-baikal/g1.webp",
+      "/heritage/ru-baikal/g2.webp",
+      "/heritage/ru-baikal/g3.webp",
+      "/heritage/ru-baikal/g4.webp"
+    ]
+  },
+  "es-santiago": {
+    "hero": "/heritage/es-santiago/hero.webp",
+    "gallery": [
+      "/heritage/es-santiago/g1.webp",
+      "/heritage/es-santiago/g2.webp",
+      "/heritage/es-santiago/g3.webp",
+      "/heritage/es-santiago/g4.webp"
+    ]
+  },
+  "tr-pamukkale": {
+    "hero": "/heritage/tr-pamukkale/hero.webp",
+    "gallery": [
+      "/heritage/tr-pamukkale/g1.webp",
+      "/heritage/tr-pamukkale/g2.webp",
+      "/heritage/tr-pamukkale/g3.webp",
+      "/heritage/tr-pamukkale/g4.webp"
+    ]
+  },
+  "tr-selimiye": {
+    "hero": "/heritage/tr-selimiye/hero.webp",
+    "gallery": [
+      "/heritage/tr-selimiye/g1.webp",
+      "/heritage/tr-selimiye/g2.webp",
+      "/heritage/tr-selimiye/g3.webp",
+      "/heritage/tr-selimiye/g4.webp"
+    ]
+  },
+  "tr-ani": {
+    "hero": "/heritage/tr-ani/hero.webp",
+    "gallery": [
+      "/heritage/tr-ani/g1.webp",
+      "/heritage/tr-ani/g2.webp",
+      "/heritage/tr-ani/g3.webp",
+      "/heritage/tr-ani/g4.webp"
+    ]
+  }
+}

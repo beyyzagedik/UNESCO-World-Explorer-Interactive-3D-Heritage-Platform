@@ -1,0 +1,9 @@
+# Normalise line endings so the repo does not show as fully modified when
+# cloned on a different platform.
+* text=auto eol=lf
+
+# Binary assets must never be touched.
+*.webp binary
+*.png binary
+*.jpg binary
+*.ico binary
