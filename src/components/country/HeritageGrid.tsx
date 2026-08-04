@@ -46,7 +46,7 @@ export default function HeritageGrid({
                 className={`rounded-full px-4 py-2 text-sm font-medium transition ${
                   selected
                     ? "bg-ink text-void"
-                    : "glass text-muted hover:bg-white/10 hover:text-ink"
+                    : "glass text-muted hover:bg-[var(--hover-surface)] hover:text-ink"
                 }`}
               >
                 {option === "All" ? dict.country.filterAll : dict.categories[option]}

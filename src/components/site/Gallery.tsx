@@ -113,7 +113,7 @@ export default function Gallery({
           <span
             key={src}
             className={`h-1.5 rounded-full transition-all duration-300 ${
-              index === active ? "w-6 bg-aurora" : "w-1.5 bg-white/25"
+              index === active ? "w-6 bg-aurora" : "w-1.5 bg-[var(--dot-inactive)]"
             }`}
           />
         ))}
@@ -139,7 +139,7 @@ function GalleryButton({
       onClick={onClick}
       disabled={disabled}
       aria-label={label}
-      className="rounded-full glass p-2 text-ink transition hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-35"
+      className="rounded-full glass p-2 text-ink transition hover:bg-[var(--hover-surface)] disabled:cursor-not-allowed disabled:opacity-35"
     >
       <svg
         width="16"

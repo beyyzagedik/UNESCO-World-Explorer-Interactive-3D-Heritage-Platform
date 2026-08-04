@@ -1,50 +1,26 @@
 "use client";
 
-import { useEffect } from "react";
 import type { Dictionary } from "@/lib/i18n";
-import { readStoredPreference, resolveTheme } from "@/lib/theme";
-import { setThemePreference, useThemePreference } from "@/lib/useThemePreference";
-import { useResolvedTheme } from "@/lib/useResolvedTheme";
+import { setTheme, useTheme } from "@/lib/useTheme";
 
-const order = { light: "dark", dark: "system", system: "light" } as const;
-
-/**
- * Cycles light → dark → system. Neither value is component state: the applied
- * theme is read from `data-theme` on <html> and the preference from storage,
- * so the button can never disagree with what is actually on screen.
- */
+/** Two-state switch: light or dark, nothing in between. */
 export default function ThemeToggle({ dict }: { dict: Dictionary }) {
-  const preference = useThemePreference();
-  const resolved = useResolvedTheme();
+  const theme = useTheme();
+  const next = theme === "dark" ? "light" : "dark";
 
-  // While the preference is "system", follow the OS as it changes.
-  useEffect(() => {
-    const media = window.matchMedia("(prefers-color-scheme: light)");
-    const onChange = () => {
-      if (readStoredPreference() !== "system") return;
-      document.documentElement.dataset.theme = resolveTheme("system");
-    };
-    media.addEventListener("change", onChange);
-    return () => media.removeEventListener("change", onChange);
-  }, []);
-
-  const label =
-    preference === "system"
-      ? dict.common.themeSystem
-      : preference === "light"
-        ? dict.common.themeLight
-        : dict.common.themeDark;
+  // The label names where the button will take you, not where you are.
+  const label = next === "light" ? dict.common.themeLight : dict.common.themeDark;
 
   return (
     <button
       type="button"
-      onClick={() => setThemePreference(order[preference])}
+      onClick={() => setTheme(next)}
       aria-label={`${dict.common.theme}: ${label}`}
       title={`${dict.common.theme}: ${label}`}
-      className="pointer-events-auto inline-flex items-center gap-2 rounded-full glass px-3.5 py-2.5 text-sm font-medium text-ink transition hover:bg-white/10"
+      className="pointer-events-auto inline-flex items-center gap-2 rounded-full glass px-3.5 py-2.5 text-sm font-medium text-ink transition hover:bg-[var(--hover-surface)]"
     >
       <span aria-hidden className="grid place-items-center">
-        {resolved === "light" ? <SunIcon /> : <MoonIcon />}
+        {theme === "light" ? <SunIcon /> : <MoonIcon />}
       </span>
       <span className="sr-only sm:not-sr-only">{label}</span>
     </button>

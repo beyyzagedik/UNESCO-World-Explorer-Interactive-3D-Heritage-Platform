@@ -26,7 +26,7 @@ export default function LocaleSwitcher({ locale }: { locale: Locale }) {
             hrefLang={option}
             aria-current={active ? "true" : undefined}
             className={`rounded-full px-3 py-1.5 text-xs font-semibold uppercase tracking-wide transition ${
-              active ? "bg-ink text-void" : "text-muted hover:bg-white/10 hover:text-ink"
+              active ? "bg-ink text-void" : "text-muted hover:bg-[var(--hover-surface)] hover:text-ink"
             }`}
           >
             <span className="sr-only">{localeNames[option]}</span>

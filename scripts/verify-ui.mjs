@@ -139,6 +139,51 @@ const record = (name, pass, detail = "") => {
   console.log(`${pass ? "  PASS" : "  FAIL"}  ${name}${detail ? ` — ${detail}` : ""}`);
 };
 
+/**
+ * Returns the worst text/background contrast ratio on the page. Readability is
+ * measurable, so it gets asserted rather than eyeballed — the light palette
+ * shipped once with slate-300 body copy on white, which is why this exists.
+ */
+const WORST_CONTRAST = `(() => {
+  const parse = (c) => c.match(/[\\d.]+/g).slice(0, 3).map(Number);
+  const lum = (rgb) => {
+    const [r, g, b] = rgb.map((v) => {
+      const s = v / 255;
+      return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+    });
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  };
+  const groundOf = (el) => {
+    for (let n = el; n; n = n.parentElement) {
+      const bg = getComputedStyle(n).backgroundColor;
+      if (bg && !bg.startsWith('rgba(0, 0, 0, 0)')) return parse(bg);
+    }
+    return [255, 255, 255];
+  };
+  const visible = (el) => {
+    const s = getComputedStyle(el);
+    if (s.visibility === 'hidden' || s.display === 'none' || s.opacity === '0') return false;
+    const r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0;
+  };
+  const samples = [...document.querySelectorAll('p, h1, h2, h3, dd, dt, span, a')]
+    .filter((el) => el.children.length === 0)
+    .filter((el) => el.textContent.trim().length > 6)
+    .filter(visible)
+    .slice(0, 60);
+  let worst = { ratio: 99, text: '(no text found)' };
+  for (const el of samples) {
+    const fg = parse(getComputedStyle(el).color);
+    const bg = groundOf(el);
+    const a = lum(fg), b = lum(bg);
+    const ratio = (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+    if (ratio < worst.ratio) {
+      worst = { ratio: Math.round(ratio * 100) / 100, text: el.textContent.trim().slice(0, 40) };
+    }
+  }
+  return worst;
+})()`;
+
 async function main() {
   const browserPath = await findBrowser();
   const profile = await mkdtemp(join(tmpdir(), "uwe-verify-"));
@@ -408,6 +453,15 @@ async function main() {
       const after = await page.eval("document.documentElement.dataset.theme");
       record("toggle changes data-theme", before !== after, `${before} -> ${after}`);
 
+      // Two states only — a third click would mean "system" crept back in.
+      await page.clickAt(themeBtn.x, themeBtn.y);
+      const back = await page.eval("document.documentElement.dataset.theme");
+      record(
+        "toggle is a two-state switch",
+        back === before && ["light", "dark"].includes(back),
+        `${before} -> ${after} -> ${back}`,
+      );
+
       // Force light and confirm the page ground actually inverts.
       await page.eval(
         `(() => { document.documentElement.dataset.theme = 'light'; })()`,
@@ -422,6 +476,16 @@ async function main() {
       record("light and dark grounds differ", lightBg !== darkBg, `${lightBg} vs ${darkBg}`);
     }
 
+    await page.eval(`(() => { document.documentElement.dataset.theme = 'light'; })()`);
+    await sleep(300);
+    const contrast = await page.eval(WORST_CONTRAST);
+    record(
+      "light theme text meets WCAG AA (4.5:1)",
+      contrast.ratio >= 4.5,
+      `worst ${contrast.ratio}:1 — “${contrast.text}”`,
+    );
+    await page.eval(`(() => { document.documentElement.dataset.theme = 'dark'; })()`);
+
     // The head script is what prevents a flash of the wrong theme. Persist a
     // preference, reload, and read data-theme before touching anything — if the
     // script stopped executing, this is what would catch it.
@@ -435,21 +499,35 @@ async function main() {
     );
     await page.eval(`localStorage.removeItem('uwe-theme')`);
 
-    // The globe screen must stay dark whatever the document theme says.
+    // The globe screen follows the theme like every other page.
     await page.send("Page.navigate", { url: `${BASE}/tr` });
     await sleep(3000);
+
     await page.eval(`(() => { document.documentElement.dataset.theme = 'light'; })()`);
     await sleep(300);
-    const globeGround = await page.eval(`(() => {
-      const main = document.querySelector('main[data-theme="dark"]');
-      if (!main) return null;
-      return getComputedStyle(main).backgroundColor;
-    })()`);
-    record(
-      "globe screen ignores light theme",
-      globeGround === "rgb(4, 6, 13)",
-      globeGround ?? "no force-dark main",
+    const globeLight = await page.eval(
+      `getComputedStyle(document.querySelector('main')).backgroundColor`,
     );
+    await page.eval(`(() => { document.documentElement.dataset.theme = 'dark'; })()`);
+    await sleep(300);
+    const globeDark = await page.eval(
+      `getComputedStyle(document.querySelector('main')).backgroundColor`,
+    );
+    record(
+      "globe screen follows the theme",
+      globeLight !== globeDark && globeLight === "rgb(245, 247, 251)",
+      `${globeLight} vs ${globeDark}`,
+    );
+
+    await page.eval(`(() => { document.documentElement.dataset.theme = 'light'; })()`);
+    await sleep(400);
+    const globeContrast = await page.eval(WORST_CONTRAST);
+    record(
+      "globe screen text readable in light theme",
+      globeContrast.ratio >= 4.5,
+      `worst ${globeContrast.ratio}:1 — “${globeContrast.text}”`,
+    );
+    await page.eval(`(() => { document.documentElement.dataset.theme = 'dark'; })()`);
 
     // --- Root redirect -------------------------------------------------------
     console.log("\nRouting");

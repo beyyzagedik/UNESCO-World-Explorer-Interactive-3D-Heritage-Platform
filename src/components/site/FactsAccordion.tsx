@@ -21,7 +21,7 @@ export default function FactsAccordion({
     <section aria-label={dict.detail.factsLabel} className="space-y-3">
       <h3 className="font-display text-lg font-semibold">{dict.detail.facts}</h3>
 
-      <div className="divide-y divide-white/8 overflow-hidden rounded-[var(--radius-card)] glass">
+      <div className="divide-y divide-[var(--glass-border)] overflow-hidden rounded-[var(--radius-card)] glass">
         {facts.map((fact, index) => {
           const expanded = open === index;
           const panelId = `fact-panel-${index}`;
@@ -36,7 +36,7 @@ export default function FactsAccordion({
                   aria-expanded={expanded}
                   aria-controls={panelId}
                   onClick={() => setOpen(expanded ? null : index)}
-                  className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition hover:bg-white/[0.04]"
+                  className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition hover:bg-[var(--hover-surface)]"
                 >
                   <span className="text-sm font-medium text-ink">{fact.question}</span>
                   <motion.span

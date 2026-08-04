@@ -19,7 +19,6 @@ export const en = {
     theme: "Theme",
     themeLight: "Light",
     themeDark: "Dark",
-    themeSystem: "System",
   },
   home: {
     eyebrow: "World Heritage",

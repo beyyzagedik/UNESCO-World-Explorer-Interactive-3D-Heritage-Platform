@@ -19,11 +19,8 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   }, {});
 
   return (
-    // The globe is a view of space, so this screen keeps the night palette
-    // whatever the site-wide theme is set to.
     <main
       id="main"
-      data-theme="dark"
       className="starfield relative h-dvh w-full overflow-hidden bg-void text-ink"
     >
       <div className="pointer-events-none absolute inset-0 aurora-wash" aria-hidden />

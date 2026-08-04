@@ -173,7 +173,7 @@ export default function SiteDetail({
             className="space-y-9 p-5 sm:p-8"
           >
             <div className="grid gap-6 sm:grid-cols-[1.6fr_1fr] sm:gap-8">
-              <p className="text-base leading-relaxed text-slate-300 text-balance-pretty">
+              <p className="text-base leading-relaxed text-prose text-balance-pretty">
                 {site.description}
               </p>
 

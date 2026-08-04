@@ -12,6 +12,8 @@
   --color-surface: #111827;
 
   --color-ink: #f8fafc;
+  /** Long-form body copy — stronger than `muted`, softer than `ink`. */
+  --color-prose: #cbd5e1;
   --color-muted: #94a3b8;
   --color-faint: #64748b;
 
@@ -57,6 +59,19 @@
   --glass-bg: rgb(255 255 255 / 0.045);
   --glass-border: rgb(255 255 255 / 0.1);
   --shadow-card: 0 24px 60px -28px rgb(0 0 0 / 0.85);
+
+  /* Interactive surfaces. Hardcoded white tints wash out on a pale ground,
+     so every hover, ring and dot reads from these instead. */
+  --hover-surface: rgb(255 255 255 / 0.1);
+  --active-surface: rgb(255 255 255 / 0.16);
+  --ring-subtle: rgb(255 255 255 / 0.25);
+  --dot-inactive: rgb(255 255 255 / 0.25);
+  --input-bg: rgb(255 255 255 / 0.05);
+  /* Bare channels so opacity can vary at the call site. */
+  --marker-glow-rgb: 56 189 248;
+  --marker-ring: rgb(255 255 255 / 0.75);
+  --marker-ring-strong: rgb(255 255 255 / 0.95);
+  --glass-strong-bg: rgb(10 14 26 / 0.8);
 }
 
 /* ------------------------------------------------------------------ *
@@ -73,9 +88,11 @@
   --color-deep: #e6ebf4;
   --color-surface: #ffffff;
 
-  --color-ink: #0b1120;
-  --color-muted: #475569;
-  --color-faint: #6b7280;
+  /* Near-black body text: the earlier slate greys were unreadable on white. */
+  --color-ink: #0a0f1a;
+  --color-prose: #1c2534;
+  --color-muted: #414c5c;
+  --color-faint: #5a6472;
 
   /* Darkened so accents keep AA contrast against a light ground. */
   --color-aurora: #0369a1;
@@ -85,8 +102,18 @@
   --color-mixed: #6d28d9;
 
   --glass-bg: rgb(255 255 255 / 0.72);
-  --glass-border: rgb(15 23 42 / 0.1);
+  --glass-border: rgb(15 23 42 / 0.12);
   --shadow-card: 0 24px 60px -30px rgb(15 23 42 / 0.35);
+
+  --hover-surface: rgb(15 23 42 / 0.06);
+  --active-surface: rgb(15 23 42 / 0.1);
+  --ring-subtle: rgb(15 23 42 / 0.18);
+  --dot-inactive: rgb(15 23 42 / 0.2);
+  --input-bg: rgb(15 23 42 / 0.04);
+  --marker-glow-rgb: 3 105 161;
+  --marker-ring: rgb(255 255 255 / 0.95);
+  --marker-ring-strong: #ffffff;
+  --glass-strong-bg: rgb(252 253 255 / 0.88);
 
   /* White pinpoints are invisible on a pale ground, so daylight gets a soft
      wash instead of a starfield. */
@@ -115,6 +142,7 @@
   --color-surface: #111827;
 
   --color-ink: #f8fafc;
+  --color-prose: #cbd5e1;
   --color-muted: #94a3b8;
   --color-faint: #64748b;
 
@@ -127,6 +155,16 @@
   --glass-bg: rgb(255 255 255 / 0.045);
   --glass-border: rgb(255 255 255 / 0.1);
   --shadow-card: 0 24px 60px -28px rgb(0 0 0 / 0.85);
+
+  --hover-surface: rgb(255 255 255 / 0.1);
+  --active-surface: rgb(255 255 255 / 0.16);
+  --ring-subtle: rgb(255 255 255 / 0.25);
+  --dot-inactive: rgb(255 255 255 / 0.25);
+  --input-bg: rgb(255 255 255 / 0.05);
+  --marker-glow-rgb: 56 189 248;
+  --marker-ring: rgb(255 255 255 / 0.75);
+  --marker-ring-strong: rgb(255 255 255 / 0.95);
+  --glass-strong-bg: rgb(10 14 26 / 0.8);
 }
 
 html {
@@ -164,7 +202,7 @@ body {
 }
 
 ::selection {
-  background: rgb(56 189 248 / 0.3);
+  background: rgb(var(--marker-glow-rgb) / 0.28);
   color: var(--color-ink);
 }
 
@@ -179,7 +217,7 @@ body {
 }
 
 @utility glass-strong {
-  background: rgb(10 14 26 / 0.8);
+  background: var(--glass-strong-bg);
   border: 1px solid var(--glass-border);
   backdrop-filter: blur(28px) saturate(1.8);
   -webkit-backdrop-filter: blur(28px) saturate(1.8);
@@ -277,7 +315,7 @@ body {
   position: absolute;
   inset: 4px;
   border-radius: 999px;
-  background: radial-gradient(circle, rgb(56 189 248 / 0.55), transparent 68%);
+  background: radial-gradient(circle, rgb(var(--marker-glow-rgb) / 0.55), transparent 68%);
   animation: marker-pulse 3.4s ease-in-out infinite;
   pointer-events: none;
 }
@@ -289,7 +327,7 @@ body {
   border-radius: 4px;
   object-fit: cover;
   box-shadow:
-    0 0 0 1.5px rgb(255 255 255 / 0.75),
+    0 0 0 1.5px var(--marker-ring),
     0 6px 18px rgb(0 0 0 / 0.55);
   transition:
     box-shadow 320ms cubic-bezier(0.16, 1, 0.3, 1),
@@ -305,8 +343,8 @@ body {
 .globe-marker:hover .globe-marker__flag,
 .globe-marker:focus-visible .globe-marker__flag {
   box-shadow:
-    0 0 0 1.5px rgb(255 255 255 / 0.95),
-    0 0 22px 4px rgb(56 189 248 / 0.75),
+    0 0 0 1.5px var(--marker-ring-strong),
+    0 0 22px 4px rgb(var(--marker-glow-rgb) / 0.75),
     0 8px 24px rgb(0 0 0 / 0.6);
   filter: saturate(1.25);
 }
@@ -319,7 +357,7 @@ body {
   width: 1.5px;
   height: 14px;
   transform: translateX(-50%);
-  background: linear-gradient(to bottom, rgb(56 189 248 / 0.85), transparent);
+  background: linear-gradient(to bottom, rgb(var(--marker-glow-rgb) / 0.85), transparent);
   pointer-events: none;
 }
 

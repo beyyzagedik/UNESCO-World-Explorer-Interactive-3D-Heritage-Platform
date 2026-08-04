@@ -102,12 +102,12 @@ export default function CountryDirectory({
             transition={{ duration: 0.34, ease: [0.16, 1, 0.3, 1] }}
             className="fixed inset-y-0 right-0 z-[61] flex w-full max-w-md flex-col glass-strong sm:rounded-l-[28px]"
           >
-            <div className="flex items-center justify-between gap-4 border-b border-white/10 p-5">
+            <div className="flex items-center justify-between gap-4 border-b border-[var(--glass-border)] p-5">
               <h2 className="font-display text-lg font-semibold">{dict.directory.title}</h2>
               <button
                 type="button"
                 onClick={close}
-                className="rounded-full p-2 text-muted transition hover:bg-white/10 hover:text-ink"
+                className="rounded-full p-2 text-muted transition hover:bg-[var(--hover-surface)] hover:text-ink"
                 aria-label={dict.common.close}
               >
                 <svg
@@ -136,7 +136,7 @@ export default function CountryDirectory({
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder={dict.directory.searchPlaceholder}
-                className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-ink outline-none transition placeholder:text-faint focus:border-aurora/60 focus:bg-white/[0.08]"
+                className="w-full rounded-2xl border border-[var(--glass-border)] bg-[var(--input-bg)] px-4 py-3 text-sm text-ink outline-none transition placeholder:text-faint focus:border-aurora/60 focus:bg-[var(--active-surface)]"
               />
             </div>
 
@@ -145,7 +145,7 @@ export default function CountryDirectory({
                 <li key={marker.slug}>
                   <Link
                     href={`/${locale}/country/${marker.slug}`}
-                    className="flex items-center gap-3 rounded-2xl px-3 py-3 transition hover:bg-white/[0.07]"
+                    className="flex items-center gap-3 rounded-2xl px-3 py-3 transition hover:bg-[var(--hover-surface)]"
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
@@ -154,7 +154,7 @@ export default function CountryDirectory({
                       width={32}
                       height={22}
                       loading="lazy"
-                      className="h-[22px] w-8 rounded-[3px] object-cover ring-1 ring-white/25"
+                      className="h-[22px] w-8 rounded-[3px] object-cover ring-1 ring-[var(--ring-subtle)]"
                     />
                     <span className="flex-1 text-sm font-medium">{marker.name}</span>
                     <span className="text-xs tabular-nums text-muted">
@@ -183,7 +183,7 @@ export default function CountryDirectory({
         onClick={() => setOpen(true)}
         aria-expanded={open}
         aria-haspopup="dialog"
-        className="pointer-events-auto inline-flex items-center gap-2 rounded-full glass px-5 py-3 text-sm font-medium text-ink transition hover:bg-white/10 active:scale-[0.98]"
+        className="pointer-events-auto inline-flex items-center gap-2 rounded-full glass px-5 py-3 text-sm font-medium text-ink transition hover:bg-[var(--hover-surface)] active:scale-[0.98]"
       >
         <svg
           width="16"

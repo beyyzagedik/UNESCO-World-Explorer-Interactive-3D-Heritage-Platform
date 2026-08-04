@@ -59,7 +59,7 @@ export default function CountryHero({
         >
           <Link
             href={`/${locale}`}
-            className="inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-sm text-muted transition hover:bg-white/10 hover:text-ink"
+            className="inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-sm text-muted transition hover:bg-[var(--hover-surface)] hover:text-ink"
           >
             <svg
               width="15"
@@ -88,7 +88,7 @@ export default function CountryHero({
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="mt-9 flex flex-wrap items-center gap-5 sm:gap-7"
         >
-          <div className="relative h-[68px] w-[102px] shrink-0 overflow-hidden rounded-xl shadow-[0_18px_50px_-12px_rgba(0,0,0,0.9)] ring-1 ring-white/25 sm:h-[92px] sm:w-[138px]">
+          <div className="relative h-[68px] w-[102px] shrink-0 overflow-hidden rounded-xl shadow-[0_18px_50px_-12px_rgba(0,0,0,0.9)] ring-1 ring-[var(--ring-subtle)] sm:h-[92px] sm:w-[138px]">
             <Image
               src={flagUrl(country.code, 320)}
               alt={country.name}
@@ -115,7 +115,7 @@ export default function CountryHero({
         <motion.p
           variants={rise}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-          className="mt-7 max-w-2xl text-base leading-relaxed text-slate-300 text-balance-pretty sm:text-lg"
+          className="mt-7 max-w-2xl text-base leading-relaxed text-prose text-balance-pretty sm:text-lg"
         >
           {country.description}
         </motion.p>

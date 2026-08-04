@@ -21,7 +21,6 @@ export const tr: Dictionary = {
     theme: "Tema",
     themeLight: "Açık",
     themeDark: "Koyu",
-    themeSystem: "Sistem",
   },
   home: {
     eyebrow: "Dünya Mirası",

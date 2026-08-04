@@ -1,7 +1,7 @@
 "use client";
 
 import { CircleMarker, MapContainer, TileLayer, Tooltip } from "react-leaflet";
-import { useResolvedTheme } from "@/lib/useResolvedTheme";
+import { useTheme } from "@/lib/useTheme";
 import "leaflet/dist/leaflet.css";
 
 /**
@@ -18,7 +18,7 @@ export default function SiteMapInner({
   longitude: number;
   name: string;
 }) {
-  const theme = useResolvedTheme();
+  const theme = useTheme();
   const isLight = theme === "light";
 
   // CARTO ships matched light and dark basemaps, so the map never fights the
