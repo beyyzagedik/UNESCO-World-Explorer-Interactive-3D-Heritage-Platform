@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import type { HeritageSite } from "@/lib/types";
 import { categoryStyles } from "@/lib/format";
+import { t, type Dictionary } from "@/lib/i18n";
 import UnescoMark from "@/components/ui/UnescoMark";
 import SiteImage from "@/components/ui/SiteImage";
 import Gallery from "./Gallery";
@@ -16,9 +17,11 @@ import SiteMap from "./SiteMap";
  */
 export default function SiteDetail({
   site,
+  dict,
   onClose,
 }: {
   site: HeritageSite;
+  dict: Dictionary;
   onClose: () => void;
 }) {
   const panelRef = useRef<HTMLDivElement>(null);
@@ -69,10 +72,10 @@ export default function SiteDetail({
   }, [onClose]);
 
   const facts = [
-    { term: "City", value: site.city },
-    { term: "Region", value: site.location },
-    { term: "Category", value: site.category },
-    { term: "Inscribed", value: String(site.unescoYear) },
+    { term: dict.detail.terms.city, value: site.city },
+    { term: dict.detail.terms.region, value: site.location },
+    { term: dict.detail.terms.category, value: dict.categories[site.category] },
+    { term: dict.detail.terms.inscribed, value: String(site.unescoYear) },
   ];
 
   return (
@@ -120,7 +123,7 @@ export default function SiteDetail({
               ref={closeRef}
               type="button"
               onClick={onClose}
-              aria-label="Close details"
+              aria-label={dict.detail.close}
               className="absolute right-4 top-4 rounded-full bg-void/60 p-2.5 text-ink backdrop-blur-md transition hover:bg-void/85 sm:right-6 sm:top-6"
             >
               <svg
@@ -142,7 +145,7 @@ export default function SiteDetail({
                 className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-medium backdrop-blur-md ${category.chip}`}
               >
                 <span className={`h-1.5 w-1.5 rounded-full ${category.dot}`} aria-hidden />
-                {category.label}
+                {dict.categories[site.category]}
               </span>
 
               <motion.h2
@@ -154,7 +157,11 @@ export default function SiteDetail({
               </motion.h2>
 
               <p className="mt-1.5 text-sm text-muted">
-                {site.city}, {site.country} · Inscribed {site.unescoYear}
+                {t(dict.detail.subtitle, {
+                  city: site.city,
+                  country: site.country,
+                  year: site.unescoYear,
+                })}
               </p>
             </div>
           </motion.div>
@@ -182,19 +189,19 @@ export default function SiteDetail({
               </dl>
             </div>
 
-            <Gallery images={site.gallery} title={site.name} />
+            <Gallery images={site.gallery} title={site.name} dict={dict} />
 
             <SiteMap
               latitude={site.latitude}
               longitude={site.longitude}
               name={site.name}
+              dict={dict}
             />
 
-            <FactsAccordion facts={site.interestingFacts} />
+            <FactsAccordion facts={site.interestingFacts} dict={dict} />
 
-            <p className="border-t border-white/10 pt-5 text-xs leading-relaxed text-faint">
-              Photography via Wikimedia Commons. Inscription details follow the
-              UNESCO World Heritage List.
+            <p className="border-t border-[var(--glass-border)] pt-5 text-xs leading-relaxed text-faint">
+              {dict.detail.credit}
             </p>
           </motion.div>
         </motion.div>

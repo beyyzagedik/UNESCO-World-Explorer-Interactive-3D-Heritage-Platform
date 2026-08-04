@@ -6,13 +6,22 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import type { GlobeMarker } from "@/lib/types";
 import { useIsClient } from "@/lib/useIsClient";
+import { t, type Dictionary, type Locale } from "@/lib/i18n";
 
 /**
  * A searchable list of every country on the globe. The 3D markers are the
  * primary way in, but they are not reachable by screen readers or on small
  * touch targets — this panel is the equivalent path to the same pages.
  */
-export default function CountryDirectory({ markers }: { markers: GlobeMarker[] }) {
+export default function CountryDirectory({
+  markers,
+  dict,
+  locale,
+}: {
+  markers: GlobeMarker[];
+  dict: Dictionary;
+  locale: Locale;
+}) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const panelRef = useRef<HTMLDivElement>(null);
@@ -86,7 +95,7 @@ export default function CountryDirectory({ markers }: { markers: GlobeMarker[] }
             ref={panelRef}
             role="dialog"
             aria-modal="true"
-            aria-label="Browse countries"
+            aria-label={dict.directory.dialogLabel}
             initial={{ opacity: 0, x: 40 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: 40 }}
@@ -94,12 +103,12 @@ export default function CountryDirectory({ markers }: { markers: GlobeMarker[] }
             className="fixed inset-y-0 right-0 z-[61] flex w-full max-w-md flex-col glass-strong sm:rounded-l-[28px]"
           >
             <div className="flex items-center justify-between gap-4 border-b border-white/10 p-5">
-              <h2 className="font-display text-lg font-semibold">Countries</h2>
+              <h2 className="font-display text-lg font-semibold">{dict.directory.title}</h2>
               <button
                 type="button"
                 onClick={close}
                 className="rounded-full p-2 text-muted transition hover:bg-white/10 hover:text-ink"
-                aria-label="Close"
+                aria-label={dict.common.close}
               >
                 <svg
                   width="18"
@@ -118,7 +127,7 @@ export default function CountryDirectory({ markers }: { markers: GlobeMarker[] }
 
             <div className="p-5 pb-3">
               <label htmlFor={listId} className="sr-only">
-                Search countries
+                {dict.directory.searchLabel}
               </label>
               <input
                 ref={inputRef}
@@ -126,7 +135,7 @@ export default function CountryDirectory({ markers }: { markers: GlobeMarker[] }
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search countries…"
+                placeholder={dict.directory.searchPlaceholder}
                 className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-ink outline-none transition placeholder:text-faint focus:border-aurora/60 focus:bg-white/[0.08]"
               />
             </div>
@@ -135,7 +144,7 @@ export default function CountryDirectory({ markers }: { markers: GlobeMarker[] }
               {results.map((marker) => (
                 <li key={marker.slug}>
                   <Link
-                    href={`/country/${marker.slug}`}
+                    href={`/${locale}/country/${marker.slug}`}
                     className="flex items-center gap-3 rounded-2xl px-3 py-3 transition hover:bg-white/[0.07]"
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -156,7 +165,7 @@ export default function CountryDirectory({ markers }: { markers: GlobeMarker[] }
               ))}
               {results.length === 0 && (
                 <li className="px-3 py-8 text-center text-sm text-muted">
-                  No countries match “{query}”.
+                  {t(dict.directory.empty, { query })}
                 </li>
               )}
             </ul>
@@ -188,7 +197,7 @@ export default function CountryDirectory({ markers }: { markers: GlobeMarker[] }
           <circle cx="11" cy="11" r="7" />
           <path d="m20 20-3.5-3.5" strokeLinecap="round" />
         </svg>
-        Browse all countries
+        {dict.home.browseCountries}
       </button>
 
       {/* Rendered into <body>: the home page wraps its overlay chrome in

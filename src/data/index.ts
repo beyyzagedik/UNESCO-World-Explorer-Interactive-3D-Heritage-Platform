@@ -5,7 +5,9 @@ import type {
   HeritageSite,
   HeritageSiteSeed,
 } from "@/lib/types";
-import { countries, countryByCode } from "./countries";
+import type { Locale } from "@/lib/i18n/config";
+import { countries as countrySeeds, countryByCode } from "./countries";
+import { countryOverlay, siteOverlay } from "./i18n";
 import { turkiye } from "./sites/turkiye";
 import { france, italy, spain } from "./sites/europe-west";
 import { germany, greece, russia, unitedKingdom } from "./sites/europe-north";
@@ -58,49 +60,91 @@ const seedsByCountry: Record<string, HeritageSiteSeed[]> = {
   au: australia,
 };
 
-function hydrate(seed: HeritageSiteSeed, country: Country): HeritageSite {
-  const resolved = imagesFor(seed.id);
+function localiseCountry(seed: Country, locale: Locale): Country {
+  const overlay = countryOverlay(locale, seed.code);
+  if (!overlay) return seed;
+
   return {
     ...seed,
-    country: country.name,
-    countryCode: country.code,
-    heroImage: resolved.hero,
-    gallery: resolved.gallery,
+    name: overlay.name ?? seed.name,
+    description: overlay.description ?? seed.description,
+    region: overlay.region ?? seed.region,
   };
 }
 
-export const sites: HeritageSite[] = countries.flatMap((country) =>
-  (seedsByCountry[country.code] ?? []).map((seed) => hydrate(seed, country)),
-);
+function hydrate(seed: HeritageSiteSeed, country: Country, locale: Locale): HeritageSite {
+  const images = imagesFor(seed.id);
+  const overlay = siteOverlay(locale, seed.id);
 
-export const siteById = new Map(sites.map((s) => [s.id, s]));
-
-export const countriesWithSites: CountryWithSites[] = countries
-  .map((country) => {
-    const countrySites = sites
-      .filter((s) => s.countryCode === country.code)
-      .sort((a, b) => a.unescoYear - b.unescoYear || a.name.localeCompare(b.name));
-    return { ...country, sites: countrySites, siteCount: countrySites.length };
-  })
-  .sort((a, b) => a.name.localeCompare(b.name));
-
-const countryWithSitesBySlug = new Map(countriesWithSites.map((c) => [c.slug, c]));
-
-export function getCountry(slug: string): CountryWithSites | undefined {
-  return countryWithSitesBySlug.get(slug);
+  return {
+    ...seed,
+    name: overlay?.name ?? seed.name,
+    city: overlay?.city ?? seed.city,
+    location: overlay?.location ?? seed.location,
+    description: overlay?.description ?? seed.description,
+    interestingFacts: overlay?.interestingFacts ?? seed.interestingFacts,
+    country: country.name,
+    countryCode: country.code,
+    heroImage: images.hero,
+    gallery: images.gallery,
+  };
 }
 
-export const globeMarkers: GlobeMarker[] = countriesWithSites.map((country) => ({
-  slug: country.slug,
-  code: country.code,
-  name: country.name,
-  flagEmoji: country.flagEmoji,
-  lat: country.latitude,
-  lng: country.longitude,
-  siteCount: country.siteCount,
-}));
+/**
+ * Built per locale and memoised. The data set is small and fully static, so
+ * building it once per locale at module scope keeps every page render cheap.
+ */
+const cache = new Map<Locale, CountryWithSites[]>();
 
-export const totalSiteCount = sites.length;
-export const totalCountryCount = countries.length;
+export function getCountriesWithSites(locale: Locale): CountryWithSites[] {
+  const cached = cache.get(locale);
+  if (cached) return cached;
 
-export { countries, countryByCode };
+  const built = countrySeeds
+    .map((seed) => {
+      const country = localiseCountry(seed, locale);
+      const sites = (seedsByCountry[country.code] ?? [])
+        .map((site) => hydrate(site, country, locale))
+        .sort((a, b) => a.unescoYear - b.unescoYear || a.name.localeCompare(b.name, locale));
+
+      return { ...country, sites, siteCount: sites.length };
+    })
+    // Alphabetical order differs by locale — "Almanya" sorts very differently
+    // from "Germany", and Turkish has its own collation rules.
+    .sort((a, b) => a.name.localeCompare(b.name, locale));
+
+  cache.set(locale, built);
+  return built;
+}
+
+export function getSites(locale: Locale): HeritageSite[] {
+  return getCountriesWithSites(locale).flatMap((country) => country.sites);
+}
+
+export function getCountry(locale: Locale, slug: string): CountryWithSites | undefined {
+  return getCountriesWithSites(locale).find((country) => country.slug === slug);
+}
+
+export function getGlobeMarkers(locale: Locale): GlobeMarker[] {
+  return getCountriesWithSites(locale).map((country) => ({
+    slug: country.slug,
+    code: country.code,
+    name: country.name,
+    flagEmoji: country.flagEmoji,
+    lat: country.latitude,
+    lng: country.longitude,
+    siteCount: country.siteCount,
+  }));
+}
+
+/** Locale-independent totals, safe to use in any locale's copy. */
+export const totalSiteCount = Object.values(seedsByCountry).reduce(
+  (sum, list) => sum + list.length,
+  0,
+);
+export const totalCountryCount = countrySeeds.length;
+
+/** All slugs, for `generateStaticParams`. Slugs do not vary by locale. */
+export const countrySlugs = countrySeeds.map((country) => country.slug);
+
+export { countrySeeds as countries, countryByCode };

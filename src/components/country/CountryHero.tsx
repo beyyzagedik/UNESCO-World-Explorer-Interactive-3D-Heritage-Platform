@@ -5,6 +5,9 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import type { CountryWithSites } from "@/lib/types";
 import { flagUrl } from "@/lib/format";
+import type { Dictionary, Locale } from "@/lib/i18n";
+import LocaleSwitcher from "@/components/ui/LocaleSwitcher";
+import ThemeToggle from "@/components/ui/ThemeToggle";
 
 const rise = {
   hidden: { opacity: 0, y: 24 },
@@ -14,10 +17,14 @@ const rise = {
 export default function CountryHero({
   country,
   backdrop,
+  dict,
+  locale,
 }: {
   country: CountryWithSites;
   /** Photograph from one of the country's sites, used as an ambient wash. */
   backdrop?: string;
+  dict: Dictionary;
+  locale: Locale;
 }) {
   const oldest = country.sites[0]?.unescoYear;
 
@@ -45,9 +52,13 @@ export default function CountryHero({
         transition={{ staggerChildren: 0.09, delayChildren: 0.06 }}
         className="relative mx-auto max-w-6xl px-5 pb-14 pt-8 sm:px-8 sm:pb-20 sm:pt-10"
       >
-        <motion.div variants={rise} transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}>
+        <motion.div
+          variants={rise}
+          transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+          className="flex flex-wrap items-center justify-between gap-3"
+        >
           <Link
-            href="/"
+            href={`/${locale}`}
             className="inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-sm text-muted transition hover:bg-white/10 hover:text-ink"
           >
             <svg
@@ -63,8 +74,13 @@ export default function CountryHero({
             >
               <path d="m15 18-6-6 6-6" />
             </svg>
-            Back to the globe
+            {dict.country.back}
           </Link>
+
+          <div className="flex items-center gap-2">
+            <ThemeToggle dict={dict} />
+            <LocaleSwitcher locale={locale} />
+          </div>
         </motion.div>
 
         <motion.div
@@ -75,7 +91,7 @@ export default function CountryHero({
           <div className="relative h-[68px] w-[102px] shrink-0 overflow-hidden rounded-xl shadow-[0_18px_50px_-12px_rgba(0,0,0,0.9)] ring-1 ring-white/25 sm:h-[92px] sm:w-[138px]">
             <Image
               src={flagUrl(country.code, 320)}
-              alt={`Flag of ${country.name}`}
+              alt={country.name}
               fill
               priority
               sizes="138px"
@@ -109,14 +125,16 @@ export default function CountryHero({
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="mt-9 flex flex-wrap gap-3"
         >
-          <HeroStat label="Heritage sites" value={String(country.siteCount)} />
-          {oldest && <HeroStat label="First inscribed" value={String(oldest)} />}
+          <HeroStat label={dict.country.stats.heritageSites} value={String(country.siteCount)} />
+          {oldest && (
+            <HeroStat label={dict.country.stats.firstInscribed} value={String(oldest)} />
+          )}
           <HeroStat
-            label="Cultural"
+            label={dict.country.stats.cultural}
             value={String(country.sites.filter((s) => s.category === "Cultural").length)}
           />
           <HeroStat
-            label="Natural"
+            label={dict.country.stats.natural}
             value={String(country.sites.filter((s) => s.category === "Natural").length)}
           />
         </motion.dl>

@@ -3,12 +3,19 @@
 import { useMemo, useState } from "react";
 import { AnimatePresence, LayoutGroup } from "framer-motion";
 import type { HeritageCategory, HeritageSite } from "@/lib/types";
+import type { Dictionary } from "@/lib/i18n";
 import HeritageCard from "./HeritageCard";
 import SiteDetail from "@/components/site/SiteDetail";
 
 type Filter = "All" | HeritageCategory;
 
-export default function HeritageGrid({ sites }: { sites: HeritageSite[] }) {
+export default function HeritageGrid({
+  sites,
+  dict,
+}: {
+  sites: HeritageSite[];
+  dict: Dictionary;
+}) {
   const [active, setActive] = useState<HeritageSite | null>(null);
   const [filter, setFilter] = useState<Filter>("All");
 
@@ -27,7 +34,7 @@ export default function HeritageGrid({ sites }: { sites: HeritageSite[] }) {
   return (
     <>
       {available.length > 2 && (
-        <div className="mb-8 flex flex-wrap gap-2" role="group" aria-label="Filter by category">
+        <div className="mb-8 flex flex-wrap gap-2" role="group" aria-label={dict.country.filterLabel}>
           {available.map((option) => {
             const selected = filter === option;
             return (
@@ -42,7 +49,7 @@ export default function HeritageGrid({ sites }: { sites: HeritageSite[] }) {
                     : "glass text-muted hover:bg-white/10 hover:text-ink"
                 }`}
               >
-                {option}
+                {option === "All" ? dict.country.filterAll : dict.categories[option]}
               </button>
             );
           })}
@@ -55,6 +62,7 @@ export default function HeritageGrid({ sites }: { sites: HeritageSite[] }) {
             <HeritageCard
               key={site.id}
               site={site}
+              dict={dict}
               index={index}
               onSelect={setActive}
               isExpanded={active?.id === site.id}
@@ -63,7 +71,9 @@ export default function HeritageGrid({ sites }: { sites: HeritageSite[] }) {
         </ul>
 
         <AnimatePresence>
-          {active && <SiteDetail site={active} onClose={() => setActive(null)} />}
+          {active && (
+            <SiteDetail site={active} dict={dict} onClose={() => setActive(null)} />
+          )}
         </AnimatePresence>
       </LayoutGroup>
     </>

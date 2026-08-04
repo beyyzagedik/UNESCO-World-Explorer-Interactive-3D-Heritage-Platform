@@ -11,6 +11,25 @@ Bu dosya yarım kalan işin durumunu tutar. İki özellik tamamlandığında sil
 | URL yapısı | `/en/...` ve `/tr/...` alt yol yönlendirmesi (SEO için, statik üretilir) |
 | Slug'lar | Her iki dilde aynı kalır (`/tr/country/turkiye`, `/en/country/turkiye`) |
 
+## Durum: altyapı bitti, kalan iş yalnızca çeviri
+
+Diller, temalar, rotalar ve testler çalışır durumda. `npm run verify:ui` 25/25
+geçiyor (iki dil, iki tema, kök yönlendirme, küre, kart açılımı dahil).
+
+Geriye kalan tek iş **105 mirasın Türkçe metni**. Örtü sistemi eksik kayıtlarda
+İngilizceye düştüğü için site şu hâliyle de tutarlı çalışır.
+
+| Bölge | Miras | Durum |
+| --- | --- | --- |
+| Türkiye | 21 | ✅ çevrildi |
+| Avrupa (İtalya, Fransa, İspanya, Yunanistan, Almanya, BK, Rusya) | 44 | ⬜ |
+| Asya (Çin, Hindistan, Japonya, Kamboçya, Ürdün) | 26 | ⬜ |
+| Amerika (ABD, Meksika, Peru, Brezilya) | 21 | ⬜ |
+| Afrika/Okyanusya (Mısır, Fas, Avustralya) | 14 | ⬜ |
+
+Yeni dosya `src/data/i18n/tr/sites/<bölge>.ts` olarak yazılıp
+`src/data/i18n/index.ts` içindeki `siteOverlays.tr` nesnesine yayılır.
+
 ## Tamamlananlar
 
 - `src/lib/i18n/config.ts` — `Locale` tipi, `matchLocale()` (Accept-Language eşleme)

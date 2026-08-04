@@ -7,6 +7,7 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import type { GlobeMethods } from "react-globe.gl";
 import type { GlobeMarker } from "@/lib/types";
 import { useMediaQuery } from "@/lib/useMediaQuery";
+import { plural, type Dictionary, type Locale } from "@/lib/i18n";
 import GlobeFallback from "./GlobeFallback";
 
 const GlobeCanvas = dynamic(() => import("./GlobeCanvas"), {
@@ -25,7 +26,15 @@ const RESTING_ALTITUDE = 2.4;
 const FLYTO_ALTITUDE = 0.62;
 const FLYTO_MS = 1500;
 
-export default function HeritageGlobe({ markers }: { markers: GlobeMarker[] }) {
+export default function HeritageGlobe({
+  markers,
+  dict,
+  locale,
+}: {
+  markers: GlobeMarker[];
+  dict: Dictionary;
+  locale: Locale;
+}) {
   const router = useRouter();
   const reduceMotion = useReducedMotion();
 
@@ -84,7 +93,7 @@ export default function HeritageGlobe({ markers }: { markers: GlobeMarker[] }) {
       setHover(null);
       setDeparting(marker);
 
-      const href = `/country/${marker.slug}`;
+      const href = `/${locale}/country/${marker.slug}`;
       router.prefetch(href);
 
       if (reduceMotion) {
@@ -99,7 +108,7 @@ export default function HeritageGlobe({ markers }: { markers: GlobeMarker[] }) {
       );
       flyTimer.current = setTimeout(() => router.push(href), FLYTO_MS - 180);
     },
-    [departing, reduceMotion, router],
+    [departing, locale, reduceMotion, router],
   );
 
   return (
@@ -113,6 +122,13 @@ export default function HeritageGlobe({ markers }: { markers: GlobeMarker[] }) {
           onMarkerHover={handleHover}
           onMarkerSelect={handleSelect}
           onReady={() => setReady(true)}
+          markerLabel={(marker) =>
+            plural(
+              marker.siteCount,
+              dict.home.marker.siteCount,
+              dict.home.marker.siteCountPlural,
+            )
+          }
           autoRotate={!hover && !departing}
           quality={quality}
         />
@@ -141,8 +157,11 @@ export default function HeritageGlobe({ markers }: { markers: GlobeMarker[] }) {
               {hover.marker.name}
             </p>
             <p className="mt-0.5 text-sm text-muted">
-              {hover.marker.siteCount} UNESCO Heritage{" "}
-              {hover.marker.siteCount === 1 ? "Site" : "Sites"}
+              {plural(
+                hover.marker.siteCount,
+                dict.home.marker.siteCount,
+                dict.home.marker.siteCountPlural,
+              )}
             </p>
           </motion.div>
         )}

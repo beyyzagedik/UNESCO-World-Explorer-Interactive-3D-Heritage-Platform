@@ -3,31 +3,41 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import CountryHero from "@/components/country/CountryHero";
 import HeritageGrid from "@/components/country/HeritageGrid";
-import { countriesWithSites, getCountry } from "@/data";
+import { getDictionary, isLocale, locales, localeTags, plural, t } from "@/lib/i18n";
+import { countrySlugs, getCountry } from "@/data";
 
 export function generateStaticParams() {
-  return countriesWithSites.map((country) => ({ slug: country.slug }));
+  return locales.flatMap((locale) => countrySlugs.map((slug) => ({ locale, slug })));
 }
 
 export async function generateMetadata({
   params,
-}: PageProps<"/country/[slug]">): Promise<Metadata> {
-  const { slug } = await params;
-  const country = getCountry(slug);
+}: PageProps<"/[locale]/country/[slug]">): Promise<Metadata> {
+  const { locale, slug } = await params;
+  if (!isLocale(locale)) return {};
 
-  if (!country) return { title: "Country not found" };
+  const country = getCountry(locale, slug);
+  if (!country) return { title: "Not found" };
 
-  const title = `${country.name} — ${country.siteCount} UNESCO World Heritage Sites`;
-  const description = country.description;
+  const dict = getDictionary(locale);
+  const title = t(dict.meta.countryTitle, {
+    country: country.name,
+    count: country.siteCount,
+  });
 
   return {
     title,
-    description,
-    alternates: { canonical: `/country/${country.slug}` },
+    description: country.description,
+    alternates: {
+      canonical: `/${locale}/country/${country.slug}`,
+      languages: Object.fromEntries(
+        locales.map((option) => [localeTags[option], `/${option}/country/${country.slug}`]),
+      ),
+    },
     openGraph: {
       title,
-      description,
-      url: `/country/${country.slug}`,
+      description: country.description,
+      url: `/${locale}/country/${country.slug}`,
       images: country.sites[0]?.heroImage
         ? [{ url: country.sites[0].heroImage, alt: country.sites[0].name }]
         : undefined,
@@ -35,18 +45,22 @@ export async function generateMetadata({
   };
 }
 
-export default async function CountryPage({ params }: PageProps<"/country/[slug]">) {
-  const { slug } = await params;
-  const country = getCountry(slug);
+export default async function CountryPage({
+  params,
+}: PageProps<"/[locale]/country/[slug]">) {
+  const { locale, slug } = await params;
+  if (!isLocale(locale)) notFound();
 
+  const country = getCountry(locale, slug);
   if (!country) notFound();
 
+  const dict = getDictionary(locale);
   const backdrop = country.sites.find((site) => site.heroImage)?.heroImage;
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: `UNESCO World Heritage Sites in ${country.name}`,
+    name: t(dict.meta.countryTitle, { country: country.name, count: country.siteCount }),
     numberOfItems: country.siteCount,
     itemListElement: country.sites.map((site, index) => ({
       "@type": "ListItem",
@@ -78,31 +92,33 @@ export default async function CountryPage({ params }: PageProps<"/country/[slug]
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <CountryHero country={country} backdrop={backdrop} />
+      <CountryHero country={country} backdrop={backdrop} dict={dict} locale={locale} />
 
       <section
-        aria-label={`Heritage sites in ${country.name}`}
+        aria-label={t(dict.country.sectionLabel, { country: country.name })}
         className="mx-auto max-w-6xl px-5 pb-24 sm:px-8"
       >
         <div className="mb-8 flex flex-wrap items-baseline justify-between gap-3">
           <h2 className="font-display text-2xl font-semibold tracking-tight sm:text-3xl">
-            World Heritage Sites
+            {dict.country.sectionTitle}
           </h2>
           <p className="text-sm text-muted">
-            {country.siteCount} inscribed {country.siteCount === 1 ? "property" : "properties"}
+            {plural(
+              country.siteCount,
+              dict.country.inscribedCount,
+              dict.country.inscribedCountPlural,
+            )}
           </p>
         </div>
 
-        <HeritageGrid sites={country.sites} />
+        <HeritageGrid sites={country.sites} dict={dict} />
       </section>
 
-      <footer className="border-t border-white/10">
+      <footer className="border-t border-[var(--glass-border)]">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-10 text-sm text-faint sm:px-8">
-          <p>
-            An independent educational project. Not affiliated with UNESCO.
-          </p>
-          <Link href="/" className="text-muted transition hover:text-ink">
-            Return to the globe →
+          <p>{dict.country.footerNote}</p>
+          <Link href={`/${locale}`} className="text-muted transition hover:text-ink">
+            {dict.country.footerLink}
           </Link>
         </div>
       </footer>

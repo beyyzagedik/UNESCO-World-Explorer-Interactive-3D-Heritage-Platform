@@ -73,6 +73,8 @@ export interface GlobeCanvasProps {
   onMarkerHover: (marker: GlobeMarker | null, screen?: { x: number; y: number }) => void;
   onMarkerSelect: (marker: GlobeMarker) => void;
   onReady?: () => void;
+  /** Localised accessible name for each flag marker. */
+  markerLabel: (marker: GlobeMarker) => string;
   /** Auto-rotation pauses during fly-to and while a marker is focused. */
   autoRotate: boolean;
   quality: "high" | "low";
@@ -86,6 +88,7 @@ export default function GlobeCanvas({
   onMarkerHover,
   onMarkerSelect,
   onReady,
+  markerLabel,
   autoRotate,
   quality,
 }: GlobeCanvasProps) {
@@ -119,11 +122,13 @@ export default function GlobeCanvas({
   // The markers are imperative DOM nodes built once, outside React's tree.
   const hoverRef = useRef(onMarkerHover);
   const selectRef = useRef(onMarkerSelect);
+  const labelRef = useRef(markerLabel);
 
   useEffect(() => {
     hoverRef.current = onMarkerHover;
     selectRef.current = onMarkerSelect;
-  }, [onMarkerHover, onMarkerSelect]);
+    labelRef.current = markerLabel;
+  }, [markerLabel, onMarkerHover, onMarkerSelect]);
 
   const buildMarker = useCallback((data: object) => {
     const marker = data as GlobeMarker;
@@ -132,10 +137,7 @@ export default function GlobeCanvas({
     el.type = "button";
     el.className = "globe-marker";
     el.dataset.slug = marker.slug;
-    el.setAttribute(
-      "aria-label",
-      `${marker.name} — ${marker.siteCount} UNESCO World Heritage Sites`,
-    );
+    el.setAttribute("aria-label", `${marker.name} — ${labelRef.current(marker)}`);
 
     const halo = document.createElement("span");
     halo.className = "globe-marker__halo";

@@ -3,16 +3,23 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import type { InterestingFact } from "@/lib/types";
+import type { Dictionary } from "@/lib/i18n";
 
-export default function FactsAccordion({ facts }: { facts: InterestingFact[] }) {
+export default function FactsAccordion({
+  facts,
+  dict,
+}: {
+  facts: InterestingFact[];
+  dict: Dictionary;
+}) {
   // The first panel starts open so the section never reads as an empty list.
   const [open, setOpen] = useState<number | null>(0);
 
   if (facts.length === 0) return null;
 
   return (
-    <section aria-label="Interesting facts" className="space-y-3">
-      <h3 className="font-display text-lg font-semibold">Good to know</h3>
+    <section aria-label={dict.detail.factsLabel} className="space-y-3">
+      <h3 className="font-display text-lg font-semibold">{dict.detail.facts}</h3>
 
       <div className="divide-y divide-white/8 overflow-hidden rounded-[var(--radius-card)] glass">
         {facts.map((fact, index) => {

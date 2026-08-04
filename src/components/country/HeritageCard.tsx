@@ -3,11 +3,13 @@
 import { motion } from "framer-motion";
 import type { HeritageSite } from "@/lib/types";
 import { categoryStyles } from "@/lib/format";
+import { t, type Dictionary } from "@/lib/i18n";
 import UnescoMark from "@/components/ui/UnescoMark";
 import SiteImage from "@/components/ui/SiteImage";
 
 interface HeritageCardProps {
   site: HeritageSite;
+  dict: Dictionary;
   index: number;
   onSelect: (site: HeritageSite) => void;
   /** Hidden while its expanded twin is on screen, so the shared layout reads as one element. */
@@ -16,6 +18,7 @@ interface HeritageCardProps {
 
 export default function HeritageCard({
   site,
+  dict,
   index,
   onSelect,
   isExpanded,
@@ -38,7 +41,7 @@ export default function HeritageCard({
         type="button"
         layoutId={`site-card-${site.id}`}
         onClick={() => onSelect(site)}
-        aria-label={`${site.name}, ${site.city}. Open details.`}
+        aria-label={t(dict.card.openDetails, { name: site.name, city: site.city })}
         className={`group relative flex h-full w-full flex-col overflow-hidden rounded-[var(--radius-card)] glass text-left transition-shadow duration-500 ${category.glow}`}
         whileHover={{ y: -6, scale: 1.015 }}
         whileTap={{ scale: 0.99 }}
@@ -67,7 +70,7 @@ export default function HeritageCard({
             className={`absolute right-4 top-4 inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-medium backdrop-blur-md ${category.chip}`}
           >
             <span className={`h-1.5 w-1.5 rounded-full ${category.dot}`} aria-hidden />
-            {category.label}
+            {dict.categories[site.category]}
           </span>
         </motion.div>
 
@@ -97,7 +100,7 @@ export default function HeritageCard({
           </p>
 
           <p className="mt-auto pt-3 text-xs uppercase tracking-[0.16em] text-faint">
-            Inscribed {site.unescoYear}
+            {t(dict.card.inscribed, { year: site.unescoYear })}
           </p>
         </div>
       </motion.button>

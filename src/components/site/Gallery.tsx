@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import SiteImage from "@/components/ui/SiteImage";
+import { t, type Dictionary } from "@/lib/i18n";
 
 /**
  * Scroll-snap slider. The scroll container is the source of truth for the
@@ -11,9 +12,11 @@ import SiteImage from "@/components/ui/SiteImage";
 export default function Gallery({
   images,
   title,
+  dict,
 }: {
   images: string[];
   title: string;
+  dict: Dictionary;
 }) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
@@ -48,17 +51,18 @@ export default function Gallery({
   if (images.length === 0) return null;
 
   return (
-    <section aria-label={`Photo gallery of ${title}`} className="space-y-3">
+    <section aria-label={t(dict.detail.galleryLabel, { name: title })} className="space-y-3">
       <div className="flex items-center justify-between">
-        <h3 className="font-display text-lg font-semibold">Gallery</h3>
+        <h3 className="font-display text-lg font-semibold">{dict.detail.gallery}</h3>
         <div className="flex gap-2">
           <GalleryButton
-            direction="previous"
+            label={dict.detail.previousPhoto}
+            rotate
             disabled={active === 0}
             onClick={() => scrollTo(active - 1)}
           />
           <GalleryButton
-            direction="next"
+            label={dict.detail.nextPhoto}
             disabled={active === images.length - 1}
             onClick={() => scrollTo(active + 1)}
           />
@@ -89,7 +93,11 @@ export default function Gallery({
           >
             <SiteImage
               src={src}
-              alt={`${title} — photograph ${index + 1} of ${images.length}`}
+              alt={t(dict.detail.photoAlt, {
+                name: title,
+                index: index + 1,
+                total: images.length,
+              })}
               fill
               sizes="(max-width: 640px) 86vw, 55vw"
               quality={70}
@@ -115,11 +123,13 @@ export default function Gallery({
 }
 
 function GalleryButton({
-  direction,
+  label,
+  rotate = false,
   disabled,
   onClick,
 }: {
-  direction: "previous" | "next";
+  label: string;
+  rotate?: boolean;
   disabled: boolean;
   onClick: () => void;
 }) {
@@ -128,7 +138,7 @@ function GalleryButton({
       type="button"
       onClick={onClick}
       disabled={disabled}
-      aria-label={`${direction === "next" ? "Next" : "Previous"} photo`}
+      aria-label={label}
       className="rounded-full glass p-2 text-ink transition hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-35"
     >
       <svg
@@ -141,7 +151,7 @@ function GalleryButton({
         strokeLinecap="round"
         strokeLinejoin="round"
         aria-hidden
-        className={direction === "previous" ? "rotate-180" : undefined}
+        className={rotate ? "rotate-180" : undefined}
       >
         <path d="m9 6 6 6-6 6" />
       </svg>

@@ -31,10 +31,102 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
+/* The night sky, shared by `:root` and the force-dark island below. */
+:root,
+[data-theme="dark"] {
+  --ambient-stars:
+    radial-gradient(1.5px 1.5px at 20% 30%, rgb(255 255 255 / 0.55), transparent),
+    radial-gradient(1px 1px at 70% 20%, rgb(255 255 255 / 0.45), transparent),
+    radial-gradient(1.5px 1.5px at 40% 70%, rgb(255 255 255 / 0.4), transparent),
+    radial-gradient(1px 1px at 85% 60%, rgb(255 255 255 / 0.35), transparent),
+    radial-gradient(1px 1px at 15% 85%, rgb(255 255 255 / 0.3), transparent),
+    radial-gradient(1.5px 1.5px at 60% 90%, rgb(255 255 255 / 0.35), transparent),
+    radial-gradient(1px 1px at 90% 35%, rgb(255 255 255 / 0.28), transparent),
+    radial-gradient(1px 1px at 32% 12%, rgb(255 255 255 / 0.32), transparent);
+  --ambient-stars-size:
+    620px 620px, 480px 480px, 740px 740px, 560px 560px, 680px 680px, 520px 520px,
+    600px 600px, 440px 440px;
+  --ambient-aurora:
+    radial-gradient(60rem 40rem at 15% -10%, rgb(56 189 248 / 0.14), transparent 65%),
+    radial-gradient(50rem 34rem at 88% 8%, rgb(167 139 250 / 0.12), transparent 62%),
+    radial-gradient(46rem 30rem at 50% 108%, rgb(245 182 66 / 0.08), transparent 60%);
+}
+
 :root {
   color-scheme: dark;
   --glass-bg: rgb(255 255 255 / 0.045);
   --glass-border: rgb(255 255 255 / 0.1);
+  --shadow-card: 0 24px 60px -28px rgb(0 0 0 / 0.85);
+}
+
+/* ------------------------------------------------------------------ *
+ * Light theme
+ * The tokens are semantic rather than literal — "void" is the page
+ * ground and "ink" is the text — so both themes can redefine the same
+ * names. `:root[data-theme]` outranks the plain `:root` above.
+ * ------------------------------------------------------------------ */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --color-void: #f5f7fb;
+  --color-abyss: #eef2f8;
+  --color-deep: #e6ebf4;
+  --color-surface: #ffffff;
+
+  --color-ink: #0b1120;
+  --color-muted: #475569;
+  --color-faint: #6b7280;
+
+  /* Darkened so accents keep AA contrast against a light ground. */
+  --color-aurora: #0369a1;
+  --color-aurora-deep: #075985;
+  --color-cultural: #92670f;
+  --color-natural: #047857;
+  --color-mixed: #6d28d9;
+
+  --glass-bg: rgb(255 255 255 / 0.72);
+  --glass-border: rgb(15 23 42 / 0.1);
+  --shadow-card: 0 24px 60px -30px rgb(15 23 42 / 0.35);
+
+  /* White pinpoints are invisible on a pale ground, so daylight gets a soft
+     wash instead of a starfield. */
+  --ambient-stars:
+    radial-gradient(60rem 44rem at 12% -8%, rgb(3 105 161 / 0.09), transparent 62%),
+    radial-gradient(52rem 36rem at 90% 4%, rgb(109 40 217 / 0.07), transparent 60%);
+  --ambient-stars-size: auto;
+  --ambient-aurora:
+    radial-gradient(60rem 40rem at 15% -10%, rgb(3 105 161 / 0.08), transparent 65%),
+    radial-gradient(50rem 34rem at 88% 8%, rgb(109 40 217 / 0.06), transparent 62%),
+    radial-gradient(46rem 30rem at 50% 108%, rgb(146 103 15 / 0.05), transparent 60%);
+}
+
+/**
+ * Force-dark island. The globe is a view of space, so it stays dark in
+ * either theme; this lets the home page opt its subtree back out.
+ * Custom properties inherit, so redeclaring them here wins for everything
+ * inside regardless of what the document root says.
+ */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-void: #04060d;
+  --color-abyss: #070b16;
+  --color-deep: #0b1120;
+  --color-surface: #111827;
+
+  --color-ink: #f8fafc;
+  --color-muted: #94a3b8;
+  --color-faint: #64748b;
+
+  --color-aurora: #38bdf8;
+  --color-aurora-deep: #0ea5e9;
+  --color-cultural: #d4a24c;
+  --color-natural: #34d399;
+  --color-mixed: #a78bfa;
+
+  --glass-bg: rgb(255 255 255 / 0.045);
+  --glass-border: rgb(255 255 255 / 0.1);
+  --shadow-card: 0 24px 60px -28px rgb(0 0 0 / 0.85);
 }
 
 html {
@@ -123,27 +215,17 @@ body {
 /* ------------------------------------------------------------------ *
  * Ambient effects
  * ------------------------------------------------------------------ */
+/* Both surfaces read from variables defined in the token blocks above, so
+   the force-dark island gets the night sky back purely through inheritance —
+   no theme-specific selectors needed here. */
 .starfield {
   background-color: var(--color-void);
-  background-image:
-    radial-gradient(1.5px 1.5px at 20% 30%, rgb(255 255 255 / 0.55), transparent),
-    radial-gradient(1px 1px at 70% 20%, rgb(255 255 255 / 0.45), transparent),
-    radial-gradient(1.5px 1.5px at 40% 70%, rgb(255 255 255 / 0.4), transparent),
-    radial-gradient(1px 1px at 85% 60%, rgb(255 255 255 / 0.35), transparent),
-    radial-gradient(1px 1px at 15% 85%, rgb(255 255 255 / 0.3), transparent),
-    radial-gradient(1.5px 1.5px at 60% 90%, rgb(255 255 255 / 0.35), transparent),
-    radial-gradient(1px 1px at 90% 35%, rgb(255 255 255 / 0.28), transparent),
-    radial-gradient(1px 1px at 32% 12%, rgb(255 255 255 / 0.32), transparent);
-  background-size:
-    620px 620px, 480px 480px, 740px 740px, 560px 560px, 680px 680px, 520px 520px,
-    600px 600px, 440px 440px;
+  background-image: var(--ambient-stars);
+  background-size: var(--ambient-stars-size);
 }
 
 .aurora-wash {
-  background:
-    radial-gradient(60rem 40rem at 15% -10%, rgb(56 189 248 / 0.14), transparent 65%),
-    radial-gradient(50rem 34rem at 88% 8%, rgb(167 139 250 / 0.12), transparent 62%),
-    radial-gradient(46rem 30rem at 50% 108%, rgb(245 182 66 / 0.08), transparent 60%);
+  background: var(--ambient-aurora);
 }
 
 @keyframes marker-pulse {

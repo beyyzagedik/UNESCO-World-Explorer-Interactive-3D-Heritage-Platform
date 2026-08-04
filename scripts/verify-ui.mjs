@@ -11,13 +11,12 @@
  *        npm run verify:ui -- 3001
  */
 import { spawn } from "node:child_process";
-import { mkdtemp, rm } from "node:fs/promises";
+import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 const PORT = process.argv[2] ?? "3000";
 const BASE = `http://localhost:${PORT}`;
-const DEBUG_PORT = 9333;
 
 const BROWSERS = [
   "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
@@ -140,7 +139,10 @@ async function main() {
 
   const browser = spawn(browserPath, [
     "--headless=new",
-    `--remote-debugging-port=${DEBUG_PORT}`,
+    // Port 0 lets the browser pick a free one and write it to
+    // DevToolsActivePort. A fixed port would silently attach to a leftover
+    // browser from a previous run and drive the wrong page.
+    "--remote-debugging-port=0",
     `--user-data-dir=${profile}`,
     "--no-first-run",
     "--disable-gpu-sandbox",
@@ -152,10 +154,25 @@ async function main() {
     process.exit(1);
   });
 
+  let debugPort;
+  for (let i = 0; i < 40; i++) {
+    try {
+      const [line] = (await readFile(join(profile, "DevToolsActivePort"), "utf8")).split("\n");
+      if (line?.trim()) {
+        debugPort = line.trim();
+        break;
+      }
+    } catch {
+      /* the browser has not written it yet */
+    }
+    await sleep(500);
+  }
+  if (!debugPort) throw new Error("Browser never reported a debugging port.");
+
   let target;
   for (let i = 0; i < 40; i++) {
     try {
-      const list = await (await fetch(`http://127.0.0.1:${DEBUG_PORT}/json/list`)).json();
+      const list = await (await fetch(`http://127.0.0.1:${debugPort}/json/list`)).json();
       target = list.find((t) => t.type === "page");
       if (target) break;
     } catch {
@@ -185,7 +202,7 @@ async function main() {
     console.log(`\nVerifying ${BASE}\n`);
     console.log("Home page");
 
-    await page.send("Page.navigate", { url: BASE });
+    await page.send("Page.navigate", { url: `${BASE}/en` });
     await sleep(4000);
 
     record("page title set", (await page.eval("document.title")).includes("UNESCO"));
@@ -277,7 +294,7 @@ async function main() {
 
     // --- country page --------------------------------------------------------
     console.log("\nCountry page (/country/turkiye)");
-    await page.send("Page.navigate", { url: `${BASE}/country/turkiye` });
+    await page.send("Page.navigate", { url: `${BASE}/en/country/turkiye` });
     await sleep(3500);
 
     const images = await page.eval(`(() => {
@@ -293,18 +310,26 @@ async function main() {
       `${images.total - images.broken}/${images.total} loaded` +
         (images.broken ? ` · e.g. ${images.brokenSrc[0]}` : ""));
 
-    const card = await page.eval(`(() => {
+    // The page sets `scroll-behavior: smooth`, so scrolling and measuring have
+    // to be separate steps — reading the rect straight after scrollIntoView
+    // returns coordinates the card is still travelling away from.
+    const hasCard = await page.eval(`(() => {
       const b = [...document.querySelectorAll('button')]
         .find(el => el.getAttribute('aria-label')?.includes('Open details'));
-      if (!b) return null;
-      b.scrollIntoView({ block: 'center' });
-      const r = b.getBoundingClientRect();
-      return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
+      if (!b) return false;
+      b.scrollIntoView({ block: 'center', behavior: 'instant' });
+      return true;
     })()`);
-    record("heritage cards rendered", Boolean(card));
+    record("heritage cards rendered", hasCard);
 
-    if (card) {
-      await sleep(300);
+    if (hasCard) {
+      await sleep(500);
+      const card = await page.eval(`(() => {
+        const b = [...document.querySelectorAll('button')]
+          .find(el => el.getAttribute('aria-label')?.includes('Open details'));
+        const r = b.getBoundingClientRect();
+        return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
+      })()`);
       await page.clickAt(card.x, card.y);
       record("card expands into detail view",
         await page.waitFor("!!document.querySelector('[role=dialog][aria-modal=true]')"));
@@ -319,6 +344,100 @@ async function main() {
       record("detail close button is hit-testable",
         detailClose.found && detailClose.reachable);
     }
+
+    // --- Turkish locale ------------------------------------------------------
+    console.log("\nTurkish locale (/tr/country/turkiye)");
+    await page.send("Page.navigate", { url: `${BASE}/tr/country/turkiye` });
+    await sleep(2500);
+
+    record(
+      "html lang is Turkish",
+      (await page.eval("document.documentElement.lang")).startsWith("tr"),
+    );
+    record(
+      "UI copy is translated",
+      await page.eval(
+        `document.body.innerText.includes('Dünya Mirasları') && document.body.innerText.includes('Dünyaya dön')`,
+      ),
+    );
+    record(
+      "heritage content is translated",
+      await page.eval(
+        `document.body.innerText.includes('Göreme Millî Parkı')`,
+      ),
+      "expects the Turkish site name, not the English seed",
+    );
+
+    const localeSwap = await page.eval(`(() => {
+      const link = document.querySelector('a[hreflang="en"]');
+      return link ? link.getAttribute('href') : null;
+    })()`);
+    record(
+      "locale switch keeps the country",
+      localeSwap === "/en/country/turkiye",
+      localeSwap ?? "no switcher link",
+    );
+
+    record(
+      "hreflang alternates present",
+      await page.eval(
+        `document.querySelectorAll('link[rel="alternate"][hreflang]').length >= 2`,
+      ),
+    );
+
+    // --- Theme ---------------------------------------------------------------
+    console.log("\nTheme");
+    const themeBtn = await page.eval(`(() => {
+      const b = [...document.querySelectorAll('button')]
+        .find(el => (el.getAttribute('aria-label') || '').startsWith('Tema'));
+      if (!b) return null;
+      const r = b.getBoundingClientRect();
+      return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
+    })()`);
+    record("theme toggle rendered", Boolean(themeBtn));
+
+    if (themeBtn) {
+      const before = await page.eval("document.documentElement.dataset.theme");
+      await page.clickAt(themeBtn.x, themeBtn.y);
+      const after = await page.eval("document.documentElement.dataset.theme");
+      record("toggle changes data-theme", before !== after, `${before} -> ${after}`);
+
+      // Force light and confirm the page ground actually inverts.
+      await page.eval(
+        `(() => { document.documentElement.dataset.theme = 'light'; })()`,
+      );
+      await sleep(250);
+      const lightBg = await page.eval(
+        `getComputedStyle(document.body).backgroundColor`,
+      );
+      await page.eval(`(() => { document.documentElement.dataset.theme = 'dark'; })()`);
+      await sleep(250);
+      const darkBg = await page.eval(`getComputedStyle(document.body).backgroundColor`);
+      record("light and dark grounds differ", lightBg !== darkBg, `${lightBg} vs ${darkBg}`);
+    }
+
+    // The globe screen must stay dark whatever the document theme says.
+    await page.send("Page.navigate", { url: `${BASE}/tr` });
+    await sleep(3000);
+    await page.eval(`(() => { document.documentElement.dataset.theme = 'light'; })()`);
+    await sleep(300);
+    const globeGround = await page.eval(`(() => {
+      const main = document.querySelector('main[data-theme="dark"]');
+      if (!main) return null;
+      return getComputedStyle(main).backgroundColor;
+    })()`);
+    record(
+      "globe screen ignores light theme",
+      globeGround === "rgb(4, 6, 13)",
+      globeGround ?? "no force-dark main",
+    );
+
+    // --- Root redirect -------------------------------------------------------
+    console.log("\nRouting");
+    await page.send("Page.navigate", { url: BASE });
+    await sleep(1800);
+    const landed = await page.eval("location.pathname");
+    record("root redirects to a locale", /^\/(en|tr)$/.test(landed), landed);
 
     const errors = page.consoleErrors.filter(
       (e) => !/favicon|404 \(Not Found\)/i.test(e),
