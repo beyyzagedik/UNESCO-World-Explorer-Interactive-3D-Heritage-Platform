@@ -45,6 +45,26 @@ export interface CountryWithSites extends Country {
   siteCount: number;
 }
 
+/**
+ * Translatable fields of a heritage site. Structural data — coordinates, year,
+ * category, image paths — is locale-independent and stays in the seed files.
+ * Any field left out falls back to the English seed.
+ */
+export interface LocalizedSite {
+  name?: string;
+  city?: string;
+  location?: string;
+  description?: string;
+  interestingFacts?: InterestingFact[];
+}
+
+/** Translatable fields of a country. */
+export interface LocalizedCountry {
+  name?: string;
+  description?: string;
+  region?: string;
+}
+
 export interface GlobeMarker {
   slug: string;
   code: string;
