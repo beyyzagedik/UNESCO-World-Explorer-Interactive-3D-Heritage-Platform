@@ -64,9 +64,15 @@ class Session {
         );
       }
       if (msg.method === "Runtime.consoleAPICalled" && msg.params.type === "error") {
-        this.consoleErrors.push(
-          msg.params.args.map((a) => a.description ?? a.value).join(" "),
-        );
+        const text = msg.params.args.map((a) => a.description ?? a.value).join(" ");
+        // React logs from inside its own bundle, so the useful frame is the
+        // first one that names a function from application code.
+        const frames = msg.params.stackTrace?.callFrames ?? [];
+        const named = frames
+          .filter((f) => f.functionName && !/^(console|error|warn)/i.test(f.functionName))
+          .slice(0, 4)
+          .map((f) => f.functionName);
+        this.consoleErrors.push(text + (named.length ? ` [via ${named.join(" < ")}]` : ""));
       }
     });
   }
@@ -416,6 +422,19 @@ async function main() {
       record("light and dark grounds differ", lightBg !== darkBg, `${lightBg} vs ${darkBg}`);
     }
 
+    // The head script is what prevents a flash of the wrong theme. Persist a
+    // preference, reload, and read data-theme before touching anything — if the
+    // script stopped executing, this is what would catch it.
+    await page.eval(`localStorage.setItem('uwe-theme', 'light')`);
+    await page.send("Page.reload");
+    await sleep(2200);
+    record(
+      "head script applies stored theme on load",
+      (await page.eval("document.documentElement.dataset.theme")) === "light",
+      "no flash of the wrong theme",
+    );
+    await page.eval(`localStorage.removeItem('uwe-theme')`);
+
     // The globe screen must stay dark whatever the document theme says.
     await page.send("Page.navigate", { url: `${BASE}/tr` });
     await sleep(3000);
@@ -439,10 +458,64 @@ async function main() {
     const landed = await page.eval("location.pathname");
     record("root redirects to a locale", /^\/(en|tr)$/.test(landed), landed);
 
-    const errors = page.consoleErrors.filter(
-      (e) => !/favicon|404 \(Not Found\)/i.test(e),
-    );
+    // --- Client-side navigation ---------------------------------------------
+    // Everything above uses Page.navigate, i.e. full reloads. Real users click
+    // links, which makes React render the layout on the client — a different
+    // code path, and the one that surfaced the `<script>` warning this suite
+    // originally missed.
+    console.log("\nClient-side navigation");
+    await page.send("Page.navigate", { url: `${BASE}/en/country/turkiye` });
+    await sleep(2500);
+
+    // Survives a soft navigation, but not a reload.
+    await page.eval(`window.__softNavProbe = true`);
+
+    const trLink = await page.eval(`(() => {
+      const a = document.querySelector('a[hreflang="tr"]');
+      if (!a) return null;
+      a.scrollIntoView({ block: 'center', behavior: 'instant' });
+      return true;
+    })()`);
+    record("locale link present", Boolean(trLink));
+
+    if (trLink) {
+      await sleep(300);
+      const rect = await page.eval(`(() => {
+        const a = document.querySelector('a[hreflang="tr"]');
+        const r = a.getBoundingClientRect();
+        return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
+      })()`);
+      await page.clickAt(rect.x, rect.y);
+
+      record(
+        "soft navigation switches locale",
+        await page.waitFor(`location.pathname === '/tr/country/turkiye'`),
+        await page.eval("location.pathname"),
+      );
+      record(
+        "navigation was client-side, not a reload",
+        await page.eval("window.__softNavProbe === true"),
+      );
+    }
+
     console.log("\nConsole");
+
+    // A "no console errors" check that cannot fail is worse than no check at
+    // all — this one shipped green while React was warning on every page. Prove
+    // the detector is wired before trusting its verdict.
+    const SELF_TEST = "verify-ui console detector self-test";
+    const seenBefore = page.consoleErrors.length;
+    await page.eval(`console.error(${JSON.stringify(SELF_TEST)})`);
+    await sleep(400);
+    record(
+      "console error detector is live",
+      page.consoleErrors.length > seenBefore,
+      "deliberate console.error must be captured",
+    );
+
+    const errors = page.consoleErrors.filter(
+      (e) => !/favicon|404 \(Not Found\)/i.test(e) && !e.includes(SELF_TEST),
+    );
     record("no uncaught errors", errors.length === 0, errors.slice(0, 2).join(" | "));
   } finally {
     ws.close();

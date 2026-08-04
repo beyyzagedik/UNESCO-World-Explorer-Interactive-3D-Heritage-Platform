@@ -88,8 +88,11 @@ export default async function CountryPage({
     <main id="main" className="starfield min-h-dvh">
       <script
         type="application/ld+json"
-        // Data is authored in this repo, not user input.
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        // The data is authored in this repo, but escaping `<` is the documented
+        // guard against a payload closing the script tag early.
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
       />
 
       <CountryHero country={country} backdrop={backdrop} dict={dict} locale={locale} />

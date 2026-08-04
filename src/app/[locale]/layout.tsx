@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Inter, Outfit } from "next/font/google";
 import { getDictionary, isLocale, locales, localeTags, t, type Locale } from "@/lib/i18n";
 import { themeInitScript } from "@/lib/theme";
+import InlineScript from "@/components/ui/InlineScript";
 import { totalCountryCount, totalSiteCount } from "@/data";
 import "../globals.css";
 
@@ -98,7 +99,7 @@ export default async function LocaleLayout({
         {/* Heritage photography is served locally; only flags are remote. */}
         <link rel="preconnect" href="https://flagcdn.com" />
         {/* Stamps data-theme before first paint so the page never flashes. */}
-        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <InlineScript html={themeInitScript} />
       </head>
       <body className="flex min-h-full flex-col bg-void text-ink">
         <a
