@@ -3,6 +3,10 @@ import type { LocalizedCountry, LocalizedSite } from "@/lib/types";
 import { trCountries } from "./tr/countries";
 import { trTurkiye } from "./tr/sites/turkiye";
 import { trEuropeWest } from "./tr/sites/europe-west";
+import { trEuropeNorth } from "./tr/sites/europe-north";
+import { trAsia } from "./tr/sites/asia";
+import { trAmericas } from "./tr/sites/americas";
+import { trAfricaOceania } from "./tr/sites/africa-oceania";
 
 /**
  * Translation overlays keyed by locale. English lives in the seed files, so it
@@ -17,6 +21,10 @@ const siteOverlays: Record<Locale, Record<string, LocalizedSite>> = {
   tr: {
     ...trTurkiye,
     ...trEuropeWest,
+    ...trEuropeNorth,
+    ...trAsia,
+    ...trAmericas,
+    ...trAfricaOceania,
   },
 };
 
