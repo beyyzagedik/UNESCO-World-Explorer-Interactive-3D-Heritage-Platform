@@ -2,6 +2,7 @@ import type { Locale } from "@/lib/i18n/config";
 import type { LocalizedCountry, LocalizedSite } from "@/lib/types";
 import { trCountries } from "./tr/countries";
 import { trTurkiye } from "./tr/sites/turkiye";
+import { trEuropeWest } from "./tr/sites/europe-west";
 
 /**
  * Translation overlays keyed by locale. English lives in the seed files, so it
@@ -15,6 +16,7 @@ const siteOverlays: Record<Locale, Record<string, LocalizedSite>> = {
   en: {},
   tr: {
     ...trTurkiye,
+    ...trEuropeWest,
   },
 };
 
