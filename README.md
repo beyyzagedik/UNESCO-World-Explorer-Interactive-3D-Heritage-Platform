@@ -106,6 +106,74 @@ and the expanded site view trap focus, close on `Escape`, and restore focus to
 their trigger. `prefers-reduced-motion` skips the camera fly-to and navigates
 directly. Every interactive control is a native button or link.
 
+## Testing
+
+The project has a two-tier test setup: **Vitest** for fast unit / component tests
+and **Playwright** for end-to-end browser tests.
+
+### Unit & component tests (Vitest)
+
+```bash
+npm test              # single run (CI)
+npm run test:watch    # re-run on save
+npm run test:coverage # with Istanbul coverage report
+```
+
+**12 test files — 105 tests** covering:
+
+| File | What it covers |
+| ---- | -------------- |
+| `format.test.ts` | Number / text formatting utilities |
+| `sun.test.ts` | Sub-solar point calculation (day/night shader input) |
+| `countries.test.ts` | Country metadata: slugs, codes, coordinates, completeness |
+| `data-index.test.ts` | `sitesByCountry`, `allSites`, `countryBySlug` data accessors |
+| `data-index-extra.test.ts` | Image resolution, gallery helpers, edge cases |
+| `site-seeds.test.ts` | Heritage site records: required fields, coordinate ranges, unique IDs |
+| `types.test.ts` | TypeScript type guard and union type contracts |
+| `UnescoMark.test.tsx` | `<UnescoMark>` SVG component rendering and accessibility |
+| `SiteImage.test.tsx` | Image component: sources, alt text, gradient fallback |
+| `GlobeFallback.test.tsx` | Globe loading placeholder structure and `aria-hidden` |
+| `FactsAccordion.test.tsx` | Accordion expand/collapse, keyboard interaction, ARIA states |
+| `not-found.test.tsx` | 404 page content and home link |
+
+Stack: Vitest 4 + jsdom + React Testing Library + `@testing-library/jest-dom`
+matchers.
+
+### End-to-end tests (Playwright)
+
+```bash
+npm run test:e2e         # headless (Chromium by default)
+npm run test:e2e:headed  # visible browser window
+npm run test:e2e:ui      # interactive Playwright UI
+```
+
+**7 spec files — 54 tests** covering:
+
+| Spec | What it covers |
+| ---- | -------------- |
+| `homepage.spec.ts` | Hero text, stat counters, globe container, country directory button |
+| `country-directory.spec.ts` | Directory dialog open/close, search/filter, country links |
+| `country-page.spec.ts` | Country hero, heritage card grid, card content, back navigation |
+| `site-detail.spec.ts` | Card → detail expansion, gallery, map, facts accordion, close flow |
+| `not-found.spec.ts` | 404 page for invalid routes |
+| `accessibility.spec.ts` | Landmark roles, heading hierarchy, focus management, `aria` attributes |
+| `navigation.spec.ts` | Cross-page navigation, browser back, breadcrumb links |
+
+Tests run against a local dev server (`webServer` config in `playwright.config.ts`).
+Chromium is the default browser; artifacts (screenshots, traces) are gitignored.
+
+## Performance optimisations
+
+| Optimisation | Impact |
+| ------------ | ------ |
+| **Three.js tree-shaking** — named imports in `GlobeCanvas.tsx` instead of `import * as THREE` | Smaller own-code chunk (note: `react-globe.gl` internally re-exports all of THREE, so the library chunk remains ~1.8 MB) |
+| **Hover-based prefetch** — `router.prefetch()` on globe marker hover (`HeritageGlobe.tsx`) | Country page JS starts downloading 500 ms–2 s before the click |
+| **Texture `<link rel="preload">`** — `earth-day.webp` preloaded in `<head>` (`layout.tsx`) | Browser fetches the 627 KB texture before JS even parses |
+| **LazyMotion provider** — `MotionProvider.tsx` wraps the app with `LazyMotion` | Framer Motion features are code-split; only loaded features ship |
+| **Explicit link prefetch** — `prefetch` prop on Country Directory links (`CountryDirectory.tsx`) | Next.js prefetches country page data at directory open |
+| **Instant initial camera** — `pointOfView()` at 0 ms in `GlobeCanvas.handleReady` | Globe appears correctly framed on the very first painted frame (no "ring" glitch) |
+| **Fallback fade-out** — `AnimatePresence` exit animation on `GlobeFallback` | Smooth 600 ms crossfade from placeholder to live globe |
+
 ## Notes and limits
 
 - Heritage records are hand-authored for the 20 featured countries, not the full

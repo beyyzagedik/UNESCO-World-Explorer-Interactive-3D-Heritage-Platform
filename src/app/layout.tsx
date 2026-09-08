@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Outfit } from "next/font/google";
 import { totalCountryCount, totalSiteCount } from "@/data";
+import MotionProvider from "@/components/ui/MotionProvider";
 import "./globals.css";
 
 const inter = Inter({
@@ -66,6 +67,11 @@ export default function RootLayout({
       <head>
         {/* Heritage photography is served locally; only flags are remote. */}
         <link rel="preconnect" href="https://flagcdn.com" />
+
+        {/* Preload globe textures — the browser discovers them before JS runs,
+            shaving seconds off the initial globe render. */}
+        <link rel="preload" href="/textures/earth-day.webp" as="fetch" crossOrigin="anonymous" />
+        <link rel="preload" href="/textures/earth-night.webp" as="fetch" crossOrigin="anonymous" />
       </head>
       <body className="flex min-h-full flex-col bg-void text-ink">
         <a
@@ -74,7 +80,7 @@ export default function RootLayout({
         >
           Skip to content
         </a>
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );

@@ -57,13 +57,17 @@ export default function HeritageGlobe({ markers }: { markers: GlobeMarker[] }) {
   }, []);
 
   // Settle the camera on a pleasant starting view once the globe exists.
+  // We set the POV instantly (0 ms) so the first visible frame is already
+  // at the correct altitude — otherwise the default camera starts very close
+  // to the globe, making it look like a thin ring for the duration of the
+  // transition.
   useEffect(() => {
     if (!ready) return;
     globeRef.current?.pointOfView(
       { lat: 25, lng: 20, altitude: RESTING_ALTITUDE },
-      reduceMotion ? 0 : 2200,
+      0,
     );
-  }, [ready, reduceMotion]);
+  }, [ready]);
 
   useEffect(() => {
     return () => {
@@ -74,8 +78,15 @@ export default function HeritageGlobe({ markers }: { markers: GlobeMarker[] }) {
   const handleHover = useCallback(
     (marker: GlobeMarker | null, screen?: { x: number; y: number }) => {
       setHover(marker && screen ? { marker, x: screen.x, y: screen.y } : null);
+
+      // Prefetch the country page as soon as the user hovers a marker.
+      // This way the JS modules for the country page start downloading
+      // while the cursor is still on the flag, well before any click.
+      if (marker) {
+        router.prefetch(`/country/${marker.slug}`);
+      }
     },
-    [],
+    [router],
   );
 
   const handleSelect = useCallback(
@@ -118,7 +129,18 @@ export default function HeritageGlobe({ markers }: { markers: GlobeMarker[] }) {
         />
       )}
 
-      {!ready && <GlobeFallback />}
+      <AnimatePresence>
+        {!ready && (
+          <motion.div
+            key="globe-fallback"
+            initial={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.6, ease: "easeOut" }}
+          >
+            <GlobeFallback />
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       {/* Tooltip follows the cursor but is clamped inside the viewport. */}
       <AnimatePresence>

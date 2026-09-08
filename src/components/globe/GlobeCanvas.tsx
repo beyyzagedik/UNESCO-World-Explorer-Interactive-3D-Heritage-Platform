@@ -2,7 +2,19 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import Globe, { type GlobeMethods } from "react-globe.gl";
-import * as THREE from "three";
+import {
+  AmbientLight,
+  DirectionalLight,
+  MathUtils,
+  Mesh,
+  MeshLambertMaterial,
+  ShaderMaterial,
+  SphereGeometry,
+  SRGBColorSpace,
+  TextureLoader,
+  Vector2,
+  type Vector3,
+} from "three";
 import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
 import type { GlobeMarker } from "@/lib/types";
 import { subsolarPoint } from "./sun";
@@ -91,28 +103,28 @@ export default function GlobeCanvas({
 }: GlobeCanvasProps) {
   // Built once, client-side, and handed to three-globe as the globe surface.
   const [material] = useState(() => {
-    const loader = new THREE.TextureLoader();
+    const loader = new TextureLoader();
     const dayTexture = loader.load("/textures/earth-day.webp");
     const nightTexture = loader.load("/textures/earth-night.webp");
-    dayTexture.colorSpace = THREE.SRGBColorSpace;
-    nightTexture.colorSpace = THREE.SRGBColorSpace;
+    dayTexture.colorSpace = SRGBColorSpace;
+    nightTexture.colorSpace = SRGBColorSpace;
     // three.js clamps this to the hardware maximum when the texture uploads.
     dayTexture.anisotropy = 8;
 
-    return new THREE.ShaderMaterial({
+    return new ShaderMaterial({
       uniforms: {
         dayTexture: { value: dayTexture },
         nightTexture: { value: nightTexture },
-        sunPosition: { value: new THREE.Vector2() },
-        globeRotation: { value: new THREE.Vector2() },
+        sunPosition: { value: new Vector2() },
+        globeRotation: { value: new Vector2() },
       },
       vertexShader: dayNightShader.vertexShader,
       fragmentShader: dayNightShader.fragmentShader,
     });
   });
 
-  const cloudsRef = useRef<THREE.Mesh | null>(null);
-  const sunLightRef = useRef<THREE.DirectionalLight | null>(null);
+  const cloudsRef = useRef<Mesh | null>(null);
+  const sunLightRef = useRef<DirectionalLight | null>(null);
   const frameRef = useRef<number>(0);
 
   // Latest callbacks, so the marker DOM listeners never capture stale props.
@@ -208,19 +220,19 @@ export default function GlobeCanvas({
     controls.minDistance = radius * 1.35;
     controls.maxDistance = radius * 4.2;
 
-    const loader = new THREE.TextureLoader();
+    const loader = new TextureLoader();
 
     // Lighting: the globe itself is unlit (shader), but the cloud shell is
     // lit so that clouds naturally darken on the night side.
-    const ambient = new THREE.AmbientLight(0x91a7c8, 0.55);
-    const sun = new THREE.DirectionalLight(0xfff4e0, 2.1);
+    const ambient = new AmbientLight(0x91a7c8, 0.55);
+    const sun = new DirectionalLight(0xfff4e0, 2.1);
     sunLightRef.current = sun;
     globe.lights([ambient, sun]);
 
     const cloudTexture = loader.load("/textures/clouds.webp", () => {
-      const clouds = new THREE.Mesh(
-        new THREE.SphereGeometry(radius * 1.012, 72, 48),
-        new THREE.MeshLambertMaterial({
+      const clouds = new Mesh(
+        new SphereGeometry(radius * 1.012, 72, 48),
+        new MeshLambertMaterial({
           map: cloudTexture,
           transparent: true,
           opacity: 0.42,
@@ -234,7 +246,7 @@ export default function GlobeCanvas({
 
     if (quality === "high") {
       const bloom = new UnrealBloomPass(
-        new THREE.Vector2(width, height),
+        new Vector2(width, height),
         0.55, // strength — enough to lift city lights, not wash out daylight
         0.6, // radius
         0.82, // threshold
@@ -243,11 +255,18 @@ export default function GlobeCanvas({
     }
 
     const syncRotation = () => {
-      const { lng, lat } = globe.toGeoCoords(camera.position as unknown as THREE.Vector3);
+      const { lng, lat } = globe.toGeoCoords(camera.position as unknown as Vector3);
       material.uniforms.globeRotation.value.set(lng, lat);
     };
     controls.addEventListener("change", syncRotation);
     syncRotation();
+
+    // Place the camera at a pleasant lat/lng/altitude *before* signalling
+    // readiness so the fallback overlay is only removed once the globe is
+    // already framed correctly.  Without this the default camera starts
+    // very close to the pole, rendering the globe as a thin ring for a
+    // split-second before the parent's useEffect can reposition it.
+    globe.pointOfView({ lat: 25, lng: 20, altitude: 2.4 }, 0);
 
     onReady?.();
 
@@ -268,8 +287,8 @@ export default function GlobeCanvas({
 
       const sun = sunLightRef.current;
       if (sun) {
-        const phi = THREE.MathUtils.degToRad(90 - lat);
-        const theta = THREE.MathUtils.degToRad(90 - lng);
+        const phi = MathUtils.degToRad(90 - lat);
+        const theta = MathUtils.degToRad(90 - lng);
         sun.position
           .set(
             Math.sin(phi) * Math.cos(theta),

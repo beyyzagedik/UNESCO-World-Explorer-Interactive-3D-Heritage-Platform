@@ -136,6 +136,7 @@ export default function CountryDirectory({ markers }: { markers: GlobeMarker[] }
                 <li key={marker.slug}>
                   <Link
                     href={`/country/${marker.slug}`}
+                    prefetch
                     className="flex items-center gap-3 rounded-2xl px-3 py-3 transition hover:bg-white/[0.07]"
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
